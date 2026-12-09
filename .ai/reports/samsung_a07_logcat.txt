@@ -1,0 +1,65 @@
+--------- beginning of main
+I/NextAI-WaterSort(12140): BOOT_OK | AppName=Water sort master | Package=com.nextai.watersort.master | Brand=nextai.global / nextai.technology / nextai.solution
+I/NextAI-WaterSort(12140): PLAY_STORE_COMPLIANCE | TargetSDK=36 | PlayBilling=9.1.0 | PageSize=16KB | Cleartext=false
+I/NextAI-WaterSort(12140): ADMOB_TEST_KEYS_VERIFIED | App=ca-app-pub-3940256099942544~3347511713 | Banner=ca-app-pub-3940256099942544/6300978111
+I/NextAI-WaterSort(12140): LEVEL_LOADED | Level=1 | Bottles=5
+I/NextAI-WaterSort(12140): UI_RENDER_COMPLETE | AppName=Water sort master | Screen=HomePage | Status=READY
+I/NextAI-WaterSort(12140): VIEW_LAYOUT | Width=720 | Height=1600 | ScreenX=0 | ScreenY=0
+I/NextAI-WaterSort(12140): MODAL_OPEN | Type=SETTINGS | From=HomePage
+I/NextAI-WaterSort(12140): SETTING_TOGGLE | Key=MUSIC | Value=false
+I/NextAI-WaterSort(12140): SETTING_TOGGLE | Key=SOUND | Value=false
+I/NextAI-WaterSort(12140): SETTING_TOGGLE | Key=VIBRATE | Value=false
+I/NextAI-WaterSort(12140): SETTING_TOGGLE | Key=MUSIC | Value=true
+I/NextAI-WaterSort(12140): MODAL_CLOSE | Type=SETTINGS
+I/NextAI-WaterSort(12140): MODAL_OPEN | Type=STREAK | From=HomePage
+I/NextAI-WaterSort(12140): STREAK_CLAIM_OK | Days=2 | Coins=300
+I/NextAI-WaterSort(12140): MODAL_CLOSE | Type=STREAK
+I/NextAI-WaterSort(12140): MODAL_OPEN | Type=SHOP | From=CoinsBar
+I/NextAI-WaterSort(12140): SHOP_BUY_COINS_OK | Added=500 | Coins=800
+I/NextAI-WaterSort(12140): SHOP_VIP_NO_ADS_OK | VipNoAds=true
+I/NextAI-WaterSort(12140): MODAL_CLOSE | Type=SHOP
+I/NextAI-WaterSort(12140): USER_TOUCH_INTERACTION | Action=EnterGamePanel | Screen=GamePanel | Level=1
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=4
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=4 | Dst=3 | Color=3 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=4 | Dst=3 | Color=3 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_COMPLETED | Bottle=3 | Color=3
+I/NextAI-WaterSort(12140): BOOSTER_UNDO_OK | Src=4 | Dst=3 | UndoLeft=4
+I/NextAI-WaterSort(12140): BOOSTER_HINT_OK | Src=1 | Dst=5 | HintLeft=2
+I/NextAI-WaterSort(12140): BOOSTER_ADD_BOTTLE_OK | TotalBottles=6
+I/NextAI-WaterSort(12140): BOOSTER_SHUFFLE_OK | ShuffledLayers=12 | ShuffleLeft=1
+I/NextAI-WaterSort(12140): LEVEL_RESTART_OK | Level=1 | Bottles=5
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=4
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=4 | Dst=3 | Color=3 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=4 | Dst=3 | Color=3 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_COMPLETED | Bottle=3 | Color=3
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=1 | Dst=4 | Color=2 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=1 | Dst=4 | Color=2 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=2
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=2 | Dst=5 | Color=1 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=2 | Dst=5 | Color=1 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=1 | Dst=5 | Color=1 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=1 | Dst=5 | Color=1 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=2
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=2 | Dst=4 | Color=2 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=2 | Dst=4 | Color=2 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=1 | Dst=4 | Color=2 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=1 | Dst=4 | Color=2 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=2
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=2 | Dst=5 | Color=1 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=2 | Dst=5 | Color=1 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=1 | Dst=5 | Color=1 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=1 | Dst=5 | Color=1 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_COMPLETED | Bottle=5 | Color=1
+I/NextAI-WaterSort(12140): BOTTLE_SELECT | Bottle=2
+I/NextAI-WaterSort(12140): ANIMATION_POUR_START | Src=2 | Dst=4 | Color=2 | Layers=1
+I/NextAI-WaterSort(12140): ANIMATION_POUR_DONE | Src=2 | Dst=4 | Color=2 | Layers=1
+I/NextAI-WaterSort(12140): BOTTLE_COMPLETED | Bottle=4 | Color=2
+I/NextAI-WaterSort(12140): LEVEL_WON | Level=1 | Moves=9
+I/NextAI-WaterSort(12140): LEVEL_LOADED | Level=2 | Bottles=6
+I/NextAI-WaterSort(12140): LEVEL_WIN_NEXT | NewLevel=2 | Coins=850
+I/NextAI-WaterSort(12140): MODAL_OPEN | Type=SETTINGS | From=GamePanel
+I/NextAI-WaterSort(12140): NAV_HOME_OK | Screen=HomePage

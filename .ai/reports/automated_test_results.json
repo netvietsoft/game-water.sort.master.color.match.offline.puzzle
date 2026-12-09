@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.2",
-  "executed_at": "2026-10-27T11:31:16.489Z",
+  "executed_at": "2026-12-09T09:21:34.235Z",
   "total_tests": 20,
   "passed_tests": 20,
   "failed_tests": 0,
@@ -23,7 +23,7 @@
     {
       "name": "IT-02: GET /cms (Admin CMS HTML)",
       "status": "PASS",
-      "details": "HTTP 200, len=16014"
+      "details": "HTTP 200, len=16015"
     },
     {
       "name": "IT-03: GET /play (Multi-Game HTML5 Web Portal)",
@@ -68,7 +68,7 @@
     {
       "name": "IT-11: Endpoint #8 (/api/v1/lwg/dots)",
       "status": "PASS",
-      "details": "EventID=13"
+      "details": "EventID=14"
     },
     {
       "name": "IT-12: Endpoint #9 (/api/v1/lwg/ade Test Ad Ping)",
@@ -78,7 +78,7 @@
     {
       "name": "IT-13: Endpoint #10 (/api/v1/lwg/crash)",
       "status": "PASS",
-      "details": "ReportID=6"
+      "details": "ReportID=7"
     },
     {
       "name": "IT-14: Endpoint #11 (/api/v1/ddf/buckskin)",
@@ -93,7 +93,7 @@
     {
       "name": "IT-16: Endpoint #13 (/api/v1/iap/verify Idempotency Guard)",
       "status": "PASS",
-      "details": "First=VERIFIED, Replay=IDEMPOTENT_REPLAY, Balance=4790"
+      "details": "First=VERIFIED, Replay=IDEMPOTENT_REPLAY, Balance=5315"
     },
     {
       "name": "PT-01: 3-Game Standalone Catalog & Web Portal",
@@ -103,7 +103,7 @@
     {
       "name": "GP-01: Google Play Console 5-Point Compliance (API 36, Billing 9.1.0, AAB < 500MB, 16KB Page Size, Device/Network Security)",
       "status": "PASS",
-      "details": "TargetSDK=36, Billing=9.1.0, AAB=5.43MB (<500MB), 16KBPageSize=true, Cleartext=false"
+      "details": "TargetSDK=36, Billing=9.1.0, AAB=5.44MB (<500MB), 16KBPageSize=true, Cleartext=false"
     }
   ]
 }

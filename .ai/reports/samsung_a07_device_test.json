@@ -1,0 +1,161 @@
+{
+  "verified_at": "2026-12-09T09:23:37.712Z",
+  "status": "PASS",
+  "app_name": "Water sort master",
+  "package_name": "com.nextai.watersort.master",
+  "device": {
+    "serial": "192.168.1.10:5555",
+    "model": "SM-A075F",
+    "android_version": "16",
+    "sdk_version": 36,
+    "physical_screen": "720x1600",
+    "view_geometry": "720x1600+0+0"
+  },
+  "build": {
+    "apkSizeBytes": 5868291,
+    "aabSizeBytes": 5703516,
+    "aabSizeMb": 5.44,
+    "apkLabel": "Water sort master"
+  },
+  "summary": {
+    "total_tests": 14,
+    "passed_tests": 14,
+    "failed_tests": 0
+  },
+  "tests": [
+    {
+      "id": "A07-01",
+      "name": "App Launch & Game Name (\"Water sort master\")",
+      "status": "PASS",
+      "detail": "PID=12140, APKLabel='Water sort master'"
+    },
+    {
+      "id": "A07-02",
+      "name": "Settings Modal (Music / Sound / Vibrate toggles)",
+      "status": "PASS",
+      "detail": "Settings opened, Music/Sound/Vibrate toggled, modal closed"
+    },
+    {
+      "id": "A07-03",
+      "name": "Streak Modal & Daily Reward Claim (+50 Coins)",
+      "status": "PASS",
+      "detail": "Streak claimed -> Days=2, Coins=300"
+    },
+    {
+      "id": "A07-04",
+      "name": "VIP Shop (Coin Pack +500 & VIP Remove Ads)",
+      "status": "PASS",
+      "detail": "Coins=800, VipNoAds=true"
+    },
+    {
+      "id": "A07-05",
+      "name": "Enter Gameplay Screen (Level 1)",
+      "status": "PASS",
+      "detail": "Entered GamePanel Level 1 (5 bottles)"
+    },
+    {
+      "id": "A07-06",
+      "name": "Tap-to-Pour Animation + 4/4 Bottle Completion (Cork Slam & Praise)",
+      "status": "PASS",
+      "detail": "Bottle 4 -> Bottle 3 poured, Bottle 3 completed 4/4 Green with cork & stars"
+    },
+    {
+      "id": "A07-07",
+      "name": "Undo Booster Reverts Last Move",
+      "status": "PASS",
+      "detail": "Undo reverted move 4->3 (UndoLeft=4)"
+    },
+    {
+      "id": "A07-08",
+      "name": "BFS Optimal Hint Solver",
+      "status": "PASS",
+      "detail": "BFS Hint suggested optimal move & displayed tutorial hand guide"
+    },
+    {
+      "id": "A07-09",
+      "name": "+1 Extra Bottle Booster",
+      "status": "PASS",
+      "detail": "Added extra empty bottle (TotalBottles=6)"
+    },
+    {
+      "id": "A07-10",
+      "name": "Shuffle (RandomSort) Booster",
+      "status": "PASS",
+      "detail": "Liquid layers shuffled cleanly (ShuffleLeft=1)"
+    },
+    {
+      "id": "A07-11",
+      "name": "Restart Level Resets Board Cleanly",
+      "status": "PASS",
+      "detail": "Level 1 reset to initial 5 bottles"
+    },
+    {
+      "id": "A07-12",
+      "name": "Full Level 1 Solve & Victory Popup Triggered",
+      "status": "PASS",
+      "detail": "Level 1 solved cleanly in 9 moves -> Victory modal displayed"
+    },
+    {
+      "id": "A07-13",
+      "name": "Next Level Progression (Level 1 -> Level 2 + Coin Reward)",
+      "status": "PASS",
+      "detail": "Advanced to Level 2 (6 bottles), Coins=850"
+    },
+    {
+      "id": "A07-14",
+      "name": "Return to HomePage & Zero Crashes (Process Alive)",
+      "status": "PASS",
+      "detail": "Returned to HomePage, PID=12140 alive, Zero FATAL/AndroidRuntime exceptions"
+    }
+  ],
+  "screenshots": {
+    "home": {
+      "path": "CONVERT/.ai/reports/samsung_a07_01_home.png",
+      "size_bytes": 1022346
+    },
+    "settings": {
+      "path": "CONVERT/.ai/reports/samsung_a07_02_settings.png",
+      "size_bytes": 487489
+    },
+    "streak": {
+      "path": "CONVERT/.ai/reports/samsung_a07_03_streak.png",
+      "size_bytes": 477224
+    },
+    "shop": {
+      "path": "CONVERT/.ai/reports/samsung_a07_04_shop.png",
+      "size_bytes": 481981
+    },
+    "gameStart": {
+      "path": "CONVERT/.ai/reports/samsung_a07_05_game_level1.png",
+      "size_bytes": 486341
+    },
+    "pouring": {
+      "path": "CONVERT/.ai/reports/samsung_a07_06_pouring_animation.png",
+      "size_bytes": 479302
+    },
+    "bottleComplete": {
+      "path": "CONVERT/.ai/reports/samsung_a07_07_bottle_completed.png",
+      "size_bytes": 494584
+    },
+    "hint": {
+      "path": "CONVERT/.ai/reports/samsung_a07_08_bfs_hint.png",
+      "size_bytes": 537491
+    },
+    "extraBottle": {
+      "path": "CONVERT/.ai/reports/samsung_a07_09_add_bottle.png",
+      "size_bytes": 517766
+    },
+    "winPopup": {
+      "path": "CONVERT/.ai/reports/samsung_a07_10_level1_win.png",
+      "size_bytes": 333968
+    },
+    "level2": {
+      "path": "CONVERT/.ai/reports/samsung_a07_11_level2.png",
+      "size_bytes": 465558
+    },
+    "homeFinal": {
+      "path": "CONVERT/.ai/reports/samsung_a07_12_home_after_play.png",
+      "size_bytes": 1012350
+    }
+  }
+}

@@ -11,7 +11,7 @@
       "current_level": 54,
       "active_big_bottle_id": 122,
       "big_bottle_fill_progress": 100,
-      "coins_balance": 4790,
+      "coins_balance": 5315,
       "undo_props": 4,
       "add_bottle_props": 2,
       "hint_props": 4,
@@ -19,10 +19,10 @@
       "streak_goal_selected": 7,
       "is_vip_no_ads": 0,
       "colorblind_mode_enabled": 1,
-      "total_iap_usd": 5.94,
-      "total_ad_revenue_usd": 0.64,
+      "total_iap_usd": 6.93,
+      "total_ad_revenue_usd": 0.665,
       "created_at": "2026-10-27T05:21:00.696618+00:00",
-      "updated_at": "2026-10-27T11:31:16.481Z"
+      "updated_at": "2026-12-09T09:21:34.162Z"
     },
     {
       "player_id": "PLY_NEXTAI_002",
@@ -127,7 +127,7 @@
       "total_iap_usd": 0,
       "total_ad_revenue_usd": 0,
       "created_at": "2026-10-27T05:23:34.780Z",
-      "updated_at": "2026-10-27T11:31:16.452Z"
+      "updated_at": "2026-12-09T09:21:34.138Z"
     }
   ],
   "dim_ad_test_keys": [
@@ -661,6 +661,17 @@
       "vip_awarded": 0,
       "verification_status": "VERIFIED",
       "verified_at": "2026-10-27T11:31:16.481Z"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1012",
+      "order_id": "GPA.TEST-IDEMPOTENCY-1796808094161",
+      "player_id": "PLY_NEXTAI_001",
+      "sku_code": "nextai_water_500_coin",
+      "price_usd": 0.99,
+      "coins_awarded": 500,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-12-09T09:21:34.162Z"
     }
   ],
   "fact_telemetry_events": [
@@ -806,6 +817,17 @@
       "optimal_bfs_moves": 12,
       "duration_sec": 40,
       "created_at": "2026-10-27T11:31:16.464Z"
+    },
+    {
+      "event_id": 14,
+      "player_id": "PLY_NEXTAI_001",
+      "mode_code": "MAIN_LEVEL_REDUCED",
+      "level_number": 53,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 13,
+      "optimal_bfs_moves": 12,
+      "duration_sec": 40,
+      "created_at": "2026-12-09T09:21:34.145Z"
     }
   ],
   "fact_ad_impressions": [
@@ -889,6 +911,15 @@
       "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
       "simulated_ecpm_usd": 0.025,
       "created_at": "2026-10-27T11:31:16.469Z"
+    },
+    {
+      "impression_id": 10,
+      "player_id": "PLY_NEXTAI_001",
+      "ad_slot_id": "NEXTAI_ADMOB_REWARDED",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
+      "simulated_ecpm_usd": 0.025,
+      "created_at": "2026-12-09T09:21:34.148Z"
     }
   ],
   "fact_crash_feedback": [
@@ -945,6 +976,15 @@
       "device_model": "Samsung SM-A505F",
       "message": "Automated integration test feedback",
       "created_at": "2026-10-27T11:31:16.473Z"
+    },
+    {
+      "report_id": 7,
+      "player_id": "PLY_NEXTAI_001",
+      "report_type": "FEEDBACK",
+      "app_version": "2.0.0",
+      "device_model": "Samsung SM-A505F",
+      "message": "Automated integration test feedback",
+      "created_at": "2026-12-09T09:21:34.154Z"
     }
   ],
   "olap_views": {
@@ -955,10 +995,10 @@
         "avg_level_reached": 217,
         "avg_streak_days": 33.5,
         "vip_players_count": 1,
-        "total_iap_revenue_usd": 21.9,
-        "total_ad_revenue_usd": 3.52,
-        "combined_ltv_usd": 25.42,
-        "arpu_usd": 12.71
+        "total_iap_revenue_usd": 22.89,
+        "total_ad_revenue_usd": 3.54,
+        "combined_ltv_usd": 26.44,
+        "arpu_usd": 13.22
       },
       {
         "cohort_group": "nextai_ab_v4_sand_sculpture",
@@ -999,11 +1039,11 @@
         "mode_code": "MAIN_LEVEL_REDUCED",
         "mode_name_vi": "Chiến Dịch Chính & Điêu Khắc Bình Lớn (MainLevel + BigBottle)",
         "category": "Core Campaign",
-        "total_sessions": 7,
-        "wins_count": 7,
+        "total_sessions": 8,
+        "wins_count": 8,
         "avg_player_moves": 13.1,
         "avg_bfs_optimal_moves": 12,
-        "avg_duration_sec": 41.1
+        "avg_duration_sec": 41
       },
       {
         "mode_code": "SAND_MAIN_LEVEL",
@@ -1079,9 +1119,9 @@
         "sku_code": "nextai_water_500_coin",
         "product_name": "500 NextAI Gold Coins Pack",
         "price_usd": 0.99,
-        "transactions_count": 7,
-        "gross_revenue_usd": 6.93,
-        "total_coins_minted": 3500
+        "transactions_count": 8,
+        "gross_revenue_usd": 7.92,
+        "total_coins_minted": 4000
       },
       {
         "sku_code": "nextai_water_1200_coin",

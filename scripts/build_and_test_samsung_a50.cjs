@@ -185,7 +185,7 @@ function prepareBuildWorkspace() {
     path.join(BUILD_WORK, 'res', 'values', 'strings.xml'),
     `<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Water Sort</string>
+    <string name="app_name">Water sort master</string>
     <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
     <string name="admob_banner_id">ca-app-pub-3940256099942544/6300978111</string>
     <string name="admob_interstitial_id">ca-app-pub-3940256099942544/1033173712</string>

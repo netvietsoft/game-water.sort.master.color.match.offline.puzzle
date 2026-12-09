@@ -68,7 +68,7 @@ fun GameHubScreen(
         ) {
             Column {
                 Text(
-                    text = "NextAI Water Sort Master",
+                    text = "Water sort master",
                     color = Color.White,
                     fontSize = 18.sp,
                     fontWeight = FontWeight.Bold

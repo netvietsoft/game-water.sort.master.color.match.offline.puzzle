@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">NextAI Water Sort Master</string>
+    <string name="app_name">Water sort master</string>
     <string name="brand_title">NextAI Technology Studio</string>
     <string name="brand_domain">nextai.technology</string>
     <string name="brand_global">nextai.global</string>
