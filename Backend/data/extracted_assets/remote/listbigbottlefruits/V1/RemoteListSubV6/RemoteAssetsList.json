@@ -1,0 +1,99 @@
+[
+  {
+    "ver": 1,
+    "sver": 6,
+    "headUrl": "https://d2nol3irsgluli.cloudfront.net/NextAIWaterSortbundles",
+    "bundleList": [
+      {
+        "Key": "listbigbottlefruits/fruits_1",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_1",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "28691FC582229DA579DF1E5EEE5F5CDC",
+        "Size": 45385
+      },
+      {
+        "Key": "listbigbottlefruits/fruits_10",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_10",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "9E27D814A82BEC3D7343B9EA73B3D61E",
+        "Size": 104324
+      },
+      {
+        "Key": "listbigbottlefruits/fruits_2",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_2",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "80D2CF316287DA143128D8B00D6DBF97",
+        "Size": 136824
+      },
+      {
+        "Key": "listbigbottlefruits/fruits_3",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_3",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "47F5724B66CBADEAD75C8616A10D70DE",
+        "Size": 109190
+      },
+      {
+        "Key": "listbigbottlefruits/fruits_4",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_4",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "6743A984AB6D1F6AD01B3E48B9D5016D",
+        "Size": 101829
+      },
+      {
+        "Key": "listbigbottlefruits/fruits_5",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_5",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "7A319070B9BAF9308567D6E3B17D3E69",
+        "Size": 86487
+      },
+      {
+        "Key": "listbigbottlefruits/fruits_6",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_6",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "EBF7D52F4992A6FCB9384291D48035E5",
+        "Size": 108619
+      },
+      {
+        "Key": "listbigbottlefruits/fruits_7",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_7",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "446F032A36B9290CA8873EA9BF211E6F",
+        "Size": 74740
+      },
+      {
+        "Key": "listbigbottlefruits/fruits_8",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_8",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "FA701EF9FF7C37C8A9657CF53144CD2A",
+        "Size": 105793
+      },
+      {
+        "Key": "listbigbottlefruits/fruits_9",
+        "DownloadKey": "listbigbottlefruits/V1/AssetsSubV5/fruits_9",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 5,
+        "Crc": "25585FE3CCC117B0CF18322663DEB77C",
+        "Size": 123243
+      }
+    ]
+  }
+]

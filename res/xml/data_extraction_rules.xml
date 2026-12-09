@@ -1,0 +1,33 @@
+
+Ídata-extraction-rules*
+    *Â
+¹cloud-backup*	
+        *!
+exclude"domainroot*	
+        !*!
+exclude"domainfile*	
+        !*%
+exclude"domaindatabase*	
+        %*'
+exclude"domain
+sharedpref*	
+        '*%
+exclude"domainexternal*
+    %*
+    	*Å
+¼device-transfer*	
+        
+*!
+exclude"domainroot*	
+        !*!
+exclude"domainfile*	
+        !*%
+exclude"domaindatabase*	
+        %*'
+exclude"domain
+sharedpref*	
+        '*%
+exclude"domainexternal*
+    %
+*	
+

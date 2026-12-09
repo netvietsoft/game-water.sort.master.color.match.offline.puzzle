@@ -1,0 +1,358 @@
+[
+  {
+    "BigBottleColorList": [
+      {
+        "BigBottleType": 0,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 4,
+        "Color": 1
+      },
+      {
+        "BigBottleType": 5,
+        "Color": 5
+      },
+      {
+        "BigBottleType": 7,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 9,
+        "Color": 4
+      },
+      {
+        "BigBottleType": 10,
+        "Color": 0
+      },
+      {
+        "BigBottleType": 11,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 12,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 14,
+        "Color": 4
+      },
+      {
+        "BigBottleType": 16,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 17,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 18,
+        "Color": 4
+      },
+      {
+        "BigBottleType": 20,
+        "Color": 1
+      },
+      {
+        "BigBottleType": 21,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 22,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 23,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 24,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 25,
+        "Color": 5
+      },
+      {
+        "BigBottleType": 26,
+        "Color": 0
+      },
+      {
+        "BigBottleType": 27,
+        "Color": 6
+      },
+      {
+        "BigBottleType": 28,
+        "Color": 0
+      },
+      {
+        "BigBottleType": 29,
+        "Color": 8
+      },
+      {
+        "BigBottleType": 30,
+        "Color": 1
+      },
+      {
+        "BigBottleType": 31,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 32,
+        "Color": 1
+      },
+      {
+        "BigBottleType": 34,
+        "Color": 0
+      },
+      {
+        "BigBottleType": 35,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 37,
+        "Color": 6
+      },
+      {
+        "BigBottleType": 38,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 39,
+        "Color": 8
+      },
+      {
+        "BigBottleType": 40,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 41,
+        "Color": 4
+      },
+      {
+        "BigBottleType": 42,
+        "Color": 9
+      },
+      {
+        "BigBottleType": 44,
+        "Color": 8
+      },
+      {
+        "BigBottleType": 45,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 46,
+        "Color": 1
+      },
+      {
+        "BigBottleType": 47,
+        "Color": 9
+      },
+      {
+        "BigBottleType": 50,
+        "Color": 0
+      },
+      {
+        "BigBottleType": 52,
+        "Color": 1
+      },
+      {
+        "BigBottleType": 53,
+        "Color": 8
+      },
+      {
+        "BigBottleType": 54,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 55,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 56,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 57,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 58,
+        "Color": 3
+      },
+      {
+        "BigBottleType": 59,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 60,
+        "Color": 5
+      },
+      {
+        "BigBottleType": 62,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 64,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 68,
+        "Color": 3
+      },
+      {
+        "BigBottleType": 69,
+        "Color": 5
+      },
+      {
+        "BigBottleType": 73,
+        "Color": 8
+      },
+      {
+        "BigBottleType": 76,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 78,
+        "Color": 3
+      },
+      {
+        "BigBottleType": 79,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 80,
+        "Color": 9
+      },
+      {
+        "BigBottleType": 81,
+        "Color": 3
+      },
+      {
+        "BigBottleType": 83,
+        "Color": 9
+      },
+      {
+        "BigBottleType": 87,
+        "Color": 9
+      },
+      {
+        "BigBottleType": 90,
+        "Color": 5
+      },
+      {
+        "BigBottleType": 93,
+        "Color": 3
+      },
+      {
+        "BigBottleType": 94,
+        "Color": 0
+      },
+      {
+        "BigBottleType": 96,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 98,
+        "Color": 4
+      },
+      {
+        "BigBottleType": 99,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 100,
+        "Color": 3
+      },
+      {
+        "BigBottleType": 102,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 103,
+        "Color": 0
+      },
+      {
+        "BigBottleType": 105,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 106,
+        "Color": 3
+      },
+      {
+        "BigBottleType": 109,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 110,
+        "Color": 3
+      },
+      {
+        "BigBottleType": 112,
+        "Color": 1
+      },
+      {
+        "BigBottleType": 115,
+        "Color": 6
+      },
+      {
+        "BigBottleType": 120,
+        "Color": 5
+      },
+      {
+        "BigBottleType": 124,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 126,
+        "Color": 6
+      },
+      {
+        "BigBottleType": 128,
+        "Color": 3
+      },
+      {
+        "BigBottleType": 139,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 142,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 143,
+        "Color": 10
+      },
+      {
+        "BigBottleType": 145,
+        "Color": 5
+      },
+      {
+        "BigBottleType": 147,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 148,
+        "Color": 7
+      },
+      {
+        "BigBottleType": 149,
+        "Color": 0
+      },
+      {
+        "BigBottleType": 164,
+        "Color": 8
+      },
+      {
+        "BigBottleType": 260,
+        "Color": 2
+      },
+      {
+        "BigBottleType": 272,
+        "Color": 8
+      }
+    ]
+  }
+]

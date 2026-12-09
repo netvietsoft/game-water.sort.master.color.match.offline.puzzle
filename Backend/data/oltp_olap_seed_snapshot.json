@@ -1,0 +1,1120 @@
+{
+  "database_file": "E:\\Decompiler\\GAME\\water sort\\water.sort.master.color.match.offline.puzzle\\CONVERT\\Backend\\data\\nextai_water_sort.db",
+  "sqlite_version": "3.53.1",
+  "initialized_at": "2026-10-27T05:21:00.696618+00:00",
+  "oltp_players": [
+    {
+      "player_id": "PLY_NEXTAI_001",
+      "device_id": "DEV_SAM_A50_001",
+      "auth_token": "tok_nextai_001",
+      "cohort_group": "nextai_ab_v4_fruit_early",
+      "current_level": 54,
+      "active_big_bottle_id": 122,
+      "big_bottle_fill_progress": 100,
+      "coins_balance": 4790,
+      "undo_props": 4,
+      "add_bottle_props": 2,
+      "hint_props": 4,
+      "streak_days": 7,
+      "streak_goal_selected": 7,
+      "is_vip_no_ads": 0,
+      "colorblind_mode_enabled": 1,
+      "total_iap_usd": 5.94,
+      "total_ad_revenue_usd": 0.64,
+      "created_at": "2026-10-27T05:21:00.696618+00:00",
+      "updated_at": "2026-10-27T11:31:16.481Z"
+    },
+    {
+      "player_id": "PLY_NEXTAI_002",
+      "device_id": "DEV_NEXTAI_002",
+      "auth_token": "tok_nextai_002",
+      "cohort_group": "nextai_ab_v4_sand_sculpture",
+      "current_level": 178,
+      "active_big_bottle_id": 204,
+      "big_bottle_fill_progress": 100,
+      "coins_balance": 4850,
+      "undo_props": 8,
+      "add_bottle_props": 5,
+      "hint_props": 6,
+      "streak_days": 14,
+      "streak_goal_selected": 14,
+      "is_vip_no_ads": 1,
+      "colorblind_mode_enabled": 1,
+      "total_iap_usd": 3.99,
+      "total_ad_revenue_usd": 1.31,
+      "created_at": "2026-10-27T05:21:00.696618+00:00",
+      "updated_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "player_id": "PLY_NEXTAI_003",
+      "device_id": "DEV_NEXTAI_003",
+      "auth_token": "tok_nextai_003",
+      "cohort_group": "nextai_ab_v4_snake_vine",
+      "current_level": 94,
+      "active_big_bottle_id": 320,
+      "big_bottle_fill_progress": 40,
+      "coins_balance": 2120,
+      "undo_props": 5,
+      "add_bottle_props": 3,
+      "hint_props": 4,
+      "streak_days": 5,
+      "streak_goal_selected": 7,
+      "is_vip_no_ads": 0,
+      "colorblind_mode_enabled": 1,
+      "total_iap_usd": 0.99,
+      "total_ad_revenue_usd": 0.74,
+      "created_at": "2026-10-27T05:21:00.696618+00:00",
+      "updated_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "player_id": "PLY_NEXTAI_004",
+      "device_id": "DEV_NEXTAI_004",
+      "auth_token": "tok_nextai_004",
+      "cohort_group": "nextai_ab_v4_fruit_early",
+      "current_level": 380,
+      "active_big_bottle_id": 321,
+      "big_bottle_fill_progress": 90,
+      "coins_balance": 14400,
+      "undo_props": 20,
+      "add_bottle_props": 12,
+      "hint_props": 15,
+      "streak_days": 60,
+      "streak_goal_selected": 90,
+      "is_vip_no_ads": 1,
+      "colorblind_mode_enabled": 1,
+      "total_iap_usd": 15.96,
+      "total_ad_revenue_usd": 2.88,
+      "created_at": "2026-10-27T05:21:00.696618+00:00",
+      "updated_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "player_id": "PLY_NEXTAI_005",
+      "device_id": "DEV_NEXTAI_005",
+      "auth_token": "tok_nextai_005",
+      "cohort_group": "nextai_ab_v4_balanced",
+      "current_level": 31,
+      "active_big_bottle_id": 122,
+      "big_bottle_fill_progress": 30,
+      "coins_balance": 890,
+      "undo_props": 3,
+      "add_bottle_props": 2,
+      "hint_props": 3,
+      "streak_days": 3,
+      "streak_goal_selected": 7,
+      "is_vip_no_ads": 0,
+      "colorblind_mode_enabled": 1,
+      "total_iap_usd": 0,
+      "total_ad_revenue_usd": 0.19,
+      "created_at": "2026-10-27T05:21:00.696618+00:00",
+      "updated_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "player_id": "PLY_NEXTAI_006",
+      "device_id": "DEV_TEST_A50",
+      "auth_token": "tok_nextai_b24413689d00f31d9d611bee",
+      "cohort_group": "nextai_ab_v4_sand_sculpture",
+      "current_level": 1,
+      "active_big_bottle_id": 122,
+      "big_bottle_fill_progress": 0,
+      "coins_balance": 500,
+      "undo_props": 3,
+      "add_bottle_props": 2,
+      "hint_props": 3,
+      "streak_days": 1,
+      "streak_goal_selected": 7,
+      "is_vip_no_ads": 0,
+      "colorblind_mode_enabled": 1,
+      "total_iap_usd": 0,
+      "total_ad_revenue_usd": 0,
+      "created_at": "2026-10-27T05:23:34.780Z",
+      "updated_at": "2026-10-27T11:31:16.452Z"
+    }
+  ],
+  "dim_ad_test_keys": [
+    {
+      "ad_slot_id": "NEXTAI_ADMOB_APP_ID",
+      "ad_network": "Google AdMob",
+      "ad_format": "APPLICATION_ID",
+      "test_unit_id": "ca-app-pub-3940256099942544~3347511713",
+      "environment": "TEST_SANDBOX",
+      "cooldown_sec": 0
+    },
+    {
+      "ad_slot_id": "NEXTAI_ADMOB_BANNER",
+      "ad_network": "Google AdMob",
+      "ad_format": "BANNER",
+      "test_unit_id": "ca-app-pub-3940256099942544/6300978111",
+      "environment": "TEST_SANDBOX",
+      "cooldown_sec": 30
+    },
+    {
+      "ad_slot_id": "NEXTAI_ADMOB_INTERSTITIAL",
+      "ad_network": "Google AdMob",
+      "ad_format": "INTERSTITIAL",
+      "test_unit_id": "ca-app-pub-3940256099942544/1033173712",
+      "environment": "TEST_SANDBOX",
+      "cooldown_sec": 120
+    },
+    {
+      "ad_slot_id": "NEXTAI_ADMOB_REWARDED",
+      "ad_network": "Google AdMob",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
+      "environment": "TEST_SANDBOX",
+      "cooldown_sec": 0
+    },
+    {
+      "ad_slot_id": "NEXTAI_APPLOVIN_INTER",
+      "ad_network": "AppLovin MAX",
+      "ad_format": "INTERSTITIAL",
+      "test_unit_id": "NEXTAI_TEST_MAX_INTER_UNIT",
+      "environment": "TEST_SANDBOX",
+      "cooldown_sec": 120
+    },
+    {
+      "ad_slot_id": "NEXTAI_APPLOVIN_REWARDED",
+      "ad_network": "AppLovin MAX",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "NEXTAI_TEST_MAX_REWARDED_UNIT",
+      "environment": "TEST_SANDBOX",
+      "cooldown_sec": 0
+    }
+  ],
+  "dim_internal_endpoints": [
+    {
+      "endpoint_id": 1,
+      "internal_route": "/api/v1/cdn/bundles/:bundleKey",
+      "legacy_alias_route": "/litewaterbundles/:bundleKey",
+      "http_method": "GET",
+      "module_owner": "NextAI.CDN",
+      "purpose": "Internal DLC AssetBundle delivery (12-byte salt stripped)"
+    },
+    {
+      "endpoint_id": 2,
+      "internal_route": "/api/v1/ab/expconfigv4",
+      "legacy_alias_route": "/ab/expconfigv4",
+      "http_method": "POST",
+      "module_owner": "NextAI.ABTest",
+      "purpose": "Fetch production A/B experiment configuration v4"
+    },
+    {
+      "endpoint_id": 3,
+      "internal_route": "/api/v1/ab/expconfigv4test",
+      "legacy_alias_route": "/ab/expconfigv4test",
+      "http_method": "POST",
+      "module_owner": "NextAI.ABTest",
+      "purpose": "Fetch QA/Staging A/B experiment configuration v4"
+    },
+    {
+      "endpoint_id": 4,
+      "internal_route": "/api/v1/ab/groupv4",
+      "legacy_alias_route": "/ab/groupv4",
+      "http_method": "POST",
+      "module_owner": "NextAI.ABTest",
+      "purpose": "Assign player A/B cohort group v4"
+    },
+    {
+      "endpoint_id": 5,
+      "internal_route": "/api/v1/ab/groupv4test",
+      "legacy_alias_route": "/ab/groupv4test",
+      "http_method": "POST",
+      "module_owner": "NextAI.ABTest",
+      "purpose": "Assign staging player A/B cohort group v4"
+    },
+    {
+      "endpoint_id": 6,
+      "internal_route": "/api/v1/lwg/signup",
+      "legacy_alias_route": "/lwg/signup",
+      "http_method": "POST",
+      "module_owner": "NextAI.Auth",
+      "purpose": "Player registration & session JWT/token issuance"
+    },
+    {
+      "endpoint_id": 7,
+      "internal_route": "/api/v1/lwg/appconfig",
+      "legacy_alias_route": "/lwg/appconfig",
+      "http_method": "POST",
+      "module_owner": "NextAI.Config",
+      "purpose": "Dynamic application, notification & test ad waterfall config"
+    },
+    {
+      "endpoint_id": 8,
+      "internal_route": "/api/v1/lwg/dots",
+      "legacy_alias_route": "/lwg/dots",
+      "http_method": "POST",
+      "module_owner": "NextAI.Telemetry",
+      "purpose": "Gameplay progression & funnel telemetry ingestion"
+    },
+    {
+      "endpoint_id": 9,
+      "internal_route": "/api/v1/lwg/ade",
+      "legacy_alias_route": "/lwg/ade",
+      "http_method": "POST",
+      "module_owner": "NextAI.AdAnalytics",
+      "purpose": "Test Ad impression & revenue attribution ping"
+    },
+    {
+      "endpoint_id": 10,
+      "internal_route": "/api/v1/lwg/crash",
+      "legacy_alias_route": "/lwg/crash",
+      "http_method": "POST",
+      "module_owner": "NextAI.Diagnostics",
+      "purpose": "Client crash logs & player feedback (/lwg/ext, /lwg/feedback)"
+    },
+    {
+      "endpoint_id": 11,
+      "internal_route": "/api/v1/ddf/buckskin",
+      "legacy_alias_route": "/ddf/buckskin",
+      "http_method": "POST",
+      "module_owner": "NextAI.AntiFraud",
+      "purpose": "Device fingerprinting & attribution verification"
+    },
+    {
+      "endpoint_id": 12,
+      "internal_route": "/api/v1/upg/config",
+      "legacy_alias_route": "/upg/config",
+      "http_method": "GET/POST",
+      "module_owner": "NextAI.Release",
+      "purpose": "App version upgrade & maintenance gate check"
+    },
+    {
+      "endpoint_id": 13,
+      "internal_route": "/api/v1/iap/verify",
+      "legacy_alias_route": "/v1/nweoii",
+      "http_method": "POST",
+      "module_owner": "NextAI.Payment",
+      "purpose": "Idempotent server-side IAP receipt verification"
+    }
+  ],
+  "dim_game_modes": [
+    {
+      "mode_id": 1,
+      "mode_code": "MAIN_LEVEL_REDUCED",
+      "mode_name_vi": "Chiến Dịch Chính & Điêu Khắc Bình Lớn (MainLevel + BigBottle)",
+      "category": "Core Campaign",
+      "unlock_level": 1,
+      "bottle_topology": "Standard Tubes -> Sculpted BigBottle",
+      "core_mechanics": "Pour completed tube colors into 2D pixel-scanned BigBottles (widthList in pixelinfo.json)",
+      "level_count": 1500
+    },
+    {
+      "mode_id": 2,
+      "mode_code": "SAND_MAIN_LEVEL",
+      "mode_name_vi": "Chế Độ Rót Cát Điêu Khắc Bình (BigSandFiller Mode)",
+      "category": "Visual Variant Mode",
+      "unlock_level": 12,
+      "bottle_topology": "Granular Sand Tubes + BigSandFillerView",
+      "core_mechanics": "Pour multi-colored granular sand into contoured glass art vessels",
+      "level_count": 1200
+    },
+    {
+      "mode_id": 3,
+      "mode_code": "FRUIT_BOTTLE_FIZZ",
+      "mode_name_vi": "Chế Độ Ly Nước Trái Cây Đá Viên & Sủi Bọt (FruitBottle)",
+      "category": "Themed Physics Mode",
+      "unlock_level": 18,
+      "bottle_topology": "Fruit Glasses + Ice Cubes + Straw",
+      "core_mechanics": "2D polygon collider fruit slices (fruitcollider.json) + fizz/ice-cube pouring audio",
+      "level_count": 300
+    },
+    {
+      "mode_id": 4,
+      "mode_code": "SNAKE_FISH_CONTAINER",
+      "mode_name_vi": "Chế Độ Bình Rắn & Cá Bơi (Snake & Fish Spine Mode)",
+      "category": "Animated Obstacle Mode",
+      "unlock_level": 25,
+      "bottle_topology": "Snake Coiled Tubes + Swimming Fish",
+      "core_mechanics": "Spine-animated snakes & swimming fish inside multi-containers",
+      "level_count": 200
+    },
+    {
+      "mode_id": 5,
+      "mode_code": "SPECIAL_COMBINE_CONTAINER",
+      "mode_name_vi": "Chế Độ Bình Ghép Đa Tầng (SpecialCombineContainer)",
+      "category": "Special Topology Mode",
+      "unlock_level": 30,
+      "bottle_topology": "Multi-SubBottle Composite Vessels",
+      "core_mechanics": "Composite vessels made of multiple SubBottleId layers",
+      "level_count": 250
+    },
+    {
+      "mode_id": 6,
+      "mode_code": "VINE_ICE_LIFT_BAG",
+      "mode_name_vi": "Chướng Ngại Vật Dây Leo, Đóng Băng & Túi Kéo (Vine / Ice / LiftBag)",
+      "category": "Obstacle Mechanic",
+      "unlock_level": 15,
+      "bottle_topology": "Vine-Wrapped & Ice-Locked Tubes",
+      "core_mechanics": "Break ice blocks, clear vines, and lift mystery bags",
+      "level_count": 450
+    },
+    {
+      "mode_id": 7,
+      "mode_code": "STREAK_GOAL_META",
+      "mode_name_vi": "Chuỗi Ngày Chơi Liên Tiếp & Hộp Vàng (Streak & GoldBoxPop)",
+      "category": "Retention Meta",
+      "unlock_level": 5,
+      "bottle_topology": "7/14/30/90-Day Streak Goal Selector",
+      "core_mechanics": "Select streak goals for up to 1,050 GoldCoins",
+      "level_count": 90
+    }
+  ],
+  "dim_iap_catalog": [
+    {
+      "product_id": 1,
+      "sku_code": "nextai_water_remove_ads",
+      "legacy_sku_code": "water_lite_remove_ads_google",
+      "product_name": "NextAI Remove Ads Forever (VIP Pass)",
+      "product_type": "NON_CONSUMABLE",
+      "price_usd": 3.99,
+      "price_cents": 399,
+      "coins_granted": 0,
+      "remove_ads_permanent": 1
+    },
+    {
+      "product_id": 2,
+      "sku_code": "nextai_water_500_coin",
+      "legacy_sku_code": "water_lite_500_coin_google",
+      "product_name": "500 NextAI Gold Coins Pack",
+      "product_type": "CONSUMABLE",
+      "price_usd": 0.99,
+      "price_cents": 99,
+      "coins_granted": 500,
+      "remove_ads_permanent": 0
+    },
+    {
+      "product_id": 3,
+      "sku_code": "nextai_water_1200_coin",
+      "legacy_sku_code": "water_lite_1200_coin_google",
+      "product_name": "1,200 NextAI Gold Coins Pack",
+      "product_type": "CONSUMABLE",
+      "price_usd": 1.99,
+      "price_cents": 199,
+      "coins_granted": 1200,
+      "remove_ads_permanent": 0
+    },
+    {
+      "product_id": 4,
+      "sku_code": "nextai_water_4000_coin",
+      "legacy_sku_code": "water_lite_4000_coin_google",
+      "product_name": "4,000 NextAI Gold Coins Pack",
+      "product_type": "CONSUMABLE",
+      "price_usd": 4.99,
+      "price_cents": 499,
+      "coins_granted": 4000,
+      "remove_ads_permanent": 0
+    },
+    {
+      "product_id": 5,
+      "sku_code": "nextai_water_6300_coin",
+      "legacy_sku_code": "water_lite_6300_coin_google",
+      "product_name": "6,300 NextAI Gold Coins Pack",
+      "product_type": "CONSUMABLE",
+      "price_usd": 6.99,
+      "price_cents": 699,
+      "coins_granted": 6300,
+      "remove_ads_permanent": 0
+    },
+    {
+      "product_id": 6,
+      "sku_code": "nextai_water_10000_coin",
+      "legacy_sku_code": "water_lite_10000_coin_google",
+      "product_name": "10,000 NextAI Gold Coins Pack",
+      "product_type": "CONSUMABLE",
+      "price_usd": 9.99,
+      "price_cents": 999,
+      "coins_granted": 10000,
+      "remove_ads_permanent": 0
+    }
+  ],
+  "dim_ab_experiments": [
+    {
+      "exp_id": "EXP_NEXTAI_V4_01",
+      "cohort_group": "nextai_ab_v4_balanced",
+      "description": "Balanced Campaign + Pixel BigBottle + BFS Hint HUD",
+      "inter_ad_cooldown_sec": 120,
+      "bfs_hint_enabled": 1,
+      "early_fruit_mode_unlock": 0
+    },
+    {
+      "exp_id": "EXP_NEXTAI_V4_02",
+      "cohort_group": "nextai_ab_v4_fruit_early",
+      "description": "Early Fruit Fizz & Ice Cube Physics Unlock at Level 5",
+      "inter_ad_cooldown_sec": 150,
+      "bfs_hint_enabled": 1,
+      "early_fruit_mode_unlock": 1
+    },
+    {
+      "exp_id": "EXP_NEXTAI_V4_03",
+      "cohort_group": "nextai_ab_v4_sand_sculpture",
+      "description": "Granular Sand Filler Priority Cohort",
+      "inter_ad_cooldown_sec": 120,
+      "bfs_hint_enabled": 1,
+      "early_fruit_mode_unlock": 0
+    },
+    {
+      "exp_id": "EXP_NEXTAI_V4_04",
+      "cohort_group": "nextai_ab_v4_snake_vine",
+      "description": "High Challenge Snake, Fish & Vine Obstacle Cohort",
+      "inter_ad_cooldown_sec": 180,
+      "bfs_hint_enabled": 1,
+      "early_fruit_mode_unlock": 0
+    }
+  ],
+  "dim_big_bottles": [
+    {
+      "bottle_id": 122,
+      "bottle_name": "Royal Greek Amphora #122",
+      "bottle_category": "MAIN_LEVEL_REDUCED",
+      "canvas_width": 640,
+      "canvas_height": 644,
+      "formal_capacity": 36,
+      "filler_bottom": 152,
+      "filler_top": 521,
+      "pour_single_angle": 10,
+      "prepare_rotate_angle": 63,
+      "width_list_json": "[170, 170, 171, 172, 173, 173, 174, 175, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 194, 195, 196, 197, 198, 199, 200, 201, 202, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 241, 242, 243, 244, 245, 246, 247, 247, 248, 249, 250, 251, 251, 252, 253, 254, 254, 255, 256, 257, 257, 258, 259, 259, 260, 261, 261, 262, 263, 263, 264, 265, 265, 266, 267, 267, 268, 268, 269, 269, 270, 271, 271, 272, 272, 273, 273, 274, 274, 275, 275, 276, 276, 276, 277, 277, 278, 278, 279, 279, 279, 280, 280, 280, 281, 281, 282, 282, 282, 283, 283, 283, 283, 284, 284, 284, 285, 285, 285, 285, 286, 286, 286, 286, 286, 287, 287, 287, 287, 287, 288, 288, 288, 288, 288, 288, 288, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 288, 288, 288, 288, 288, 288, 288, 287, 287, 287, 287, 287, 286, 286, 286, 286, 286, 285, 285, 285, 285, 284, 284, 284, 283, 283, 283, 283, 282, 282, 282, 281, 281, 280, 280, 280, 279, 279, 279, 278, 278, 277, 277, 276, 276, 276, 275, 275, 274, 274, 273, 273, 272, 272, 271, 271, 270, 269, 269, 268, 268, 267, 267, 266, 265, 265, 264, 263, 263, 262, 261, 261, 260, 259, 259, 258, 257, 257, 256, 255, 254, 254, 253, 252, 251, 251, 250, 249, 248, 247, 247, 246, 245, 244, 243, 242, 241, 241, 240, 239, 238, 237, 236, 235, 234, 233, 232, 231, 230, 230, 229, 228, 227, 226, 225, 224, 223, 222, 221, 219, 218, 217, 216, 215, 214, 213, 212, 211, 210, 209, 208, 207, 206, 205, 204, 202, 201, 200, 199, 198, 197, 196, 195, 194, 192, 191, 190, 189, 188, 187, 186, 185, 184, 183, 182, 181, 179, 178, 177, 176, 175, 174, 173, 173, 172, 171, 170, 170]"
+    },
+    {
+      "bottle_id": 204,
+      "bottle_name": "Multi-Layer Lotus Vessel #204",
+      "bottle_category": "SPECIAL_COMBINE_CONTAINER",
+      "canvas_width": 640,
+      "canvas_height": 644,
+      "formal_capacity": 40,
+      "filler_bottom": 140,
+      "filler_top": 530,
+      "pour_single_angle": 10,
+      "prepare_rotate_angle": 63,
+      "width_list_json": "[120, 123, 126, 129, 132, 134, 137, 140, 143, 146, 149, 152, 154, 157, 160, 162, 165, 167, 170, 172, 174, 176, 178, 180, 182, 184, 186, 187, 189, 190, 192, 193, 194, 195, 196, 197, 198, 198, 199, 200, 200, 200, 201, 201, 201, 201, 201, 201, 200, 200, 200, 199, 199, 198, 198, 197, 197, 196, 195, 194, 194, 193, 192, 191, 190, 189, 188, 188, 187, 186, 185, 184, 184, 183, 182, 182, 181, 180, 180, 179, 179, 179, 178, 178, 178, 178, 178, 178, 178, 179, 179, 180, 180, 181, 181, 182, 183, 184, 185, 187, 188, 189, 191, 192, 194, 196, 197, 199, 201, 203, 206, 208, 210, 213, 215, 218, 220, 223, 225, 228, 231, 234, 237, 240, 243, 245, 248, 251, 254, 257, 261, 264, 267, 270, 273, 275, 278, 281, 284, 287, 290, 293, 295, 298, 301, 303, 306, 308, 310, 313, 315, 317, 319, 321, 323, 325, 326, 328, 329, 331, 332, 333, 334, 335, 336, 337, 338, 339, 339, 340, 340, 340, 341, 341, 341, 341, 341, 341, 340, 340, 340, 339, 339, 338, 338, 337, 336, 336, 335, 334, 333, 332, 332, 331, 330, 328, 325, 322, 319, 316, 313, 310, 307, 304, 301, 299, 296, 293, 291, 288, 285, 283, 281, 278, 276, 274, 272, 270, 268, 266, 264, 263, 261, 259, 258, 257, 256, 254, 253, 252, 252, 251, 250, 250, 249, 249, 249, 248, 248, 248, 248, 248, 248, 249, 249, 249, 250, 250, 251, 251, 252, 253, 254, 254, 255, 256, 257, 258, 258, 259, 260, 261, 262, 263, 263, 264, 265, 266, 266, 267, 268, 268, 269, 269, 270, 270, 270, 271, 271, 271, 271, 271, 271, 270, 270, 270, 269, 269, 268, 267, 266, 265, 264, 263, 262, 260, 259, 258, 256, 254, 252, 251, 249, 247, 244, 242, 240, 238, 235, 233, 230, 228, 225, 222, 219, 217, 214, 211, 208, 205, 202, 199, 196, 193, 190, 187, 184, 181, 178, 175, 172, 169, 166, 163, 161, 158, 155, 152, 150, 147, 145, 142, 140, 138, 135, 133, 131, 129, 127, 125, 124, 122, 120, 119, 118, 116, 115, 114, 113, 112, 111, 111, 110, 109, 109, 109, 108, 108, 108, 108, 108, 108, 109, 109, 109, 110, 110, 110, 111, 112, 112, 113, 114, 115, 115, 116, 117, 118, 119, 119]"
+    },
+    {
+      "bottle_id": 245,
+      "bottle_name": "Sahara Sand Hourglass #245",
+      "bottle_category": "SAND_MAIN_LEVEL",
+      "canvas_width": 640,
+      "canvas_height": 644,
+      "formal_capacity": 36,
+      "filler_bottom": 148,
+      "filler_top": 518,
+      "pour_single_angle": 12,
+      "prepare_rotate_angle": 65,
+      "width_list_json": "[90, 97, 100, 103, 106, 108, 110, 113, 114, 116, 118, 120, 121, 123, 124, 126, 127, 128, 130, 131, 132, 133, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 156, 157, 158, 159, 160, 160, 161, 162, 163, 164, 164, 165, 166, 167, 167, 168, 169, 169, 170, 171, 172, 172, 173, 174, 174, 175, 176, 176, 177, 178, 178, 179, 179, 180, 181, 181, 182, 182, 183, 184, 184, 185, 185, 186, 186, 187, 188, 188, 189, 189, 190, 190, 191, 191, 192, 192, 193, 193, 194, 194, 195, 195, 196, 196, 197, 197, 198, 198, 199, 199, 200, 200, 201, 201, 202, 202, 202, 203, 203, 204, 204, 205, 205, 205, 206, 206, 207, 207, 208, 208, 208, 209, 209, 210, 210, 210, 211, 211, 211, 212, 212, 213, 213, 213, 214, 214, 214, 215, 215, 216, 216, 216, 217, 217, 217, 218, 218, 218, 219, 219, 219, 220, 220, 220, 221, 221, 221, 222, 222, 222, 222, 223, 223, 223, 224, 224, 224, 225, 225, 225, 225, 226, 226, 226, 227, 227, 227, 227, 228, 228, 228, 228, 229, 229, 229, 230, 230, 230, 230, 231, 231, 231, 231, 232, 232, 232, 232, 232, 233, 233, 233, 233, 234, 234, 234, 234, 235, 235, 235, 235, 235, 236, 236, 236, 236, 236, 237, 237, 237, 237, 237, 238, 238, 238, 238, 238, 239, 239, 239, 239, 239, 240, 240, 240, 240, 240, 240, 241, 241, 241, 241, 241, 242, 242, 242, 242, 242, 242, 242, 243, 243, 243, 243, 243, 243, 244, 244, 244, 244, 244, 244, 244, 245, 245, 245, 245, 245, 245, 245, 245, 246, 246, 246, 246, 246, 246, 246, 246, 247, 247, 247, 247, 247, 247, 247, 247, 247, 248, 248, 248, 248, 248, 248, 248, 248, 248, 248, 249, 249, 249, 249, 249, 249, 249, 249, 249, 249, 249, 250, 250, 250, 250, 250, 250, 250, 250, 250, 250, 250, 250, 250, 250, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 251, 252, 252, 252, 252, 252, 252, 252, 252, 252, 252, 252, 252, 252, 252, 252]"
+    },
+    {
+      "bottle_id": 320,
+      "bottle_name": "Citrus Ice Fizz Goblet #320",
+      "bottle_category": "FRUIT_BOTTLE_FIZZ",
+      "canvas_width": 640,
+      "canvas_height": 644,
+      "formal_capacity": 32,
+      "filler_bottom": 160,
+      "filler_top": 510,
+      "pour_single_angle": 10,
+      "prepare_rotate_angle": 60,
+      "width_list_json": "[110, 111, 112, 114, 115, 117, 118, 120, 121, 123, 124, 125, 127, 128, 130, 131, 133, 134, 136, 137, 138, 140, 141, 143, 144, 146, 147, 148, 150, 151, 153, 154, 156, 157, 158, 160, 161, 163, 164, 165, 167, 168, 170, 171, 172, 174, 175, 176, 178, 179, 180, 182, 183, 184, 186, 187, 188, 190, 191, 192, 194, 195, 196, 198, 199, 200, 201, 203, 204, 205, 206, 208, 209, 210, 211, 213, 214, 215, 216, 217, 219, 220, 221, 222, 223, 225, 226, 227, 228, 229, 230, 231, 232, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 260, 261, 262, 263, 264, 265, 266, 266, 267, 268, 269, 270, 270, 271, 272, 273, 273, 274, 275, 276, 276, 277, 278, 278, 279, 280, 280, 281, 282, 282, 283, 283, 284, 284, 285, 286, 286, 287, 287, 288, 288, 289, 289, 290, 290, 291, 291, 291, 292, 292, 293, 293, 293, 294, 294, 294, 295, 295, 295, 296, 296, 296, 296, 297, 297, 297, 297, 298, 298, 298, 298, 298, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 299, 298, 298, 298, 298, 298, 298, 297, 297, 297, 297, 296, 296, 296, 296, 295, 295, 295, 294, 294, 294, 293, 293, 292, 292, 292, 291, 291, 290, 290, 289, 289, 288, 288, 287, 287, 286, 286, 285, 285, 284, 284, 283, 283, 282, 281, 281, 280, 279, 279, 278, 277, 277, 276, 275, 275, 274, 273, 272, 272, 271, 270, 269, 269, 268, 267, 266, 265, 264, 264, 263, 262, 261, 260, 259, 258, 257, 256, 256, 255, 254, 253, 252, 251, 250, 249, 248, 247, 246, 245, 244, 243, 242, 241, 240, 239, 237, 236, 235, 234, 233, 232, 231, 230, 229, 228, 226, 225, 224, 223, 222, 221, 219, 218, 217, 216, 215, 213, 212, 211, 210, 208, 207, 206, 205, 203, 202, 201, 200, 198, 197, 196]"
+    },
+    {
+      "bottle_id": 321,
+      "bottle_name": "Strawberry Kiwi Fizz Chalice #321",
+      "bottle_category": "FRUIT_BOTTLE_FIZZ",
+      "canvas_width": 640,
+      "canvas_height": 644,
+      "formal_capacity": 36,
+      "filler_bottom": 155,
+      "filler_top": 515,
+      "pour_single_angle": 10,
+      "prepare_rotate_angle": 62,
+      "width_list_json": "[170, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 188, 189, 190, 191, 192, 193, 194, 195, 197, 198, 199, 200, 201, 202, 203, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 241, 242, 243, 244, 245, 246, 247, 248, 248, 249, 250, 251, 252, 252, 253, 254, 255, 255, 256, 257, 258, 258, 259, 260, 261, 261, 262, 263, 263, 264, 265, 265, 266, 266, 267, 268, 268, 269, 269, 270, 271, 271, 272, 272, 273, 273, 274, 274, 275, 275, 276, 276, 277, 277, 277, 278, 278, 279, 279, 280, 280, 280, 281, 281, 281, 282, 282, 282, 283, 283, 283, 284, 284, 284, 285, 285, 285, 285, 286, 286, 286, 286, 286, 287, 287, 287, 287, 287, 288, 288, 288, 288, 288, 288, 288, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 289, 288, 288, 288, 288, 288, 288, 288, 287, 287, 287, 287, 287, 286, 286, 286, 286, 286, 285, 285, 285, 285, 284, 284, 284, 283, 283, 283, 282, 282, 282, 281, 281, 281, 280, 280, 280, 279, 279, 278, 278, 277, 277, 277, 276, 276, 275, 275, 274, 274, 273, 273, 272, 272, 271, 271, 270, 269, 269, 268, 268, 267, 266, 266, 265, 265, 264, 263, 263, 262, 261, 261, 260, 259, 258, 258, 257, 256, 255, 255, 254, 253, 252, 252, 251, 250, 249, 248, 248, 247, 246, 245, 244, 243, 242, 241, 241, 240, 239, 238, 237, 236, 235, 234, 233, 232, 231, 230, 229, 228, 227, 226, 225, 224, 223, 222, 221, 220, 219, 218, 217, 216, 214, 213, 212, 211, 210, 209, 208, 207, 206, 205, 203, 202, 201, 200, 199, 198, 197, 195, 194, 193, 192, 191, 190, 189, 188, 186, 185, 184, 183, 182, 181, 180, 179, 178, 177, 176, 175, 174, 173, 172, 171, 170, 170]"
+    },
+    {
+      "bottle_id": 322,
+      "bottle_name": "Emerald Snake Coiled Decanter #322",
+      "bottle_category": "SNAKE_FISH_CONTAINER",
+      "canvas_width": 640,
+      "canvas_height": 644,
+      "formal_capacity": 36,
+      "filler_bottom": 150,
+      "filler_top": 520,
+      "pour_single_angle": 11,
+      "prepare_rotate_angle": 64,
+      "width_list_json": "[120, 123, 126, 129, 132, 135, 138, 141, 145, 147, 150, 153, 156, 159, 162, 164, 167, 169, 172, 174, 176, 179, 181, 183, 184, 186, 188, 190, 191, 192, 194, 195, 196, 197, 198, 198, 199, 200, 200, 200, 201, 201, 201, 201, 201, 201, 200, 200, 200, 199, 199, 198, 197, 197, 196, 195, 194, 193, 193, 192, 191, 190, 189, 188, 187, 186, 186, 185, 184, 183, 182, 182, 181, 180, 180, 179, 179, 179, 178, 178, 178, 178, 178, 178, 179, 179, 179, 180, 181, 181, 182, 183, 184, 185, 187, 188, 189, 191, 193, 195, 196, 198, 200, 203, 205, 207, 210, 212, 215, 217, 220, 223, 226, 229, 232, 234, 238, 241, 244, 247, 250, 253, 256, 260, 263, 266, 269, 272, 275, 278, 281, 285, 287, 290, 293, 296, 299, 302, 304, 307, 309, 312, 314, 316, 319, 321, 323, 324, 326, 328, 330, 331, 332, 334, 335, 336, 337, 338, 338, 339, 340, 340, 340, 341, 341, 341, 341, 341, 341, 340, 340, 340, 339, 339, 338, 337, 337, 336, 335, 334, 333, 333, 332, 331, 330, 328, 325, 322, 318, 315, 312, 309, 306, 303, 300, 297, 294, 291, 289, 286, 283, 281, 278, 276, 274, 272, 269, 267, 265, 264, 262, 260, 259, 257, 256, 255, 254, 253, 252, 251, 250, 250, 249, 249, 248, 248, 248, 248, 248, 248, 249, 249, 249, 250, 250, 251, 251, 252, 253, 253, 254, 255, 256, 257, 258, 259, 260, 260, 261, 262, 263, 264, 265, 266, 266, 267, 268, 268, 269, 269, 270, 270, 270, 271, 271, 271, 271, 271, 271, 270, 270, 269, 269, 268, 267, 266, 265, 264, 263, 262, 260, 259, 257, 255, 254, 252, 250, 247, 245, 243, 241, 238, 236, 233, 230, 228, 225, 222, 219, 216, 213, 210, 207, 204, 201, 197, 194, 191, 188, 185, 182, 178, 175, 172, 169, 166, 163, 160, 157, 154, 151, 149, 146, 143, 141, 138, 136, 134, 132, 129, 127, 125, 124, 122, 120, 119, 117, 116, 115, 114, 113, 112, 111, 110, 110, 109, 109, 108, 108, 108, 108, 108, 108, 109, 109, 109, 110, 110, 111, 111, 112, 113, 113, 114, 115, 116, 117, 118, 119, 119]"
+    }
+  ],
+  "fact_iap_transactions": [
+    {
+      "transaction_id": "TX_NEXTAI_1001",
+      "order_id": "GPA.3301-NEXTAI-0001",
+      "player_id": "PLY_NEXTAI_002",
+      "sku_code": "nextai_water_remove_ads",
+      "price_usd": 3.99,
+      "coins_awarded": 0,
+      "vip_awarded": 1,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1002",
+      "order_id": "GPA.3301-NEXTAI-0002",
+      "player_id": "PLY_NEXTAI_003",
+      "sku_code": "nextai_water_500_coin",
+      "price_usd": 0.99,
+      "coins_awarded": 500,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1003",
+      "order_id": "GPA.3301-NEXTAI-0003",
+      "player_id": "PLY_NEXTAI_004",
+      "sku_code": "nextai_water_remove_ads",
+      "price_usd": 3.99,
+      "coins_awarded": 0,
+      "vip_awarded": 1,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1004",
+      "order_id": "GPA.3301-NEXTAI-0004",
+      "player_id": "PLY_NEXTAI_004",
+      "sku_code": "nextai_water_10000_coin",
+      "price_usd": 9.99,
+      "coins_awarded": 10000,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1005",
+      "order_id": "GPA.3301-NEXTAI-0005",
+      "player_id": "PLY_NEXTAI_004",
+      "sku_code": "nextai_water_1200_coin",
+      "price_usd": 1.99,
+      "coins_awarded": 1200,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1006",
+      "order_id": "GPA.TEST-IDEMPOTENCY-1793078614803",
+      "player_id": "PLY_NEXTAI_001",
+      "sku_code": "nextai_water_500_coin",
+      "price_usd": 0.99,
+      "coins_awarded": 500,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T05:23:34.804Z"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1007",
+      "order_id": "GPA.TEST-IDEMPOTENCY-1793088435635",
+      "player_id": "PLY_NEXTAI_001",
+      "sku_code": "nextai_water_500_coin",
+      "price_usd": 0.99,
+      "coins_awarded": 500,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T08:07:15.636Z"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1008",
+      "order_id": "GPA.TEST-IDEMPOTENCY-1793088864572",
+      "player_id": "PLY_NEXTAI_001",
+      "sku_code": "nextai_water_500_coin",
+      "price_usd": 0.99,
+      "coins_awarded": 500,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T08:14:24.572Z"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1009",
+      "order_id": "GPA.TEST-IDEMPOTENCY-1793092596248",
+      "player_id": "PLY_NEXTAI_001",
+      "sku_code": "nextai_water_500_coin",
+      "price_usd": 0.99,
+      "coins_awarded": 500,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T09:16:36.249Z"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1010",
+      "order_id": "GPA.TEST-IDEMPOTENCY-1793096949763",
+      "player_id": "PLY_NEXTAI_001",
+      "sku_code": "nextai_water_500_coin",
+      "price_usd": 0.99,
+      "coins_awarded": 500,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T10:29:09.764Z"
+    },
+    {
+      "transaction_id": "TX_NEXTAI_1011",
+      "order_id": "GPA.TEST-IDEMPOTENCY-1793100676479",
+      "player_id": "PLY_NEXTAI_001",
+      "sku_code": "nextai_water_500_coin",
+      "price_usd": 0.99,
+      "coins_awarded": 500,
+      "vip_awarded": 0,
+      "verification_status": "VERIFIED",
+      "verified_at": "2026-10-27T11:31:16.481Z"
+    }
+  ],
+  "fact_telemetry_events": [
+    {
+      "event_id": 1,
+      "player_id": "PLY_NEXTAI_001",
+      "mode_code": "MAIN_LEVEL_REDUCED",
+      "level_number": 51,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 14,
+      "optimal_bfs_moves": 12,
+      "duration_sec": 48,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "event_id": 2,
+      "player_id": "PLY_NEXTAI_002",
+      "mode_code": "SAND_MAIN_LEVEL",
+      "level_number": 177,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 19,
+      "optimal_bfs_moves": 17,
+      "duration_sec": 74,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "event_id": 3,
+      "player_id": "PLY_NEXTAI_003",
+      "mode_code": "FRUIT_BOTTLE_FIZZ",
+      "level_number": 93,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 16,
+      "optimal_bfs_moves": 15,
+      "duration_sec": 62,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "event_id": 4,
+      "player_id": "PLY_NEXTAI_004",
+      "mode_code": "SNAKE_FISH_CONTAINER",
+      "level_number": 379,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 22,
+      "optimal_bfs_moves": 20,
+      "duration_sec": 91,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "event_id": 5,
+      "player_id": "PLY_NEXTAI_004",
+      "mode_code": "SPECIAL_COMBINE_CONTAINER",
+      "level_number": 380,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 25,
+      "optimal_bfs_moves": 22,
+      "duration_sec": 105,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "event_id": 6,
+      "player_id": "PLY_NEXTAI_002",
+      "mode_code": "VINE_ICE_LIFT_BAG",
+      "level_number": 178,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 18,
+      "optimal_bfs_moves": 16,
+      "duration_sec": 69,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "event_id": 7,
+      "player_id": "PLY_NEXTAI_005",
+      "mode_code": "STREAK_GOAL_META",
+      "level_number": 31,
+      "event_type": "STREAK_CLAIM",
+      "moves_taken": 0,
+      "optimal_bfs_moves": 0,
+      "duration_sec": 5,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "event_id": 8,
+      "player_id": "PLY_NEXTAI_001",
+      "mode_code": "MAIN_LEVEL_REDUCED",
+      "level_number": 53,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 13,
+      "optimal_bfs_moves": 12,
+      "duration_sec": 40,
+      "created_at": "2026-10-27T05:23:34.791Z"
+    },
+    {
+      "event_id": 9,
+      "player_id": "PLY_NEXTAI_001",
+      "mode_code": "MAIN_LEVEL_REDUCED",
+      "level_number": 53,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 13,
+      "optimal_bfs_moves": 12,
+      "duration_sec": 40,
+      "created_at": "2026-10-27T08:07:15.620Z"
+    },
+    {
+      "event_id": 10,
+      "player_id": "PLY_NEXTAI_001",
+      "mode_code": "MAIN_LEVEL_REDUCED",
+      "level_number": 53,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 13,
+      "optimal_bfs_moves": 12,
+      "duration_sec": 40,
+      "created_at": "2026-10-27T08:14:24.564Z"
+    },
+    {
+      "event_id": 11,
+      "player_id": "PLY_NEXTAI_001",
+      "mode_code": "MAIN_LEVEL_REDUCED",
+      "level_number": 53,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 13,
+      "optimal_bfs_moves": 12,
+      "duration_sec": 40,
+      "created_at": "2026-10-27T09:16:36.238Z"
+    },
+    {
+      "event_id": 12,
+      "player_id": "PLY_NEXTAI_001",
+      "mode_code": "MAIN_LEVEL_REDUCED",
+      "level_number": 53,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 13,
+      "optimal_bfs_moves": 12,
+      "duration_sec": 40,
+      "created_at": "2026-10-27T10:29:09.751Z"
+    },
+    {
+      "event_id": 13,
+      "player_id": "PLY_NEXTAI_001",
+      "mode_code": "MAIN_LEVEL_REDUCED",
+      "level_number": 53,
+      "event_type": "LEVEL_WIN",
+      "moves_taken": 13,
+      "optimal_bfs_moves": 12,
+      "duration_sec": 40,
+      "created_at": "2026-10-27T11:31:16.464Z"
+    }
+  ],
+  "fact_ad_impressions": [
+    {
+      "impression_id": 1,
+      "player_id": "PLY_NEXTAI_001",
+      "ad_slot_id": "NEXTAI_ADMOB_REWARDED",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
+      "simulated_ecpm_usd": 0.025,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "impression_id": 2,
+      "player_id": "PLY_NEXTAI_003",
+      "ad_slot_id": "NEXTAI_ADMOB_INTERSTITIAL",
+      "ad_format": "INTERSTITIAL",
+      "test_unit_id": "ca-app-pub-3940256099942544/1033173712",
+      "simulated_ecpm_usd": 0.015,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "impression_id": 3,
+      "player_id": "PLY_NEXTAI_005",
+      "ad_slot_id": "NEXTAI_ADMOB_BANNER",
+      "ad_format": "BANNER",
+      "test_unit_id": "ca-app-pub-3940256099942544/6300978111",
+      "simulated_ecpm_usd": 0.003,
+      "created_at": "2026-10-27T05:21:00.696618+00:00"
+    },
+    {
+      "impression_id": 4,
+      "player_id": "PLY_NEXTAI_001",
+      "ad_slot_id": "NEXTAI_ADMOB_REWARDED",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
+      "simulated_ecpm_usd": 0.025,
+      "created_at": "2026-10-27T05:23:34.795Z"
+    },
+    {
+      "impression_id": 5,
+      "player_id": "PLY_NEXTAI_001",
+      "ad_slot_id": "NEXTAI_ADMOB_REWARDED",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
+      "simulated_ecpm_usd": 0.025,
+      "created_at": "2026-10-27T08:07:15.624Z"
+    },
+    {
+      "impression_id": 6,
+      "player_id": "PLY_NEXTAI_001",
+      "ad_slot_id": "NEXTAI_ADMOB_REWARDED",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
+      "simulated_ecpm_usd": 0.025,
+      "created_at": "2026-10-27T08:14:24.567Z"
+    },
+    {
+      "impression_id": 7,
+      "player_id": "PLY_NEXTAI_001",
+      "ad_slot_id": "NEXTAI_ADMOB_REWARDED",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
+      "simulated_ecpm_usd": 0.025,
+      "created_at": "2026-10-27T09:16:36.242Z"
+    },
+    {
+      "impression_id": 8,
+      "player_id": "PLY_NEXTAI_001",
+      "ad_slot_id": "NEXTAI_ADMOB_REWARDED",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
+      "simulated_ecpm_usd": 0.025,
+      "created_at": "2026-10-27T10:29:09.754Z"
+    },
+    {
+      "impression_id": 9,
+      "player_id": "PLY_NEXTAI_001",
+      "ad_slot_id": "NEXTAI_ADMOB_REWARDED",
+      "ad_format": "REWARDED_VIDEO",
+      "test_unit_id": "ca-app-pub-3940256099942544/5224354917",
+      "simulated_ecpm_usd": 0.025,
+      "created_at": "2026-10-27T11:31:16.469Z"
+    }
+  ],
+  "fact_crash_feedback": [
+    {
+      "report_id": 1,
+      "player_id": "PLY_NEXTAI_001",
+      "report_type": "FEEDBACK",
+      "app_version": "2.0.0",
+      "device_model": "Samsung SM-A505F",
+      "message": "Automated integration test feedback",
+      "created_at": "2026-10-27T05:23:34.798Z"
+    },
+    {
+      "report_id": 2,
+      "player_id": "PLY_NEXTAI_001",
+      "report_type": "FEEDBACK",
+      "app_version": "2.0.0",
+      "device_model": "Samsung SM-A505F",
+      "message": "Automated integration test feedback",
+      "created_at": "2026-10-27T08:07:15.629Z"
+    },
+    {
+      "report_id": 3,
+      "player_id": "PLY_NEXTAI_001",
+      "report_type": "FEEDBACK",
+      "app_version": "2.0.0",
+      "device_model": "Samsung SM-A505F",
+      "message": "Automated integration test feedback",
+      "created_at": "2026-10-27T08:14:24.569Z"
+    },
+    {
+      "report_id": 4,
+      "player_id": "PLY_NEXTAI_001",
+      "report_type": "FEEDBACK",
+      "app_version": "2.0.0",
+      "device_model": "Samsung SM-A505F",
+      "message": "Automated integration test feedback",
+      "created_at": "2026-10-27T09:16:36.245Z"
+    },
+    {
+      "report_id": 5,
+      "player_id": "PLY_NEXTAI_001",
+      "report_type": "FEEDBACK",
+      "app_version": "2.0.0",
+      "device_model": "Samsung SM-A505F",
+      "message": "Automated integration test feedback",
+      "created_at": "2026-10-27T10:29:09.759Z"
+    },
+    {
+      "report_id": 6,
+      "player_id": "PLY_NEXTAI_001",
+      "report_type": "FEEDBACK",
+      "app_version": "2.0.0",
+      "device_model": "Samsung SM-A505F",
+      "message": "Automated integration test feedback",
+      "created_at": "2026-10-27T11:31:16.473Z"
+    }
+  ],
+  "olap_views": {
+    "vw_olap_cohort_ltv": [
+      {
+        "cohort_group": "nextai_ab_v4_fruit_early",
+        "total_players": 2,
+        "avg_level_reached": 217,
+        "avg_streak_days": 33.5,
+        "vip_players_count": 1,
+        "total_iap_revenue_usd": 21.9,
+        "total_ad_revenue_usd": 3.52,
+        "combined_ltv_usd": 25.42,
+        "arpu_usd": 12.71
+      },
+      {
+        "cohort_group": "nextai_ab_v4_sand_sculpture",
+        "total_players": 2,
+        "avg_level_reached": 89.5,
+        "avg_streak_days": 7.5,
+        "vip_players_count": 1,
+        "total_iap_revenue_usd": 3.99,
+        "total_ad_revenue_usd": 1.31,
+        "combined_ltv_usd": 5.3,
+        "arpu_usd": 2.65
+      },
+      {
+        "cohort_group": "nextai_ab_v4_snake_vine",
+        "total_players": 1,
+        "avg_level_reached": 94,
+        "avg_streak_days": 5,
+        "vip_players_count": 0,
+        "total_iap_revenue_usd": 0.99,
+        "total_ad_revenue_usd": 0.74,
+        "combined_ltv_usd": 1.73,
+        "arpu_usd": 1.73
+      },
+      {
+        "cohort_group": "nextai_ab_v4_balanced",
+        "total_players": 1,
+        "avg_level_reached": 31,
+        "avg_streak_days": 3,
+        "vip_players_count": 0,
+        "total_iap_revenue_usd": 0,
+        "total_ad_revenue_usd": 0.19,
+        "combined_ltv_usd": 0.19,
+        "arpu_usd": 0.19
+      }
+    ],
+    "vw_olap_mode_funnel": [
+      {
+        "mode_code": "MAIN_LEVEL_REDUCED",
+        "mode_name_vi": "Chiến Dịch Chính & Điêu Khắc Bình Lớn (MainLevel + BigBottle)",
+        "category": "Core Campaign",
+        "total_sessions": 7,
+        "wins_count": 7,
+        "avg_player_moves": 13.1,
+        "avg_bfs_optimal_moves": 12,
+        "avg_duration_sec": 41.1
+      },
+      {
+        "mode_code": "SAND_MAIN_LEVEL",
+        "mode_name_vi": "Chế Độ Rót Cát Điêu Khắc Bình (BigSandFiller Mode)",
+        "category": "Visual Variant Mode",
+        "total_sessions": 1,
+        "wins_count": 1,
+        "avg_player_moves": 19,
+        "avg_bfs_optimal_moves": 17,
+        "avg_duration_sec": 74
+      },
+      {
+        "mode_code": "FRUIT_BOTTLE_FIZZ",
+        "mode_name_vi": "Chế Độ Ly Nước Trái Cây Đá Viên & Sủi Bọt (FruitBottle)",
+        "category": "Themed Physics Mode",
+        "total_sessions": 1,
+        "wins_count": 1,
+        "avg_player_moves": 16,
+        "avg_bfs_optimal_moves": 15,
+        "avg_duration_sec": 62
+      },
+      {
+        "mode_code": "SNAKE_FISH_CONTAINER",
+        "mode_name_vi": "Chế Độ Bình Rắn & Cá Bơi (Snake & Fish Spine Mode)",
+        "category": "Animated Obstacle Mode",
+        "total_sessions": 1,
+        "wins_count": 1,
+        "avg_player_moves": 22,
+        "avg_bfs_optimal_moves": 20,
+        "avg_duration_sec": 91
+      },
+      {
+        "mode_code": "SPECIAL_COMBINE_CONTAINER",
+        "mode_name_vi": "Chế Độ Bình Ghép Đa Tầng (SpecialCombineContainer)",
+        "category": "Special Topology Mode",
+        "total_sessions": 1,
+        "wins_count": 1,
+        "avg_player_moves": 25,
+        "avg_bfs_optimal_moves": 22,
+        "avg_duration_sec": 105
+      },
+      {
+        "mode_code": "VINE_ICE_LIFT_BAG",
+        "mode_name_vi": "Chướng Ngại Vật Dây Leo, Đóng Băng & Túi Kéo (Vine / Ice / LiftBag)",
+        "category": "Obstacle Mechanic",
+        "total_sessions": 1,
+        "wins_count": 1,
+        "avg_player_moves": 18,
+        "avg_bfs_optimal_moves": 16,
+        "avg_duration_sec": 69
+      },
+      {
+        "mode_code": "STREAK_GOAL_META",
+        "mode_name_vi": "Chuỗi Ngày Chơi Liên Tiếp & Hộp Vàng (Streak & GoldBoxPop)",
+        "category": "Retention Meta",
+        "total_sessions": 1,
+        "wins_count": 0,
+        "avg_player_moves": 0,
+        "avg_bfs_optimal_moves": 0,
+        "avg_duration_sec": 5
+      }
+    ],
+    "vw_olap_iap_revenue": [
+      {
+        "sku_code": "nextai_water_remove_ads",
+        "product_name": "NextAI Remove Ads Forever (VIP Pass)",
+        "price_usd": 3.99,
+        "transactions_count": 2,
+        "gross_revenue_usd": 7.98,
+        "total_coins_minted": 0
+      },
+      {
+        "sku_code": "nextai_water_500_coin",
+        "product_name": "500 NextAI Gold Coins Pack",
+        "price_usd": 0.99,
+        "transactions_count": 7,
+        "gross_revenue_usd": 6.93,
+        "total_coins_minted": 3500
+      },
+      {
+        "sku_code": "nextai_water_1200_coin",
+        "product_name": "1,200 NextAI Gold Coins Pack",
+        "price_usd": 1.99,
+        "transactions_count": 1,
+        "gross_revenue_usd": 1.99,
+        "total_coins_minted": 1200
+      },
+      {
+        "sku_code": "nextai_water_4000_coin",
+        "product_name": "4,000 NextAI Gold Coins Pack",
+        "price_usd": 4.99,
+        "transactions_count": 0,
+        "gross_revenue_usd": 0,
+        "total_coins_minted": 0
+      },
+      {
+        "sku_code": "nextai_water_6300_coin",
+        "product_name": "6,300 NextAI Gold Coins Pack",
+        "price_usd": 6.99,
+        "transactions_count": 0,
+        "gross_revenue_usd": 0,
+        "total_coins_minted": 0
+      },
+      {
+        "sku_code": "nextai_water_10000_coin",
+        "product_name": "10,000 NextAI Gold Coins Pack",
+        "price_usd": 9.99,
+        "transactions_count": 1,
+        "gross_revenue_usd": 9.99,
+        "total_coins_minted": 10000
+      }
+    ]
+  }
+}

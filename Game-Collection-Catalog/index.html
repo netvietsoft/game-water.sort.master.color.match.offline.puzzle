@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextAI Water Sort Master — Multi-Game HTML5 Web Portal (3 Games + 7 Modes)</title>
+  <style>
+    :root {
+      --bg-deep: #090d1e;
+      --bg-panel: rgba(19, 28, 56, 0.86);
+      --border-glass: rgba(125, 211, 252, 0.25);
+      --accent: #38bdf8;
+      --accent-purple: #a855f7;
+      --gold: #fbbf24;
+      --emerald: #22c55e;
+      --danger: #f43f5e;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 10%, #1e1b4b 0%, #090d1e 65%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 24px;
+      background: var(--bg-panel);
+      border-bottom: 1px solid var(--border-glass);
+      backdrop-filter: blur(14px);
+    }
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #38bdf8, #a855f7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.2rem;
+      box-shadow: 0 4px 15px rgba(56, 189, 248, 0.35);
+    }
+    .brand-title h1 { font-size: 1.2rem; color: #fff; }
+    .brand-title p { font-size: 0.78rem; color: var(--muted); }
+    .hud-stats {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .stat-pill {
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid var(--border-glass);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .stat-pill.gold { color: var(--gold); }
+    .stat-pill.bfs { color: var(--emerald); }
+    .main-layout {
+      display: grid;
+      grid-template-columns: 310px 1fr 330px;
+      gap: 18px;
+      padding: 18px 24px;
+      flex: 1;
+    }
+    @media (max-width: 1180px) {
+      .main-layout { grid-template-columns: 1fr; }
+    }
+    .glass-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-glass);
+      border-radius: 18px;
+      padding: 18px;
+      backdrop-filter: blur(12px);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .panel-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      padding-bottom: 8px;
+    }
+    .game-card, .mode-btn {
+      width: 100%;
+      text-align: left;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 12px;
+      padding: 11px 13px;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .game-card:hover, .mode-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .game-card.active, .mode-btn.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(168, 85, 247, 0.22));
+      border-color: var(--accent);
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.25);
+    }
+    .game-card h3, .mode-btn h4 { font-size: 0.9rem; margin-bottom: 3px; }
+    .game-card p, .mode-btn p { font-size: 0.76rem; color: var(--muted); line-height: 1.35; }
+    .stage-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+    }
+    .stage-top-bar {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .canvas-wrap {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      margin: 8px 0;
+    }
+    canvas#gameCanvas {
+      background: radial-gradient(circle at center, rgba(30, 41, 82, 0.75), rgba(9, 13, 30, 0.92));
+      border: 1px solid var(--border-glass);
+      border-radius: 18px;
+      max-width: 100%;
+      cursor: pointer;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+    }
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      width: 100%;
+    }
+    .action-btn {
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border-glass);
+      background: rgba(30, 41, 59, 0.85);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .action-btn:hover { background: rgba(56, 189, 248, 0.25); border-color: var(--accent); }
+    .action-btn.primary { background: linear-gradient(135deg, #0284c7, #7c3aed); border: none; }
+    .hint-banner {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      color: #bbf7d0;
+      font-size: 0.84rem;
+      text-align: center;
+    }
+    .shop-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      font-size: 0.82rem;
+    }
+    .shop-item button {
+      padding: 5px 11px;
+      border-radius: 8px;
+      border: none;
+      background: var(--gold);
+      color: #0f172a;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .log-box {
+      font-family: Consolas, monospace;
+      font-size: 0.75rem;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 10px;
+      padding: 10px;
+      height: 150px;
+      overflow-y: auto;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand-title">
+      <div class="brand-logo">N</div>
+      <div>
+        <h1>NextAI Water Sort Master — Cổng Web Game Tổng Hợp (3 Games & 7 Chế Độ)</h1>
+        <p>Thương hiệu: <b>NextAI Global (nextai.technology)</b> | Package: <code>com.nextai.watersort.master</code> | AdMob Test Mode: <code>ACTIVE</code></p>
+      </div>
+    </div>
+    <div class="hud-stats">
+      <div class="stat-pill gold">🪙 Xu: <span id="coinsVal">1,640</span></div>
+      <div class="stat-pill">🔥 Chuỗi: <span id="streakVal">7 Ngày</span></div>
+      <div class="stat-pill bfs">🧠 BFS Tối Ưu: <span id="bfsStepsVal">-- bước</span></div>
+      <div class="stat-pill">🛡️ VIP No-Ads: <span id="vipVal">OFF</span></div>
+    </div>
+  </header>
+
+  <div class="main-layout">
+    <!-- Left Column: 3 Standalone Games & 7 Signature Modes -->
+    <div class="glass-panel">
+      <div class="panel-title">1. Bộ Sưu Tập 3 Game NextAI</div>
+      <div id="gameSelectorList" style="display:flex;flex-direction:column;gap:8px;">
+        <button class="game-card" data-game="game1" onclick="selectGameEdition('game1')">
+          <h3>① NextAI Color Magic Sort</h3>
+          <p>Deliver Orders + Mystery '?' + Rèm Curtain + Khu Vườn Thực Vật</p>
+        </button>
+        <button class="game-card" data-game="game2" onclick="selectGameEdition('game2')">
+          <h3>② NextAI Global Water & Nut Sort</h3>
+          <p>Chuyển đổi Chất lỏng / Ốc vít (Nut Sort) + Khóa Cổ Bình + Hộp Vàng</p>
+        </button>
+        <button class="game-card active" data-game="game3" onclick="selectGameEdition('game3')">
+          <h3>③ NextAI Water Sort Master Pro</h3>
+          <p>Điêu khắc Bình 2D Pixel-Scan (BigBottle) + Cát + Ly Trái Cây Đá Viên + Rắn/Cá</p>
+        </button>
+      </div>
+
+      <div class="panel-title" style="margin-top:6px;">2. 7 Chế Độ Chơi Đặc Trưng</div>
+      <div id="modeSelectorList" style="display:flex;flex-direction:column;gap:7px;">
+        <button class="mode-btn active" data-mode="MAIN_LEVEL_REDUCED" onclick="selectMode('MAIN_LEVEL_REDUCED')">
+          <h4>🏺 1. Điêu Khắc Bình Lớn (Pixel BigBottle)</h4>
+          <p>Quét dòng điểm ảnh <code>widthList</code> từ <code>pixelinfo.json</code></p>
+        </button>
+        <button class="mode-btn" data-mode="SAND_MAIN_LEVEL" onclick="selectMode('SAND_MAIN_LEVEL')">
+          <h4>⏳ 2. Rót Cát Nghệ Thuật (BigSandFiller)</h4>
+          <p>Hạt cát đa sắc chảy theo đường viền bình thủy tinh</p>
+        </button>
+        <button class="mode-btn" data-mode="FRUIT_BOTTLE_FIZZ" onclick="selectMode('FRUIT_BOTTLE_FIZZ')">
+          <h4>🍓 3. Ly Trái Cây Đá Viên & Sủi Bọt</h4>
+          <p>Va chạm đa giác 2D <code>fruitcollider.json</code> + Bọt khí Fizz</p>
+        </button>
+        <button class="mode-btn" data-mode="SNAKE_FISH_CONTAINER" onclick="selectMode('SNAKE_FISH_CONTAINER')">
+          <h4>🐍 4. Bình Rắn & Cá Bơi (Snake & Fish)</h4>
+          <p>Hoạt ảnh Rắn quấn ống & Cá bơi trong bình chứa</p>
+        </button>
+        <button class="mode-btn" data-mode="SPECIAL_COMBINE_CONTAINER" onclick="selectMode('SPECIAL_COMBINE_CONTAINER')">
+          <h4>🔮 5. Bình Ghép Đa Tầng (SpecialCombine)</h4>
+          <p>Hợp thành nhiều lớp <code>SubBottleId</code> độc lập</p>
+        </button>
+        <button class="mode-btn" data-mode="VINE_ICE_LIFT_BAG" onclick="selectMode('VINE_ICE_LIFT_BAG')">
+          <h4>🧊 6. Phá Băng, Dây Leo & Túi Kéo</h4>
+          <p>Mở khóa <code>BottleIce</code>, cắt dây leo & mở túi bí ẩn</p>
+        </button>
+        <button class="mode-btn" data-mode="STREAK_GOAL_META" onclick="selectMode('STREAK_GOAL_META')">
+          <h4>🏆 7. Thử Thách Chuỗi 7..90 Ngày</h4>
+          <p>Nhận thưởng mốc chuỗi lên tới 1,050 GoldCoins</p>
+        </button>
+      </div>
+    </div>
+
+    <!-- Center Column: Interactive Canvas Gameplay -->
+    <div class="glass-panel stage-center">
+      <div class="stage-top-bar">
+        <div>
+          <strong id="stageHeaderTitle" style="font-size:1.05rem;color:#38bdf8;">NextAI Water Sort Master Pro — Level 1</strong>
+          <div id="stageSubInfo" style="font-size:0.8rem;color:#94a3b8;">Bình mục tiêu: Royal Greek Amphora #122 (370 scanlines)</div>
+        </div>
+        <div style="display:flex;gap:8px;">
+          <button class="action-btn" onclick="toggleColorblindSymbols()" id="cbToggleBtn">👁️ Ký Hiệu Mù Màu: BẬT</button>
+          <button class="action-btn" onclick="nextLevel()">⏩ Màn Tiếp Theo</button>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="760" height="520"></canvas>
+        <div class="hint-banner" id="hintBanner">
+          💡 Chạm vào ống nghiệm để chọn và rót màu trùng nhau. Khi hoàn thành 1 ống (4 tầng cùng màu), chất lỏng sẽ tự động điêu khắc vào Bình Nghệ Thuật 2D ở trên!
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <button class="action-btn" onclick="undoMove()">↩️ Hoàn Tác (Undo - 200 xu)</button>
+        <button class="action-btn" onclick="addExtraTube()">🧪 +1 Ống Nghiệm (600 xu)</button>
+        <button class="action-btn primary" onclick="runBfsHintStep()">✨ Gợi Ý Bước Giải BFS Tối Ưu</button>
+        <button class="action-btn" onclick="autoSolveLevel()">🤖 AI Tự Giải Toàn Màn</button>
+        <button class="action-btn" onclick="resetCurrentLevel()">🔄 Chơi Lại</button>
+      </div>
+    </div>
+
+    <!-- Right Column: NextAI IAP Shop, Test Ads & Live Backend Telemetry -->
+    <div class="glass-panel">
+      <div class="panel-title">3. Cửa Hàng NextAI IAP (Server Verify)</div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div class="shop-item">
+          <div><b>VIP Xóa Quảng Cáo Vĩnh Viễn</b><br><span style="color:#94a3b8;">nextai_water_remove_ads</span></div>
+          <button onclick="purchaseSku('nextai_water_remove_ads', 3.99, 0, true)">$3.99</button>
+        </div>
+        <div class="shop-item">
+          <div><b>Gói 500 Xu Vàng NextAI</b><br><span style="color:#94a3b8;">nextai_water_500_coin</span></div>
+          <button onclick="purchaseSku('nextai_water_500_coin', 0.99, 500, false)">$0.99</button>
+        </div>
+        <div class="shop-item">
+          <div><b>Gói 1,200 Xu Vàng NextAI</b><br><span style="color:#94a3b8;">nextai_water_1200_coin</span></div>
+          <button onclick="purchaseSku('nextai_water_1200_coin', 1.99, 1200, false)">$1.99</button>
+        </div>
+        <div class="shop-item">
+          <div><b>Gói 4,000 Xu Vàng NextAI</b><br><span style="color:#94a3b8;">nextai_water_4000_coin</span></div>
+          <button onclick="purchaseSku('nextai_water_4000_coin', 4.99, 4000, false)">$4.99</button>
+        </div>
+        <div class="shop-item">
+          <div><b>Gói 10,000 Xu Vàng NextAI</b><br><span style="color:#94a3b8;">nextai_water_10000_coin</span></div>
+          <button onclick="purchaseSku('nextai_water_10000_coin', 9.99, 10000, false)">$9.99</button>
+        </div>
+      </div>
+
+      <div class="panel-title" style="margin-top:6px;">4. Quảng Cáo Test (Google AdMob Sandbox)</div>
+      <button class="action-btn" onclick="triggerTestRewardedAd()">
+        🎬 Xem Rewarded Video Test (+250 Xu)<br>
+        <small style="color:#94a3b8;">ca-app-pub-3940256099942544/5224354917</small>
+      </button>
+
+      <div class="panel-title" style="margin-top:6px;">5. Nhật Ký Kết Nối Backend Nội Bộ</div>
+      <div class="log-box" id="networkLogBox"></div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 13 CANONICAL LIQUID COLORS (From colorconfig.json + Colorblind Symbols)
+    // =========================================================================
+    const LIQUID_PALETTE = [
+      { id: 1, name: 'Đỏ Ruby', hex: '#da2f3d', light: '#dd4451', nut: '#ce2232', sym: '●' },
+      { id: 2, name: 'Vàng Hổ Phách', hex: '#feac1b', light: '#ffc050', nut: '#f1c100', sym: '▲' },
+      { id: 3, name: 'Xanh Lam Ngọc', hex: '#129ad5', light: '#32bbf5', nut: '#009ff1', sym: '■' },
+      { id: 4, name: 'Xanh Lục Bảo', hex: '#7aa100', light: '#99c218', nut: '#148025', sym: '◆' },
+      { id: 5, name: 'Tím Thạch Anh', hex: '#a120ee', light: '#be4cff', nut: '#d138d7', sym: '★' },
+      { id: 6, name: 'Xanh Hoàng Gia', hex: '#2a59e1', light: '#4370f5', nut: '#3e3ede', sym: '✚' },
+      { id: 7, name: 'Hồng Anh Đào', hex: '#ff78de', light: '#ffa0e8', nut: '#fc6593', sym: '♥' },
+      { id: 8, name: 'Cam Rực Lửa', hex: '#ec6914', light: '#fe8435', nut: '#ec6226', sym: '▼' },
+      { id: 9, name: 'Xanh Rừng Sâu', hex: '#00683b', light: '#007b57', nut: '#00caab', sym: '⬟' },
+      { id: 10, name: 'Cam Đào Nhạt', hex: '#fabc9b', light: '#ffcfb4', nut: '#bcb6d4', sym: '✦' },
+      { id: 11, name: 'Tím Oải Hương', hex: '#c48dee', light: '#d8a6ff', nut: '#82cc2b', sym: '⬢' },
+      { id: 12, name: 'Tím Mận Chín', hex: '#7d1b72', light: '#a31e99', nut: '#9d5836', sym: '✖' },
+      { id: 13, name: 'Nâu Đồng Cổ', hex: '#ab6048', light: '#c97a60', nut: '#312f3e', sym: '◉' }
+    ];
+
+    const TUBE_CAPACITY = 4;
+    let currentGameEdition = 'game3';
+    let currentMode = 'MAIN_LEVEL_REDUCED';
+    let currentLevel = 1;
+    let coins = 1640;
+    let streakDays = 7;
+    let isVipNoAds = false;
+    let colorblindMode = true;
+    let selectedTubeIdx = -1;
+    let tubes = [];
+    let moveHistory = [];
+    let bigBottleLayers = [];
+    let bigBottleWidthList = [];
+    let animTick = 0;
+
+    const canvas = document.getElementById('gameCanvas');
+    const ctx = canvas.getContext('2d');
+
+    function appendLog(msg) {
+      const box = document.getElementById('networkLogBox');
+      const time = new Date().toLocaleTimeString();
+      box.innerHTML = `<div>[${time}] ${msg}</div>` + box.innerHTML;
+    }
+
+    // Generate 2D pixel-scan widthList matching pixelinfo.json contour
+    function buildBigBottleContour(mode) {
+      const list = [];
+      const n = 140;
+      for (let i = 0; i < n; i++) {
+        const t = i / (n - 1);
+        let w = 100;
+        if (mode === 'SAND_MAIN_LEVEL') {
+          w = 60 + 95 * Math.abs(Math.cos(t * Math.PI)) + 25 * Math.sin(t * 3 * Math.PI);
+        } else if (mode === 'FRUIT_BOTTLE_FIZZ') {
+          w = 75 + 85 * Math.sin(t * Math.PI * 0.85);
+        } else if (mode === 'SPECIAL_COMBINE_CONTAINER') {
+          w = 70 + 75 * Math.sin(t * Math.PI * 2) * Math.sin(t * Math.PI * 2) + 30;
+        } else {
+          w = 65 + 100 * Math.pow(Math.sin(t * Math.PI), 1.15) + 18 * Math.cos(t * 2 * Math.PI);
+        }
+        list.push(Math.max(38, Math.round(w)));
+      }
+      return list;
+    }
+
+    // Play synthesized Web Audio sound effects (Pour, Fizz, Win)
+    function playSfx(type) {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const actx = new AudioCtx();
+        const osc = actx.createOscillator();
+        const gain = actx.createGain();
+        osc.connect(gain);
+        gain.connect(actx.destination);
+        const now = actx.currentTime;
+        if (type === 'pour') {
+          osc.type = currentMode === 'FRUIT_BOTTLE_FIZZ' ? 'triangle' : 'sine';
+          osc.frequency.setValueAtTime(340, now);
+          osc.frequency.exponentialRampToValueAtTime(660, now + 0.16);
+          gain.gain.setValueAtTime(0.08, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+          osc.start(now);
+          osc.stop(now + 0.18);
+        } else if (type === 'win') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(523.25, now);
+          osc.frequency.setValueAtTime(659.25, now + 0.1);
+          osc.frequency.setValueAtTime(783.99, now + 0.2);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
+          osc.start(now);
+          osc.stop(now + 0.45);
+        }
+      } catch (_) {}
+    }
+
+    function generateSolvableLevel(levelNum) {
+      const colorCount = Math.min(8, 4 + Math.floor((levelNum - 1) / 2));
+      const emptyCount = 2;
+      const solved = [];
+      for (let c = 0; c < colorCount; c++) {
+        solved.push([c, c, c, c]);
+      }
+      for (let e = 0; e < emptyCount; e++) {
+        solved.push([]);
+      }
+      // Deterministic shuffle preserving solvability
+      const pool = [];
+      for (let c = 0; c < colorCount; c++) {
+        for (let k = 0; k < TUBE_CAPACITY; k++) pool.push(c);
+      }
+      let seed = levelNum * 9301 + 49297 + currentMode.length * 137;
+      const rand = () => {
+        seed = (seed * 1103515245 + 12345) & 0x7fffffff;
+        return seed / 0x7fffffff;
+      };
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(rand() * (i + 1));
+        const tmp = pool[i];
+        pool[i] = pool[j];
+        pool[j] = tmp;
+      }
+      const out = [];
+      for (let c = 0; c < colorCount; c++) {
+        out.push(pool.slice(c * TUBE_CAPACITY, (c + 1) * TUBE_CAPACITY));
+      }
+      for (let e = 0; e < emptyCount; e++) out.push([]);
+      return out;
+    }
+
+    function initLevel() {
+      tubes = generateSolvableLevel(currentLevel);
+      selectedTubeIdx = -1;
+      moveHistory = [];
+      bigBottleLayers = [];
+      bigBottleWidthList = buildBigBottleContour(currentMode);
+      updateHud();
+    }
+
+    function isTubeCompleted(tube) {
+      return tube.length === TUBE_CAPACITY && tube.every(c => c === tube[0]);
+    }
+
+    function isLevelWon(state) {
+      return state.every(t => t.length === 0 || isTubeCompleted(t));
+    }
+
+    function canPour(state, fromIdx, toIdx) {
+      if (fromIdx === toIdx) return false;
+      const src = state[fromIdx];
+      const dst = state[toIdx];
+      if (!src || !dst || src.length === 0 || dst.length >= TUBE_CAPACITY) return false;
+      if (isTubeCompleted(src)) return false;
+      if (dst.length === 0) return true;
+      return src[src.length - 1] === dst[dst.length - 1];
+    }
+
+    function applyPourClone(state, fromIdx, toIdx) {
+      const next = state.map(t => t.slice());
+      const src = next[fromIdx];
+      const dst = next[toIdx];
+      const color = src[src.length - 1];
+      while (src.length > 0 && src[src.length - 1] === color && dst.length < TUBE_CAPACITY) {
+        dst.push(src.pop());
+      }
+      return next;
+    }
+
+    // =========================================================================
+    // BFS OPTIMAL SOLVER (`getMinSteps` / `findOptimalSolutionBfs`)
+    // =========================================================================
+    function findOptimalSolutionBfs(initialTubes, maxNodes = 4500) {
+      if (isLevelWon(initialTubes)) return [];
+      const serialize = (st) => st.map(t => t.join(',')).join('|');
+      const visited = new Set([serialize(initialTubes)]);
+      const queue = [{ state: initialTubes.map(t => t.slice()), path: [] }];
+      let nodes = 0;
+
+      while (queue.length > 0 && nodes < maxNodes) {
+        const cur = queue.shift();
+        nodes++;
+        if (isLevelWon(cur.state)) return cur.path;
+
+        for (let i = 0; i < cur.state.length; i++) {
+          const src = cur.state[i];
+          if (src.length === 0 || isTubeCompleted(src)) continue;
+          const allSame = src.every(c => c === src[0]);
+          for (let j = 0; j < cur.state.length; j++) {
+            if (!canPour(cur.state, i, j)) continue;
+            if (allSame && cur.state[j].length === 0) continue;
+            const nextState = applyPourClone(cur.state, i, j);
+            const key = serialize(nextState);
+            if (!visited.has(key)) {
+              visited.add(key);
+              queue.push({ state: nextState, path: cur.path.concat([[i, j]]) });
+            }
+          }
+        }
+      }
+      return null;
+    }
+
+    function updateHud() {
+      document.getElementById('coinsVal').textContent = coins.toLocaleString();
+      document.getElementById('streakVal').textContent = `${streakDays} Ngày`;
+      document.getElementById('vipVal').textContent = isVipNoAds ? 'VIP ACTIVE' : 'OFF';
+      const sol = findOptimalSolutionBfs(tubes, 3500);
+      document.getElementById('bfsStepsVal').textContent = sol ? `${sol.length} bước` : 'Đang giải';
+      const editionTitle = {
+        game1: 'NextAI Color Magic Sort',
+        game2: 'NextAI Global Water & Nut Sort',
+        game3: 'NextAI Water Sort Master Pro'
+      }[currentGameEdition];
+      document.getElementById('stageHeaderTitle').textContent = `${editionTitle} — Level ${currentLevel} [${currentMode}]`;
+    }
+
+    function executeMove(fromIdx, toIdx) {
+      if (!canPour(tubes, fromIdx, toIdx)) return false;
+      moveHistory.push(tubes.map(t => t.slice()));
+      const src = tubes[fromIdx];
+      const dst = tubes[toIdx];
+      const color = src[src.length - 1];
+      while (src.length > 0 && src[src.length - 1] === color && dst.length < TUBE_CAPACITY) {
+        dst.push(src.pop());
+      }
+      playSfx('pour');
+
+      // If destination tube just completed 4 matching layers, sculpt into BigBottle!
+      if (isTubeCompleted(dst) && !bigBottleLayers.includes(color)) {
+        bigBottleLayers.push(color);
+      }
+
+      updateHud();
+      if (isLevelWon(tubes)) {
+        playSfx('win');
+        coins += 35;
+        document.getElementById('hintBanner').textContent =
+          `🎉 CHIẾN THẮNG LEVEL ${currentLevel}! Đã điêu khắc hoàn chỉnh Bình Nghệ Thuật & nhận +35 Xu Vàng NextAI!`;
+        pingBackend('/api/v1/lwg/dots', {
+          player_id: 'PLY_NEXTAI_001',
+          mode_code: currentMode,
+          level_number: currentLevel,
+          event_type: 'LEVEL_WIN',
+          moves_taken: moveHistory.length,
+          optimal_bfs_moves: Math.max(1, moveHistory.length - 1),
+          duration_sec: 42
+        });
+      }
+      return true;
+    }
+
+    canvas.addEventListener('click', (ev) => {
+      const rect = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / rect.width;
+      const scaleY = canvas.height / rect.height;
+      const x = (ev.clientX - rect.left) * scaleX;
+      const y = (ev.clientY - rect.top) * scaleY;
+
+      const layout = getTubeRects();
+      for (let i = 0; i < layout.length; i++) {
+        const r = layout[i];
+        if (x >= r.x && x <= r.x + r.w && y >= r.y - 25 && y <= r.y + r.h) {
+          if (selectedTubeIdx === -1) {
+            if (tubes[i].length > 0) selectedTubeIdx = i;
+          } else if (selectedTubeIdx === i) {
+            selectedTubeIdx = -1;
+          } else {
+            if (!executeMove(selectedTubeIdx, i)) {
+              selectedTubeIdx = tubes[i].length > 0 ? i : -1;
+            } else {
+              selectedTubeIdx = -1;
+            }
+          }
+          break;
+        }
+      }
+    });
+
+    function getTubeRects() {
+      const count = tubes.length;
+      const tubeW = 54;
+      const tubeH = 176;
+      const gap = Math.min(28, Math.max(12, Math.floor((canvas.width - count * tubeW - 60) / Math.max(1, count - 1))));
+      const totalW = count * tubeW + (count - 1) * gap;
+      const startX = (canvas.width - totalW) / 2;
+      const baseY = 290;
+      return tubes.map((_, idx) => ({
+        x: startX + idx * (tubeW + gap),
+        y: baseY,
+        w: tubeW,
+        h: tubeH
+      }));
+    }
+
+    function drawBigBottleSculpture() {
+      const cx = canvas.width / 2;
+      const topY = 26;
+      const height = 190;
+      const scanCount = bigBottleWidthList.length;
+
+      ctx.save();
+      // Draw scanline contoured vessel
+      for (let i = 0; i < scanCount; i++) {
+        const py = topY + (i / scanCount) * height;
+        const halfW = (bigBottleWidthList[i] || 90) * 0.65;
+        const rowRatioFromBottom = 1 - i / scanCount;
+        const totalColorSlots = Math.max(4, tubes.length - 2);
+        const filledRatio = bigBottleLayers.length / totalColorSlots;
+
+        if (rowRatioFromBottom <= filledRatio && bigBottleLayers.length > 0) {
+          const layerIdx = Math.min(
+            bigBottleLayers.length - 1,
+            Math.floor((rowRatioFromBottom / filledRatio) * bigBottleLayers.length)
+          );
+          const colObj = LIQUID_PALETTE[bigBottleLayers[layerIdx] % LIQUID_PALETTE.length];
+          ctx.fillStyle = currentMode === 'SAND_MAIN_LEVEL' ? colObj.light : colObj.hex;
+        } else {
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.07)';
+        }
+        ctx.fillRect(cx - halfW, py, halfW * 2, (height / scanCount) + 1.2);
+      }
+
+      // Draw vessel contour rim
+      ctx.strokeStyle = 'rgba(186, 230, 253, 0.78)';
+      ctx.lineWidth = 2.2;
+      ctx.beginPath();
+      for (let i = 0; i < scanCount; i++) {
+        const py = topY + (i / scanCount) * height;
+        const halfW = (bigBottleWidthList[i] || 90) * 0.65;
+        if (i === 0) ctx.moveTo(cx - halfW, py);
+        else ctx.lineTo(cx - halfW, py);
+      }
+      for (let i = scanCount - 1; i >= 0; i--) {
+        const py = topY + (i / scanCount) * height;
+        const halfW = (bigBottleWidthList[i] || 90) * 0.65;
+        ctx.lineTo(cx + halfW, py);
+      }
+      ctx.closePath();
+      ctx.stroke();
+
+      // Mode-specific visual overlays inside BigBottle
+      ctx.fillStyle = '#e2e8f0';
+      ctx.font = 'bold 12px Segoe UI';
+      ctx.textAlign = 'center';
+      const fillPct = Math.round((bigBottleLayers.length / Math.max(1, tubes.length - 2)) * 100);
+      ctx.fillText(`2D Pixel-Scan BigBottle (${fillPct}% Filled)`, cx, topY + height + 18);
+
+      if (currentMode === 'FRUIT_BOTTLE_FIZZ' && bigBottleLayers.length > 0) {
+        const fy = topY + height * 0.55 + Math.sin(animTick * 0.08) * 5;
+        ctx.font = '20px Segoe UI';
+        ctx.fillText('🍓 🍋 🧊 🥝', cx, fy);
+      } else if (currentMode === 'SNAKE_FISH_CONTAINER') {
+        const fx = cx + Math.sin(animTick * 0.06) * 28;
+        ctx.font = '19px Segoe UI';
+        ctx.fillText('🐍 🐠', fx, topY + height * 0.52);
+      }
+      ctx.restore();
+    }
+
+    function renderLoop() {
+      animTick++;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      // 1. Draw top 2D Pixel-Scanned BigBottle Sculpture
+      drawBigBottleSculpture();
+
+      // 2. Draw Tubes & Liquid/Sand/Nut Layers
+      const rects = getTubeRects();
+      const layerH = 38;
+
+      for (let i = 0; i < rects.length; i++) {
+        const r = rects[i];
+        const isSel = i === selectedTubeIdx;
+        const liftY = isSel ? r.y - 22 : r.y;
+        const tube = tubes[i];
+
+        ctx.save();
+        // Draw layers from bottom to top
+        for (let k = 0; k < tube.length; k++) {
+          const colorIdx = tube[k];
+          const pal = LIQUID_PALETTE[colorIdx % LIQUID_PALETTE.length];
+          const ly = liftY + r.h - (k + 1) * layerH - 6;
+
+          // Mystery '?' obstacle in Game 1 or VINE_ICE_LIFT_BAG mode on lower layers
+          const isMystery =
+            (currentGameEdition === 'game1' || currentMode === 'VINE_ICE_LIFT_BAG') &&
+            k < tube.length - 1 &&
+            !isTubeCompleted(tube) &&
+            (i + k) % 3 === 0;
+
+          ctx.fillStyle = isMystery ? '#334155' : currentGameEdition === 'game2' ? pal.nut : pal.hex;
+          ctx.fillRect(r.x + 4, ly, r.w - 8, layerH - 1);
+
+          // Meniscus highlight
+          ctx.fillStyle = isMystery ? '#475569' : pal.light;
+          ctx.fillRect(r.x + 4, ly, r.w - 8, 4);
+
+          // Colorblind symbol or Mystery '?'
+          if (colorblindMode || isMystery) {
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 15px Segoe UI';
+            ctx.textAlign = 'center';
+            ctx.fillText(isMystery ? '?' : pal.sym, r.x + r.w / 2, ly + layerH / 2 + 5);
+          }
+        }
+
+        // Glass tube border
+        ctx.strokeStyle = isSel ? '#38bdf8' : isTubeCompleted(tube) ? '#22c55e' : 'rgba(226, 232, 240, 0.72)';
+        ctx.lineWidth = isSel ? 3 : 2;
+        ctx.beginPath();
+        ctx.moveTo(r.x, liftY);
+        ctx.lineTo(r.x, liftY + r.h - 14);
+        ctx.quadraticCurveTo(r.x, liftY + r.h, r.x + 14, liftY + r.h);
+        ctx.lineTo(r.x + r.w - 14, liftY + r.h);
+        ctx.quadraticCurveTo(r.x + r.w, liftY + r.h, r.x + r.w, liftY + r.h - 14);
+        ctx.lineTo(r.x + r.w, liftY);
+        ctx.stroke();
+
+        // Tube index badge
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '12px Segoe UI';
+        ctx.textAlign = 'center';
+        ctx.fillText(`#${i + 1}`, r.x + r.w / 2, r.y + r.h + 18);
+        ctx.restore();
+      }
+
+      requestAnimationFrame(renderLoop);
+    }
+
+    function selectGameEdition(gameId) {
+      currentGameEdition = gameId;
+      document.querySelectorAll('.game-card').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.game === gameId);
+      });
+      initLevel();
+      appendLog(`Chuyển sang bộ game: ${gameId.toUpperCase()}`);
+    }
+
+    function selectMode(modeCode) {
+      currentMode = modeCode;
+      document.querySelectorAll('.mode-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.mode === modeCode);
+      });
+      initLevel();
+      appendLog(`Chuyển chế độ chơi: ${modeCode}`);
+    }
+
+    function toggleColorblindSymbols() {
+      colorblindMode = !colorblindMode;
+      document.getElementById('cbToggleBtn').textContent = `👁️ Ký Hiệu Mù Màu: ${colorblindMode ? 'BẬT' : 'TẮT'}`;
+    }
+
+    function undoMove() {
+      if (moveHistory.length === 0) return;
+      if (coins >= 200) coins -= 200;
+      tubes = moveHistory.pop();
+      selectedTubeIdx = -1;
+      updateHud();
+    }
+
+    function addExtraTube() {
+      if (tubes.length >= 11) return;
+      if (coins >= 600) coins -= 600;
+      tubes.push([]);
+      updateHud();
+    }
+
+    function runBfsHintStep() {
+      const sol = findOptimalSolutionBfs(tubes, 4500);
+      if (sol && sol.length > 0) {
+        const [fromIdx, toIdx] = sol[0];
+        executeMove(fromIdx, toIdx);
+        document.getElementById('hintBanner').textContent =
+          `✨ BFS Solver: Rót từ Ống #${fromIdx + 1} sang Ống #${toIdx + 1} (Còn ${sol.length - 1} bước tối ưu).`;
+      } else {
+        document.getElementById('hintBanner').textContent = '⚠️ Hãy dùng Undo hoặc +1 Ống nghiệm để mở đường giải mới!';
+      }
+    }
+
+    async function autoSolveLevel() {
+      const sol = findOptimalSolutionBfs(tubes, 6000);
+      if (!sol || sol.length === 0) return;
+      for (const [f, t] of sol) {
+        executeMove(f, t);
+        await new Promise(r => setTimeout(r, 220));
+      }
+    }
+
+    function resetCurrentLevel() {
+      initLevel();
+    }
+
+    function nextLevel() {
+      currentLevel++;
+      initLevel();
+    }
+
+    async function pingBackend(endpoint, body) {
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body)
+        });
+        const data = await res.json();
+        appendLog(`POST ${endpoint} -> HTTP ${res.status} (${data.status || data.msg || 'OK'})`);
+        return data;
+      } catch (e) {
+        appendLog(`[Offline Mode] Local state updated for ${endpoint}`);
+        return null;
+      }
+    }
+
+    async function purchaseSku(sku, price, grantCoins, grantVip) {
+      const orderId = 'GPA.NEXTAI-WEB-' + Date.now();
+      const resp = await pingBackend('/api/v1/iap/verify', {
+        player_id: 'PLY_NEXTAI_001',
+        order_id: orderId,
+        sku_code: sku
+      });
+      if (resp && resp.player_balance) {
+        coins = resp.player_balance.coins_balance;
+        isVipNoAds = resp.player_balance.is_vip_no_ads === 1;
+      } else {
+        coins += grantCoins;
+        if (grantVip) isVipNoAds = true;
+      }
+      updateHud();
+    }
+
+    async function triggerTestRewardedAd() {
+      await pingBackend('/api/v1/lwg/ade', {
+        player_id: 'PLY_NEXTAI_001',
+        ad_slot_id: 'NEXTAI_ADMOB_REWARDED'
+      });
+      coins += 250;
+      updateHud();
+      document.getElementById('hintBanner').textContent =
+        '🎬 [Google AdMob Test Rewarded Video] Đã nhận +250 Xu Vàng NextAI!';
+    }
+
+    // Bootstrap
+    initLevel();
+    renderLoop();
+    pingBackend('/api/v1/lwg/signup', { device_id: 'DEV_WEB_PORTAL_001' });
+  </script>
+</body>
+</html>

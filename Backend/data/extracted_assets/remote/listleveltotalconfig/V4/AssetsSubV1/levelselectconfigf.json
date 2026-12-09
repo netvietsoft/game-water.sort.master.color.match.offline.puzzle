@@ -1,0 +1,1623 @@
+[
+  {
+    "LevelVersion": 1,
+    "NoLoopLevelSelectList": [
+      {
+        "LevelIndex": 1,
+        "LevelType": 1,
+        "DifficultyType": -1
+      },
+      {
+        "LevelIndex": 2,
+        "LevelType": 0,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 3,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 4,
+        "LevelType": 0,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 5,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 6,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 7,
+        "LevelType": 0,
+        "DifficultyType": 2
+      },
+      {
+        "LevelIndex": 8,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 9,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 10,
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 11,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 12,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 13,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 14,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 15,
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 16,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 17,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 18,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 19,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 20,
+        "LevelType": 9,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 21,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 22,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 23,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 24,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 25,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 26,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 27,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 28,
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 29,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 30,
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 31,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 32,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 33,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 34,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 35,
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 36,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 37,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 38,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 39,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 40,
+        "LevelType": 9,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 41,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 42,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 43,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 44,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 45,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 46,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 47,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 48,
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 49,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 50,
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 51,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 52,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 53,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 54,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 55,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 56,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 57,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 58,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 59,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 60,
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 61,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 62,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 63,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 64,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 65,
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 66,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 67,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 68,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 69,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 70,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 71,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 72,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 73,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 74,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 75,
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 76,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 77,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 78,
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 79,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 80,
+        "LevelType": 9,
+        "DifficultyType": 1
+      }
+    ],
+    "LoopLevelSelectList": [
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 1
+      }
+    ]
+  },
+  {
+    "LevelVersion": 1,
+    "NoLoopLevelSelectList": [
+      {
+        "LevelIndex": 1,
+        "LevelType": 1,
+        "DifficultyType": -1
+      },
+      {
+        "LevelIndex": 2,
+        "LevelType": 0,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 3,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 4,
+        "LevelType": 0,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 5,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 6,
+        "LevelType": 0,
+        "DifficultyType": 2
+      },
+      {
+        "LevelIndex": 7,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 8,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 9,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 10,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 11,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 12,
+        "LevelType": 0,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 13,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 14,
+        "LevelType": 6,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 15,
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 16,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 17,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 18,
+        "LevelType": 0,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 19,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 20,
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 21,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 22,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 23,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 24,
+        "LevelType": 6,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 25,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 26,
+        "LevelType": 0,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 27,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 28,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 29,
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 30,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 31,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 32,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 33,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 34,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 35,
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 36,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 37,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 38,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 39,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 40,
+        "LevelType": 9,
+        "DifficultyType": 1
+      }
+    ],
+    "LoopLevelSelectList": [
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 1
+      }
+    ]
+  },
+  {
+    "LevelVersion": 1,
+    "NoLoopLevelSelectList": [
+      {
+        "LevelIndex": 1,
+        "LevelType": 1,
+        "DifficultyType": -1
+      },
+      {
+        "LevelIndex": 2,
+        "LevelType": 0,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 3,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 4,
+        "LevelType": 0,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 5,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 6,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 7,
+        "LevelType": 0,
+        "DifficultyType": 2
+      },
+      {
+        "LevelIndex": 8,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 9,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 10,
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 11,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 12,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 13,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 14,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 15,
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 16,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 17,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 18,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 19,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 20,
+        "LevelType": 9,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 21,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 22,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 23,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 24,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 25,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 26,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 27,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 28,
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 29,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 30,
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 31,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 32,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 33,
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelIndex": 34,
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 35,
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 36,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 37,
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelIndex": 38,
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 39,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 40,
+        "LevelType": 9,
+        "DifficultyType": 1
+      }
+    ],
+    "LoopLevelSelectList": [
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 9,
+        "DifficultyType": 1
+      }
+    ]
+  }
+]

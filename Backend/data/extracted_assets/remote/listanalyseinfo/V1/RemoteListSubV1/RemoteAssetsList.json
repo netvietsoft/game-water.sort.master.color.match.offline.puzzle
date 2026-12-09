@@ -1,0 +1,18 @@
+[
+  {
+    "ver": 1,
+    "sver": 1,
+    "headUrl": "https://d2nol3irsgluli.cloudfront.net/NextAIWaterSortbundles",
+    "bundleList": [
+      {
+        "Key": "listanalyseinfo/analyticindependentconfig",
+        "DownloadKey": "listanalyseinfo/V1/AssetsSubV1/analyticindependentconfig",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "C235E8BD3C37380F3E8A5D440E647F03",
+        "Size": 1322
+      }
+    ]
+  }
+]

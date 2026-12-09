@@ -1,0 +1,95 @@
+{
+  "syncedAt": "2026-10-27T04:06:34.801Z",
+  "manifestsScanned": 14,
+  "totalCatalogEntries": 1408,
+  "bundledLocalEntries": 310,
+  "remoteEntriesQueued": 20,
+  "downloadedFromCdnCount": 0,
+  "synthesizedFallbackCount": 20,
+  "categories": {
+    "listanalyseinfo": {
+      "version": "1.1",
+      "totalBundles": 1,
+      "localBundled": 1,
+      "remoteDlc": 0
+    },
+    "listbigbottle": {
+      "version": "23.33",
+      "totalBundles": 299,
+      "localBundled": 28,
+      "remoteDlc": 271
+    },
+    "listbigbottlefruits": {
+      "version": "1.6",
+      "totalBundles": 10,
+      "localBundled": 10,
+      "remoteDlc": 0
+    },
+    "listcombinelevelreduce": {
+      "version": "5.6",
+      "totalBundles": 119,
+      "localBundled": 10,
+      "remoteDlc": 109
+    },
+    "listcommon": {
+      "version": "1.1",
+      "totalBundles": 2,
+      "localBundled": 2,
+      "remoteDlc": 0
+    },
+    "listleveltotalconfig": {
+      "version": "26.15",
+      "totalBundles": 7,
+      "localBundled": 7,
+      "remoteDlc": 0
+    },
+    "listmainlevelele": {
+      "version": "2.2",
+      "totalBundles": 14,
+      "localBundled": 14,
+      "remoteDlc": 0
+    },
+    "listmainlevelfruit": {
+      "version": "1.3",
+      "totalBundles": 3,
+      "localBundled": 3,
+      "remoteDlc": 0
+    },
+    "listmainlevelreduced": {
+      "version": "6.6",
+      "totalBundles": 391,
+      "localBundled": 21,
+      "remoteDlc": 370
+    },
+    "listmainlevelsnake": {
+      "version": "2.1",
+      "totalBundles": 1,
+      "localBundled": 1,
+      "remoteDlc": 0
+    },
+    "listmainlevelspecialcombine": {
+      "version": "2.2",
+      "totalBundles": 79,
+      "localBundled": 79,
+      "remoteDlc": 0
+    },
+    "listmainlevelvine3": {
+      "version": "5.4",
+      "totalBundles": 103,
+      "localBundled": 103,
+      "remoteDlc": 0
+    },
+    "listsandmainlevelele": {
+      "version": "3.3",
+      "totalBundles": 13,
+      "localBundled": 13,
+      "remoteDlc": 0
+    },
+    "listsandmainlevelreduce": {
+      "version": "5.7",
+      "totalBundles": 366,
+      "localBundled": 18,
+      "remoteDlc": 348
+    }
+  }
+}

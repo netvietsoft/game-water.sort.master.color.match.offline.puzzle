@@ -1,0 +1,72 @@
+[
+  {
+    "ver": 26,
+    "sver": 15,
+    "headUrl": "https://d2nol3irsgluli.cloudfront.net/NextAIWaterSortbundles",
+    "bundleList": [
+      {
+        "Key": "listleveltotalconfig/bigbottlelist",
+        "DownloadKey": "listleveltotalconfig/V4/AssetsSubV8/bigbottlelist",
+        "Local": 1,
+        "Ver": 4,
+        "Sver": 8,
+        "Crc": "C8E4205FBBD0AF9A2A8A1C9DE321CAC4",
+        "Size": 6201
+      },
+      {
+        "Key": "listleveltotalconfig/bottlecolofconfig",
+        "DownloadKey": "listleveltotalconfig/V4/AssetsSubV5/bottlecolofconfig",
+        "Local": 1,
+        "Ver": 4,
+        "Sver": 5,
+        "Crc": "E4D1DE98C433C92023DBD4FFCE755F6B",
+        "Size": 1837
+      },
+      {
+        "Key": "listleveltotalconfig/coreplaylayoutconfig",
+        "DownloadKey": "listleveltotalconfig/V4/AssetsSubV9/coreplaylayoutconfig",
+        "Local": 1,
+        "Ver": 4,
+        "Sver": 9,
+        "Crc": "0CB6FE2013137F19AA0224B736E6ACEE",
+        "Size": 184258
+      },
+      {
+        "Key": "listleveltotalconfig/levelselectconfig135",
+        "DownloadKey": "listleveltotalconfig/V4/AssetsSubV2/levelselectconfig135",
+        "Local": 1,
+        "Ver": 4,
+        "Sver": 2,
+        "Crc": "99393C73F55E90F58EDCE41BFF73652E",
+        "Size": 3113
+      },
+      {
+        "Key": "listleveltotalconfig/levelselectconfigd",
+        "DownloadKey": "listleveltotalconfig/V4/AssetsSubV1/levelselectconfigd",
+        "Local": 1,
+        "Ver": 4,
+        "Sver": 1,
+        "Crc": "C31A4FB016282881E6E97B3AF806A189",
+        "Size": 1528
+      },
+      {
+        "Key": "listleveltotalconfig/levelselectconfigf",
+        "DownloadKey": "listleveltotalconfig/V4/AssetsSubV1/levelselectconfigf",
+        "Local": 1,
+        "Ver": 4,
+        "Sver": 1,
+        "Crc": "247DEA071D39E28D9657F1D232061524",
+        "Size": 2394
+      },
+      {
+        "Key": "listleveltotalconfig/leveltotalconfig",
+        "DownloadKey": "listleveltotalconfig/V4/AssetsSubV7/leveltotalconfig",
+        "Local": 1,
+        "Ver": 4,
+        "Sver": 7,
+        "Crc": "406A79D48AB24230D430A10BF6DDDE67",
+        "Size": 7087
+      }
+    ]
+  }
+]

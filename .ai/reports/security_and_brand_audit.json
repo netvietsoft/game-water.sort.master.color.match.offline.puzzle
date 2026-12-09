@@ -1,0 +1,12 @@
+{
+  "schema_version": "2.1.2",
+  "scanned_at": "2026-10-27T11:31:16.075Z",
+  "files_scanned": 39,
+  "brand_violations_count": 0,
+  "secret_violations_count": 0,
+  "nextai_branded_files_count": 34,
+  "google_test_ad_key_files_count": 13,
+  "brand_violations": [],
+  "secret_violations": [],
+  "status": "PASS"
+}

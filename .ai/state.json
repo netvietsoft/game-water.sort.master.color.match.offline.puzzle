@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.1.2",
+  "project_id": "NEXTAI-WATER-SORT-MASTER-V2.1.2",
+  "current_phase": "RELEASE_VERIFIED",
+  "design_gate_status": "APPROVED",
+  "design_gate_id": "DESIGN-0001",
+  "backend_daemon": {
+    "status": "RUNNING",
+    "port": 4580,
+    "db_engine": "SQLite 3.53.1 (nextai_water_sort.db)"
+  },
+  "watchdog_daemon": {
+    "status": "RUNNING",
+    "script": "VAN-HANH/SOURCE/scripts/always_on_watchdog.py"
+  },
+  "google_play_compliance": {
+    "compile_sdk": 36,
+    "target_sdk": 36,
+    "min_sdk": 24,
+    "play_billing_version": "9.1.0",
+    "aab_path": "CONVERT/apps/android/app/build/outputs/bundle/release/NextAIWaterSortMaster-release.aab",
+    "aab_size_bytes": 5695548,
+    "aab_size_mb": 5.43,
+    "aab_under_500mb_limit": true,
+    "page_size_16kb_supported": true,
+    "extract_native_libs": false,
+    "uses_cleartext_traffic": false,
+    "allow_backup": false,
+    "device_and_network_abuse_clean": true
+  },
+  "verification_summary": {
+    "automated_tests": "20/20 PASSED",
+    "brand_violations": 0,
+    "secret_violations": 0,
+    "adversarial_gates": "6/6 VERIFIED_AND_ACCEPTED",
+    "samsung_a50_device_test": "PASS (SM-A507FN, PID 3709, 1080x2340 HomePage & GamePanel Screenshots Captured)"
+  },
+  "updated_at": "2026-11-12T02:17:34.316670+00:00",
+  "watchdog_heartbeat": "2026-11-12T02:17:34.316670+00:00",
+  "backend_port": 4580
+}

@@ -1,0 +1,35 @@
+{
+  "ver": 1,
+  "sver": 3,
+  "headUrl": "/api/v1/cdn/bundles",
+  "bundleList": [
+    {
+      "Key": "listmainlevelfruit/mainlevel_b_0_320",
+      "DownloadKey": "listmainlevelfruit/V1/AssetsSubV3/mainlevel_b_0_320",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 3,
+      "Crc": "8F3B0762D7E09200DF43EEE76A34C8CC",
+      "Size": 15627
+    },
+    {
+      "Key": "listmainlevelfruit/mainlevel_b_0_321",
+      "DownloadKey": "listmainlevelfruit/V1/AssetsSubV2/mainlevel_b_0_321",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 2,
+      "Crc": "D999574454D1A94AF58AC72043E15C4D",
+      "Size": 12344
+    },
+    {
+      "Key": "listmainlevelfruit/mainlevel_b_0_322",
+      "DownloadKey": "listmainlevelfruit/V1/AssetsSubV2/mainlevel_b_0_322",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 2,
+      "Crc": "FA9A8B01025280D40B81747F74ABF646",
+      "Size": 12647
+    }
+  ],
+  "provider": "NextAI Internal DLC CDN"
+}

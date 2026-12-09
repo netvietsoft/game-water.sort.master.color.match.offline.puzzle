@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.1.2",
+  "mode": "reconstruction-first-hybrid",
+  "project_id": "NEXTAI-WATER-SORT-MASTER-V2.1.2",
+  "status": "COMPLETED",
+  "modules": [
+    {
+      "module_id": "MOD-001",
+      "name": "Salted AssetBundle (.ab) 12-Byte Stripper & LZ4 Extractor",
+      "legacy_evidence": "Fake UnityFS 12-byte prefix on 458 .ab files",
+      "target_path": "CONVERT/scripts/extract_salted_ab.cjs",
+      "status": "VERIFIED",
+      "metrics": "458/458 bundles stripped, 529 JSON configs extracted"
+    },
+    {
+      "module_id": "MOD-002",
+      "name": "7-Mode Water Sort Core Engine & BFS Solver",
+      "legacy_evidence": "Normal, Hard, Queen, Ice, Black, Nut Sort, Big Bottle",
+      "target_path": "CONVERT/apps/android/app/src/main/java/com/nextai/watersort/master/engine/WaterSortEngine.kt",
+      "status": "VERIFIED",
+      "metrics": "8/8 engine tests passed, LIFO Undo + BFS Solver verified"
+    },
+    {
+      "module_id": "MOD-003",
+      "name": "NextAI Self-Hosted Backend, CMS, SQLite3 OLTP/OLAP & IAP",
+      "legacy_evidence": "Replaced legacy remote config, level batch, and IAP endpoints",
+      "target_path": "CONVERT/Backend/src/server.ts",
+      "status": "VERIFIED",
+      "metrics": "Live on port 4581, 13 endpoints + SQLite 3.53.1 DB verified"
+    },
+    {
+      "module_id": "MOD-004",
+      "name": "3-Game Collection Catalog & Unified HTML5 Web Game Portal",
+      "legacy_evidence": "Water Sort 7-Modes, Nut Sort Workshop, Big Bottle Streak",
+      "target_path": "CONVERT/apps/web/index.html",
+      "status": "VERIFIED",
+      "metrics": "Synced to CONVERT/Game-Collection-Catalog & root NextAI-Water-Sort-Game-Collection"
+    },
+    {
+      "module_id": "MOD-005",
+      "name": "Physical Device Deployment on Samsung Galaxy A50 (SM-A507FN)",
+      "legacy_evidence": "Signed APK com.nextai.watersort.master with Google AdMob Official Test Keys",
+      "target_path": "CONVERT/apps/android/app/build/outputs/apk/debug/NextAIWaterSortMaster-debug.apk",
+      "status": "VERIFIED",
+      "metrics": "Installed via ADB TLS, PID 24378 running, 1080x2340 screenshot captured"
+    }
+  ]
+}

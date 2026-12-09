@@ -1,0 +1,1325 @@
+[
+  {
+    "fruits": [
+      {
+        "spriteName": "teajelly01.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.6000000238418579,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -40.78282928466797,
+            "y": -15.878788948059082
+          },
+          {
+            "x": -24.898990631103516,
+            "y": -37.772727966308594
+          },
+          {
+            "x": 14.595958709716797,
+            "y": -37.98737335205078
+          },
+          {
+            "x": 28.118688583374023,
+            "y": -32.19192123413086
+          },
+          {
+            "x": 41.85606002807617,
+            "y": 13.098484992980957
+          },
+          {
+            "x": 18.244949340820312,
+            "y": 37.568180084228516
+          },
+          {
+            "x": -35.20201873779297,
+            "y": 36.06565475463867
+          },
+          {
+            "x": -41.212120056152344,
+            "y": 28.553030014038086
+          }
+        ]
+      },
+      {
+        "spriteName": "teajelly02.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.6000000238418579,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -28.808080673217773,
+            "y": -40.10100555419922
+          },
+          {
+            "x": -14.404041290283203,
+            "y": -43.818180084228516
+          },
+          {
+            "x": 21.838380813598633,
+            "y": -38.01009750366211
+          },
+          {
+            "x": 44.14141082763672,
+            "y": -4.787876129150391
+          },
+          {
+            "x": 45.53535461425781,
+            "y": 4.969698905944824
+          },
+          {
+            "x": 9.757577896118164,
+            "y": 43.53535461425781
+          },
+          {
+            "x": -25.09090805053711,
+            "y": 37.262630462646484
+          },
+          {
+            "x": -45.30303192138672,
+            "y": 10.080808639526367
+          }
+        ]
+      },
+      {
+        "spriteName": "teajelly02.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.6000000238418579,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -28.808080673217773,
+            "y": -40.10100555419922
+          },
+          {
+            "x": -14.404041290283203,
+            "y": -43.818180084228516
+          },
+          {
+            "x": 21.838380813598633,
+            "y": -38.01009750366211
+          },
+          {
+            "x": 44.14141082763672,
+            "y": -4.787876129150391
+          },
+          {
+            "x": 45.53535461425781,
+            "y": 4.969698905944824
+          },
+          {
+            "x": 9.757577896118164,
+            "y": 43.53535461425781
+          },
+          {
+            "x": -25.09090805053711,
+            "y": 37.262630462646484
+          },
+          {
+            "x": -45.30303192138672,
+            "y": 10.080808639526367
+          }
+        ]
+      },
+      {
+        "spriteName": "teajelly04.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.6000000238418579,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -53.398990631103516,
+            "y": -0.10858702659606934
+          },
+          {
+            "x": -48.719696044921875,
+            "y": -16.348487854003906
+          },
+          {
+            "x": -24.77272605895996,
+            "y": -36.16666793823242
+          },
+          {
+            "x": 32.20454788208008,
+            "y": -21.578285217285156
+          },
+          {
+            "x": 49.54545211791992,
+            "y": -3.136366367340088
+          },
+          {
+            "x": 53.398990631103516,
+            "y": 13.103533744812012
+          },
+          {
+            "x": 20.643939971923828,
+            "y": 35.39898681640625
+          },
+          {
+            "x": -15.414140701293945,
+            "y": 32.371212005615234
+          }
+        ]
+      },
+      {
+        "spriteName": "ice01.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -54.787879943847656,
+            "y": -5.222223281860352
+          },
+          {
+            "x": -23.969697952270508,
+            "y": -42.88888931274414
+          },
+          {
+            "x": 27.964645385742188,
+            "y": -38.60858917236328
+          },
+          {
+            "x": 55.64393997192383,
+            "y": 4.194443702697754
+          },
+          {
+            "x": 49.080810546875,
+            "y": 19.31818199157715
+          },
+          {
+            "x": 35.95454406738281,
+            "y": 30.732322692871094
+          },
+          {
+            "x": -2.5681827068328857,
+            "y": 43.858585357666016
+          },
+          {
+            "x": -24.82575798034668,
+            "y": 42.71717071533203
+          },
+          {
+            "x": -56.21464538574219,
+            "y": 5.906562328338623
+          }
+        ]
+      },
+      {
+        "spriteName": "ice02.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -54.5,
+            "y": -10.830810546875
+          },
+          {
+            "x": -18.16666603088379,
+            "y": -49.09091567993164
+          },
+          {
+            "x": 32.20454788208008,
+            "y": -42.76010513305664
+          },
+          {
+            "x": 53.398990631103516,
+            "y": 7.886362075805664
+          },
+          {
+            "x": 51.747474670410156,
+            "y": 18.345958709716797
+          },
+          {
+            "x": 16.790403366088867,
+            "y": 48.898990631103516
+          },
+          {
+            "x": -30.27777671813965,
+            "y": 47.797977447509766
+          },
+          {
+            "x": -38.81060791015625,
+            "y": 40.916664123535156
+          }
+        ]
+      },
+      {
+        "spriteName": "ice03.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -40.30303192138672,
+            "y": -36.7651481628418
+          },
+          {
+            "x": 14.583333969116211,
+            "y": -50.28787612915039
+          },
+          {
+            "x": 51.96969985961914,
+            "y": -17.143936157226562
+          },
+          {
+            "x": 39.772727966308594,
+            "y": 40.92424011230469
+          },
+          {
+            "x": -10.871212005615234,
+            "y": 49.939395904541016
+          },
+          {
+            "x": -52.5,
+            "y": 19.181819915771484
+          }
+        ]
+      },
+      {
+        "spriteName": "ice03.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": [
+          {
+            "x": -40.30303192138672,
+            "y": -36.7651481628418
+          },
+          {
+            "x": 14.583333969116211,
+            "y": -50.28787612915039
+          },
+          {
+            "x": 51.96969985961914,
+            "y": -17.143936157226562
+          },
+          {
+            "x": 39.772727966308594,
+            "y": 40.92424011230469
+          },
+          {
+            "x": -10.871212005615234,
+            "y": 49.939395904541016
+          },
+          {
+            "x": -52.5,
+            "y": 19.181819915771484
+          }
+        ]
+      },
+      {
+        "spriteName": "ice03.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 0.800000011920929,
+        "colliderPoints": [
+          {
+            "x": -40.30303192138672,
+            "y": -36.7651481628418
+          },
+          {
+            "x": 14.583333969116211,
+            "y": -50.28787612915039
+          },
+          {
+            "x": 51.96969985961914,
+            "y": -17.143936157226562
+          },
+          {
+            "x": 39.772727966308594,
+            "y": 40.92424011230469
+          },
+          {
+            "x": -10.871212005615234,
+            "y": 49.939395904541016
+          },
+          {
+            "x": -52.5,
+            "y": 19.181819915771484
+          }
+        ]
+      },
+      {
+        "spriteName": "brnpearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "brnpearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "brnpearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "brnpearl03.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.5,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "brnpearl03.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.5,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "brnpearl03.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "brnpearl07.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "brnpearl07.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.6000000238418579,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "brnpearl08.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "brnpearl08.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "yelpearl01.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9399999976158142,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "yelpearl01.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.9399999976158142,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "yelpearl01.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9399999976158142,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 0.5,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "yelpearl04.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "yelpearl04.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 0.800000011920929,
+        "colliderPoints": []
+      },
+      {
+        "spriteName": "yelpearl04.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": []
+      }
+    ],
+    "popOutAmplitude": 40
+  },
+  {
+    "fruits": [
+      {
+        "spriteName": "teajelly01.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.6000000238418579,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -40.78282928466797,
+            "y": -15.878788948059082
+          },
+          {
+            "x": -24.898990631103516,
+            "y": -37.772727966308594
+          },
+          {
+            "x": 25.54292869567871,
+            "y": -32.19192123413086
+          },
+          {
+            "x": 41.85606002807617,
+            "y": 13.098484992980957
+          },
+          {
+            "x": 18.244949340820312,
+            "y": 37.568180084228516
+          },
+          {
+            "x": -35.20201873779297,
+            "y": 36.06565475463867
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -61.089439392089844,
+          "y": -79.02862548828125
+        }
+      },
+      {
+        "spriteName": "teajelly02.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.6000000238418579,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -28.808080673217773,
+            "y": -40.10100555419922
+          },
+          {
+            "x": 21.838380813598633,
+            "y": -38.01009750366211
+          },
+          {
+            "x": 45.53535461425781,
+            "y": 4.969698905944824
+          },
+          {
+            "x": 9.757577896118164,
+            "y": 43.53535461425781
+          },
+          {
+            "x": -25.09090805053711,
+            "y": 37.262630462646484
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -47.44715881347656,
+          "y": -159.66685485839844
+        }
+      },
+      {
+        "spriteName": "teajelly02.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.6000000238418579,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -28.808080673217773,
+            "y": -40.10100555419922
+          },
+          {
+            "x": -14.404041290283203,
+            "y": -43.818180084228516
+          },
+          {
+            "x": 44.14141082763672,
+            "y": -4.787876129150391
+          },
+          {
+            "x": 45.53535461425781,
+            "y": 4.969698905944824
+          },
+          {
+            "x": 9.757577896118164,
+            "y": 43.53535461425781
+          },
+          {
+            "x": -23,
+            "y": 34.939395904541016
+          },
+          {
+            "x": -45.30303192138672,
+            "y": 10.080808639526367
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 44.95121765136719,
+          "y": -147.50425720214844
+        }
+      },
+      {
+        "spriteName": "teajelly04.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.6000000238418579,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -53.398990631103516,
+            "y": -0.10858702659606934
+          },
+          {
+            "x": -48.719696044921875,
+            "y": -16.348487854003906
+          },
+          {
+            "x": -24.77272605895996,
+            "y": -36.16666793823242
+          },
+          {
+            "x": 22.845962524414062,
+            "y": -8.916667938232422
+          },
+          {
+            "x": 53.398990631103516,
+            "y": 13.103533744812012
+          },
+          {
+            "x": 20.643939971923828,
+            "y": 35.39898681640625
+          },
+          {
+            "x": -15.414140701293945,
+            "y": 32.371212005615234
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 40.609764099121094,
+          "y": -46.84165954589844
+        }
+      },
+      {
+        "spriteName": "yelpearl01.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.550000011920929,
+        "density": 2,
+        "pourNudge": 5,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 71.94309997558594,
+          "y": -88.76446533203125
+        }
+      },
+      {
+        "spriteName": "brnpearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.5899999737739563,
+        "density": 2,
+        "pourNudge": 5,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -13.483718872070312,
+          "y": -107.55303955078125
+        }
+      },
+      {
+        "spriteName": "ice01.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -45.08585739135742,
+            "y": 1.9116157293319702
+          },
+          {
+            "x": -23.113637924194336,
+            "y": -33.18687057495117
+          },
+          {
+            "x": 17.69192123413086,
+            "y": -34.328285217285156
+          },
+          {
+            "x": 49.36615753173828,
+            "y": 5.33585786819458
+          },
+          {
+            "x": -13.696969985961914,
+            "y": 40.148990631103516
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -64.63821411132812,
+          "y": -3.374176025390625
+        }
+      },
+      {
+        "spriteName": "ice02.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -47.89393997192383,
+            "y": -9.729799270629883
+          },
+          {
+            "x": -11.285353660583496,
+            "y": -40.282833099365234
+          },
+          {
+            "x": 25.323232650756836,
+            "y": -34.50252914428711
+          },
+          {
+            "x": 44.31565856933594,
+            "y": 12.840909004211426
+          },
+          {
+            "x": 10.459596633911133,
+            "y": 44.219696044921875
+          },
+          {
+            "x": -28.351009368896484,
+            "y": 38.98989486694336
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -42.247962951660156,
+          "y": -152.14651489257812
+        }
+      },
+      {
+        "spriteName": "ice03.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -32.6136360168457,
+            "y": -35.70454406738281
+          },
+          {
+            "x": 14.053027153015137,
+            "y": -44.189388275146484
+          },
+          {
+            "x": 42.689395904541016,
+            "y": -15.818180084228516
+          },
+          {
+            "x": 32.6136360168457,
+            "y": 37.212120056152344
+          },
+          {
+            "x": -9.015151023864746,
+            "y": 44.90151596069336
+          },
+          {
+            "x": -42.42424392700195,
+            "y": 19.977272033691406
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 36.32926940917969,
+          "y": 98.34535217285156
+        }
+      },
+      {
+        "spriteName": "ice03.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": [
+          {
+            "x": -40.30303192138672,
+            "y": -36.7651481628418
+          },
+          {
+            "x": 14.583333969116211,
+            "y": -50.28787612915039
+          },
+          {
+            "x": 51.96969985961914,
+            "y": -17.143936157226562
+          },
+          {
+            "x": 39.772727966308594,
+            "y": 40.92424011230469
+          },
+          {
+            "x": -10.871212005615234,
+            "y": 49.939395904541016
+          },
+          {
+            "x": -52.5,
+            "y": 19.181819915771484
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 34.743927001953125,
+          "y": -69.04896545410156
+        }
+      },
+      {
+        "spriteName": "ice03.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 0.5,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 0.800000011920929,
+        "colliderPoints": [
+          {
+            "x": -32.08333206176758,
+            "y": -35.43939208984375
+          },
+          {
+            "x": 12.462120056152344,
+            "y": -45.249996185302734
+          },
+          {
+            "x": 44.54545593261719,
+            "y": -16.613632202148438
+          },
+          {
+            "x": 33.939395904541016,
+            "y": 35.8863639831543
+          },
+          {
+            "x": -7.9545440673828125,
+            "y": 45.962120056152344
+          },
+          {
+            "x": -42.15909194946289,
+            "y": 19.44697380065918
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 48.98780822753906,
+          "y": -58.248138427734375
+        }
+      },
+      {
+        "spriteName": "brnpearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 5.5203399658203125,
+          "y": 118.97540283203125
+        }
+      },
+      {
+        "spriteName": "brnpearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -68.44715118408203,
+          "y": -72.04899597167969
+        }
+      },
+      {
+        "spriteName": "brnpearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 68.3698959350586,
+          "y": -145.0246124267578
+        }
+      },
+      {
+        "spriteName": "brnpearl03.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -106.7845458984375,
+          "y": 120.8372802734375
+        }
+      },
+      {
+        "spriteName": "brnpearl03.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 96.50813293457031,
+          "y": 55.999847412109375
+        }
+      },
+      {
+        "spriteName": "brnpearl03.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -92.78456115722656,
+          "y": 63.6014404296875
+        }
+      },
+      {
+        "spriteName": "brnpearl07.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -29.703262329101562,
+          "y": 72.98355102539062
+        }
+      },
+      {
+        "spriteName": "brnpearl07.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 0.6000000238418579,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -51.74797058105469,
+          "y": 173.48355102539062
+        }
+      },
+      {
+        "spriteName": "brnpearl08.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 101.81300354003906,
+          "y": 162.1014404296875
+        }
+      },
+      {
+        "spriteName": "brnpearl08.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 10,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 82.07722473144531,
+          "y": 112.69088745117188
+        }
+      },
+      {
+        "spriteName": "yelpearl01.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 0.699999988079071,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 90.94715881347656,
+          "y": 3.2152252197265625
+        }
+      },
+      {
+        "spriteName": "yelpearl01.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -5.63006591796875,
+          "y": 28.914459228515625
+        }
+      },
+      {
+        "spriteName": "yelpearl01.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 0.5,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 40.284568786621094,
+          "y": 10.056732177734375
+        }
+      },
+      {
+        "spriteName": "yelpearl04.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 38.98780822753906,
+          "y": 72.24374389648438
+        }
+      },
+      {
+        "spriteName": "yelpearl04.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 0.800000011920929,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 20.288619995117188,
+          "y": -192.90672302246094
+        }
+      },
+      {
+        "spriteName": "yelpearl04.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 1,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -50.943092346191406,
+          "y": 116.56082153320312
+        }
+      }
+    ],
+    "popOutAmplitude": 40
+  }
+]

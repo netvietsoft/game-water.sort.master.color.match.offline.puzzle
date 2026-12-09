@@ -1,0 +1,18 @@
+{
+  "schema_version": "2.1.2",
+  "title": "NextAI Water Sort Master Pro",
+  "edition_id": "game3",
+  "package_name": "com.nextai.watersort.master",
+  "brand_domain": "nextai.technology",
+  "default_mode": "MAIN_LEVEL_REDUCED",
+  "ad_keys_mode": "GOOGLE_ADMOB_OFFICIAL_TEST_KEYS",
+  "admob_test_app_id": "ca-app-pub-3940256099942544~3347511713",
+  "signature_features": [
+    "2D Pixel-Scanned BigBottle Sculpture (widthList from pixelinfo.json)",
+    "Granular Sand Pouring Mode (BigSandFiller)",
+    "Fruit Slice & Ice Cube 2D Polygon Physics + Fizz Audio (FruitBottle)",
+    "Animated Snake & Swimming Fish Multi-Containers",
+    "7..90-Day Streak Goal Selector (up to 1,050 GoldCoins)"
+  ],
+  "entry_html": "index.html"
+}

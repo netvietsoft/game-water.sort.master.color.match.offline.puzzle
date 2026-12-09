@@ -1,0 +1,93 @@
+schema_version: "2.1.2"
+
+project:
+  name: nextai-water-sort-master
+  package_name: com.nextai.watersort.master
+  version: "2.1.2-nextai"
+  version_code: 212
+  status: release_verified
+  workspace_profile: RECONSTRUCTION
+
+profiles:
+  enabled:
+    - CORE
+    - PRODUCT
+    - RECONSTRUCTION
+  optional_modules:
+    reconstruction: true
+    design_gate: true
+    ai_data: false
+
+stack:
+  android:
+    language: kotlin
+    version: "2.0.21"
+    agp_version: "8.7.3"
+    ui: jetpack-compose-and-original-unity-canvas
+    min_sdk: 24
+    compile_sdk: 36
+    target_sdk: 36
+    play_billing_version: "9.1.0"
+    page_size_alignment_kb: 16
+    aab_max_size_mb: 500
+    aab_actual_size_mb: 5.43
+    uses_cleartext_traffic: false
+  frontend_web:
+    framework: html5-canvas-es2022
+  backend:
+    framework: nodejs-typescript-express
+    port_range: "1000-10000"
+    preferred_port: 4580
+  database:
+    engine: sqlite3-relational-olap
+
+commands:
+  install: "cd Backend && npm install"
+  build: "cd Backend && npm run build"
+  test: "node scripts/run_all_tests.cjs"
+  verify: "node scripts/verify_brand_and_security.cjs"
+
+git:
+  default_branch: main
+  use_worktree: true
+
+ai:
+  max_fix_cycles: 5
+  require_task_id: true
+  require_review: true
+  require_security_review: true
+
+project_knowledge:
+  project_error_file: PROJECT_ERROR.md
+  acquirements_file: ACQUIREMENTS.md
+  read_before_task: true
+  review_before_done: true
+  update_in_same_commit: true
+  require_verification_for_resolved: true
+  require_evidence_for_standard: true
+  secret_scan: true
+  error_id_pattern: "ERR-YYYYMMDD-NNN"
+  acquirement_id_pattern: "ACQ-YYYYMMDD-NNN"
+
+design:
+  require_gate_for_ui_changes: true
+  impact_levels:
+    NONE: no_design_gate
+    LOW: lightweight_visual_gate
+    MEDIUM: full_design_gate
+    HIGH: full_design_gate_plus_human_approval
+  require_visual_qa: true
+  designer_can_modify_production_ui: false
+  implementation_owner: frontend
+  artifact_root: design/
+  state_root: .ai/design/
+
+reconstruction:
+  authorization_reference: internal_project
+  authorization_status: approved
+  parity_gate:
+    behavior: 0.98
+    ui: 0.98
+    api: 1.00
+    data: 1.00
+    critical_features_must_pass: true

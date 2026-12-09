@@ -1,0 +1,139 @@
+[
+  {
+    "LevelVersion": 1,
+    "NoLoopLevelSelectList": [
+      {
+        "LevelIndex": 1,
+        "LevelType": 1,
+        "DifficultyType": -1
+      },
+      {
+        "LevelIndex": 2,
+        "LevelType": 0,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 3,
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 4,
+        "LevelType": 0,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 5,
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 6,
+        "LevelType": 0,
+        "DifficultyType": 2
+      },
+      {
+        "LevelIndex": 7,
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelIndex": 8,
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelIndex": 9,
+        "LevelType": 5,
+        "DifficultyType": 0
+      },
+      {
+        "LevelIndex": 10,
+        "LevelType": 7,
+        "DifficultyType": 0
+      }
+    ],
+    "LoopLevelSelectList": [
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 4
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 6,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 4,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 3
+      },
+      {
+        "LevelType": 1,
+        "DifficultyType": 0
+      },
+      {
+        "LevelType": 0,
+        "DifficultyType": 5
+      },
+      {
+        "LevelType": 5,
+        "DifficultyType": 1
+      },
+      {
+        "LevelType": 7,
+        "DifficultyType": 0
+      }
+    ]
+  }
+]

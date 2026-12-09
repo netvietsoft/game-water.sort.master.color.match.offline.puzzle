@@ -1,0 +1,23 @@
+[
+  {
+    "FixedLevelList": [
+      4,
+      10,
+      25,
+      45,
+      70,
+      100
+    ],
+    "ClassOneStepTwoLevel": 70,
+    "ClassOneStepTwoNum": 3,
+    "ClassOneStepThreeLevel": 90,
+    "ClassOneStepThreeNum": 3,
+    "ClassOneStepFourLevel": 100,
+    "ClassOneStepFourNum": 2,
+    "ClassTwoStepThreeOffset": 5,
+    "ClassTwoStepThreeLevel": 100,
+    "ClassTwoStepThreeNum": 5,
+    "ClassTwoStepFourLevel": 120,
+    "ClassTwoStepFourNum": 2
+  }
+]

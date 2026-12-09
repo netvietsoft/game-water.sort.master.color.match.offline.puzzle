@@ -1,0 +1,5660 @@
+[
+  {
+    "bigBottleCapInfoList": [
+      {
+        "BigBottleId": 0,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 550
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 1,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 486
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 2,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 690
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 3,
+        "CapType": 0,
+        "CapPos": {
+          "x": 3,
+          "y": 750
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 4,
+        "CapType": 0,
+        "CapPos": {
+          "x": 2,
+          "y": 650
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 5,
+        "CapType": 0,
+        "CapPos": {
+          "x": -5,
+          "y": 575
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 6,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 686
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 7,
+        "CapType": 0,
+        "CapPos": {
+          "x": 3,
+          "y": 655
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 8,
+        "CapType": 0,
+        "CapPos": {
+          "x": 1,
+          "y": 583
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 9,
+        "CapType": 0,
+        "CapPos": {
+          "x": 43,
+          "y": 457
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 10,
+        "CapType": 0,
+        "CapPos": {
+          "x": -22,
+          "y": 740
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 11,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 692
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 12,
+        "CapType": 0,
+        "CapPos": {
+          "x": 87,
+          "y": 596
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 13,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 741
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 14,
+        "CapType": 0,
+        "CapPos": {
+          "x": -2,
+          "y": 649
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 15,
+        "CapType": 0,
+        "CapPos": {
+          "x": 23,
+          "y": 670
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 16,
+        "CapType": 0,
+        "CapPos": {
+          "x": 17,
+          "y": 694
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 17,
+        "CapType": 0,
+        "CapPos": {
+          "x": 3,
+          "y": 604
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 18,
+        "CapType": 0,
+        "CapPos": {
+          "x": 37,
+          "y": 684
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 19,
+        "CapType": 0,
+        "CapPos": {
+          "x": 3,
+          "y": 706
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 20,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 680
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 21,
+        "CapType": 0,
+        "CapPos": {
+          "x": 2,
+          "y": 605
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 22,
+        "CapType": 0,
+        "CapPos": {
+          "x": 8,
+          "y": 625
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 23,
+        "CapType": 0,
+        "CapPos": {
+          "x": 15,
+          "y": 690
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 24,
+        "CapType": 0,
+        "CapPos": {
+          "x": -24,
+          "y": 747
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 25,
+        "CapType": 0,
+        "CapPos": {
+          "x": -116,
+          "y": 479
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 26,
+        "CapType": 0,
+        "CapPos": {
+          "x": 28,
+          "y": 723
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 27,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 516
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 28,
+        "CapType": 0,
+        "CapPos": {
+          "x": 9,
+          "y": 404
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 29,
+        "CapType": 2,
+        "CapPos": {
+          "x": 0,
+          "y": 764
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 30,
+        "CapType": 3,
+        "CapPos": {
+          "x": -11,
+          "y": 546
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 31,
+        "CapType": 3,
+        "CapPos": {
+          "x": 6,
+          "y": 565
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 32,
+        "CapType": 2,
+        "CapPos": {
+          "x": -67,
+          "y": 647
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 33,
+        "CapType": 3,
+        "CapPos": {
+          "x": 1,
+          "y": 506
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 34,
+        "CapType": 0,
+        "CapPos": {
+          "x": -9,
+          "y": 411
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 35,
+        "CapType": 0,
+        "CapPos": {
+          "x": 53,
+          "y": 585
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 36,
+        "CapType": 3,
+        "CapPos": {
+          "x": -3,
+          "y": 574
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 37,
+        "CapType": 3,
+        "CapPos": {
+          "x": -25,
+          "y": 469
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 38,
+        "CapType": 3,
+        "CapPos": {
+          "x": -34,
+          "y": 697
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.04,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 39,
+        "CapType": 4,
+        "CapPos": {
+          "x": 41,
+          "y": 587
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.8,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 40,
+        "CapType": 3,
+        "CapPos": {
+          "x": -137,
+          "y": 655
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.74,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 41,
+        "CapType": 3,
+        "CapPos": {
+          "x": -36,
+          "y": 621
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.9,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 42,
+        "CapType": 3,
+        "CapPos": {
+          "x": 7,
+          "y": 739
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.9,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 43,
+        "CapType": 4,
+        "CapPos": {
+          "x": 57,
+          "y": 782
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 44,
+        "CapType": 2,
+        "CapPos": {
+          "x": -36,
+          "y": 380
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.54,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 45,
+        "CapType": 0,
+        "CapPos": {
+          "x": 19,
+          "y": 569
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 46,
+        "CapType": 3,
+        "CapPos": {
+          "x": -6,
+          "y": 694
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.07,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 47,
+        "CapType": 4,
+        "CapPos": {
+          "x": -68,
+          "y": 630
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 48,
+        "CapType": 4,
+        "CapPos": {
+          "x": 4,
+          "y": 530
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 49,
+        "CapType": 4,
+        "CapPos": {
+          "x": 5,
+          "y": 568
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 50,
+        "CapType": 4,
+        "CapPos": {
+          "x": -4,
+          "y": 514
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 51,
+        "CapType": 2,
+        "CapPos": {
+          "x": 4,
+          "y": 528
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.68,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 52,
+        "CapType": 2,
+        "CapPos": {
+          "x": -1,
+          "y": 474
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.77,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 53,
+        "CapType": 0,
+        "CapPos": {
+          "x": 74,
+          "y": 541
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.97,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 54,
+        "CapType": 3,
+        "CapPos": {
+          "x": 45,
+          "y": 772
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.95,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 55,
+        "CapType": 3,
+        "CapPos": {
+          "x": 237,
+          "y": 1270
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.25,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 56,
+        "CapType": 0,
+        "CapPos": {
+          "x": 84,
+          "y": 196
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 57,
+        "CapType": 3,
+        "CapPos": {
+          "x": 101,
+          "y": 833
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.78,
+        "CapAngle": 15
+      },
+      {
+        "BigBottleId": 58,
+        "CapType": 4,
+        "CapPos": {
+          "x": 2,
+          "y": 455
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.43,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 59,
+        "CapType": 1,
+        "CapPos": {
+          "x": -3,
+          "y": 540
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.84,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 60,
+        "CapType": 1,
+        "CapPos": {
+          "x": -2,
+          "y": 547
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.84,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 64,
+        "CapType": 0,
+        "CapPos": {
+          "x": 69,
+          "y": 595
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.8,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 66,
+        "CapType": 2,
+        "CapPos": {
+          "x": -4,
+          "y": 590
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 67,
+        "CapType": 3,
+        "CapPos": {
+          "x": 0,
+          "y": 685
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.97,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 68,
+        "CapType": 3,
+        "CapPos": {
+          "x": 1,
+          "y": 532
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.18,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 69,
+        "CapType": 2,
+        "CapPos": {
+          "x": 0,
+          "y": 531
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.95,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 70,
+        "CapType": 3,
+        "CapPos": {
+          "x": -9,
+          "y": 619
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.97,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 71,
+        "CapType": 1,
+        "CapPos": {
+          "x": -7,
+          "y": 537
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.76,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 72,
+        "CapType": 1,
+        "CapPos": {
+          "x": 1,
+          "y": 567
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.91,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 73,
+        "CapType": 2,
+        "CapPos": {
+          "x": 2,
+          "y": 555
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.96,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 74,
+        "CapType": 4,
+        "CapPos": {
+          "x": 62,
+          "y": 622
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 75,
+        "CapType": 3,
+        "CapPos": {
+          "x": -6,
+          "y": 530
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 76,
+        "CapType": 2,
+        "CapPos": {
+          "x": 6,
+          "y": 724
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.19,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 77,
+        "CapType": 2,
+        "CapPos": {
+          "x": -2,
+          "y": 477
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.03,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 78,
+        "CapType": 2,
+        "CapPos": {
+          "x": 17,
+          "y": 628
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 79,
+        "CapType": 2,
+        "CapPos": {
+          "x": 15,
+          "y": 611
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.96,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 80,
+        "CapType": 1,
+        "CapPos": {
+          "x": 4,
+          "y": 584
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.88,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 81,
+        "CapType": 4,
+        "CapPos": {
+          "x": -24,
+          "y": 536
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.94,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 82,
+        "CapType": 2,
+        "CapPos": {
+          "x": 3,
+          "y": 561
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.09,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 83,
+        "CapType": 3,
+        "CapPos": {
+          "x": -15,
+          "y": 649
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.03,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 84,
+        "CapType": 4,
+        "CapPos": {
+          "x": -8,
+          "y": 531
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.94,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 85,
+        "CapType": 3,
+        "CapPos": {
+          "x": -4,
+          "y": 414
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.02,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 86,
+        "CapType": 2,
+        "CapPos": {
+          "x": 14,
+          "y": 586
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.09,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 87,
+        "CapType": 3,
+        "CapPos": {
+          "x": 60,
+          "y": 491
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.94,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 88,
+        "CapType": 3,
+        "CapPos": {
+          "x": -16,
+          "y": 637
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.08,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 89,
+        "CapType": 4,
+        "CapPos": {
+          "x": 3,
+          "y": 480
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 90,
+        "CapType": 4,
+        "CapPos": {
+          "x": 13,
+          "y": 657
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.14,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 91,
+        "CapType": 3,
+        "CapPos": {
+          "x": 7,
+          "y": 603
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.46,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 92,
+        "CapType": 4,
+        "CapPos": {
+          "x": 0,
+          "y": 618
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.14,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 93,
+        "CapType": 2,
+        "CapPos": {
+          "x": -35,
+          "y": 596
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 94,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 95,
+        "CapType": 2,
+        "CapPos": {
+          "x": 22,
+          "y": 640
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 96,
+        "CapType": 1,
+        "CapPos": {
+          "x": 16,
+          "y": 568
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.86,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 97,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 98,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 99,
+        "CapType": 3,
+        "CapPos": {
+          "x": -7,
+          "y": 637
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.06,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 100,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 101,
+        "CapType": 2,
+        "CapPos": {
+          "x": 14,
+          "y": 602
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.99,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 102,
+        "CapType": 0,
+        "CapPos": {
+          "x": 264,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 103,
+        "CapType": 5,
+        "CapPos": {
+          "x": -13,
+          "y": 465
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 105,
+        "CapType": 3,
+        "CapPos": {
+          "x": 0,
+          "y": 690
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.05,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 106,
+        "CapType": 3,
+        "CapPos": {
+          "x": 2,
+          "y": 519
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.43,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 107,
+        "CapType": 5,
+        "CapPos": {
+          "x": -68,
+          "y": 704
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.41,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 108,
+        "CapType": 4,
+        "CapPos": {
+          "x": -2,
+          "y": 610
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.29,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 109,
+        "CapType": 4,
+        "CapPos": {
+          "x": 2,
+          "y": 568
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.48,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 110,
+        "CapType": 3,
+        "CapPos": {
+          "x": -33,
+          "y": 638
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.05,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 111,
+        "CapType": 2,
+        "CapPos": {
+          "x": -2,
+          "y": 567
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 112,
+        "CapType": 3,
+        "CapPos": {
+          "x": -3,
+          "y": 540
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.25,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 113,
+        "CapType": 4,
+        "CapPos": {
+          "x": 2,
+          "y": 472
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.32,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 114,
+        "CapType": 4,
+        "CapPos": {
+          "x": -2,
+          "y": 445
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.12,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 115,
+        "CapType": 5,
+        "CapPos": {
+          "x": -2,
+          "y": 510
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.71,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 116,
+        "CapType": 3,
+        "CapPos": {
+          "x": 5,
+          "y": 531
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.09,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 117,
+        "CapType": 3,
+        "CapPos": {
+          "x": -1,
+          "y": 478
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 118,
+        "CapType": 3,
+        "CapPos": {
+          "x": 33,
+          "y": 488
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.16,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 119,
+        "CapType": 4,
+        "CapPos": {
+          "x": -5,
+          "y": 576
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.24,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 120,
+        "CapType": 4,
+        "CapPos": {
+          "x": -7,
+          "y": 557
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.38,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 121,
+        "CapType": 4,
+        "CapPos": {
+          "x": -34,
+          "y": 512
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.43,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 122,
+        "CapType": 4,
+        "CapPos": {
+          "x": 14,
+          "y": 533
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.43,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 123,
+        "CapType": 4,
+        "CapPos": {
+          "x": -16,
+          "y": 398
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 124,
+        "CapType": 4,
+        "CapPos": {
+          "x": 11,
+          "y": 637
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.33,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 125,
+        "CapType": 4,
+        "CapPos": {
+          "x": -16,
+          "y": 580
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.07,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 126,
+        "CapType": 3,
+        "CapPos": {
+          "x": -8,
+          "y": 414
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.02,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 127,
+        "CapType": 2,
+        "CapPos": {
+          "x": -10,
+          "y": 512
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.98,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 128,
+        "CapType": 4,
+        "CapPos": {
+          "x": -5,
+          "y": 496
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 129,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 130,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 131,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 132,
+        "CapType": 0,
+        "CapPos": {
+          "x": 50,
+          "y": 718
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.63,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 133,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 134,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 135,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 136,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 137,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 138,
+        "CapType": 5,
+        "CapPos": {
+          "x": -4,
+          "y": 596
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.5,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 139,
+        "CapType": 5,
+        "CapPos": {
+          "x": -2,
+          "y": 569
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.5,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 142,
+        "CapType": 5,
+        "CapPos": {
+          "x": 21,
+          "y": 631
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.44,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 143,
+        "CapType": 5,
+        "CapPos": {
+          "x": 22,
+          "y": 561
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.5,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 144,
+        "CapType": 5,
+        "CapPos": {
+          "x": -128,
+          "y": 607
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.4,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 150,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 151,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 152,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 153,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 156,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 157,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 159,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 145,
+        "CapType": 3,
+        "CapPos": {
+          "x": -12,
+          "y": 606
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 146,
+        "CapType": 3,
+        "CapPos": {
+          "x": 6,
+          "y": 659
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.16,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 147,
+        "CapType": 3,
+        "CapPos": {
+          "x": -6,
+          "y": 593
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.13,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 148,
+        "CapType": 3,
+        "CapPos": {
+          "x": 94,
+          "y": 484
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.09,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 149,
+        "CapType": 4,
+        "CapPos": {
+          "x": 74,
+          "y": 540
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.33,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 164,
+        "CapType": 3,
+        "CapPos": {
+          "x": 5,
+          "y": 596
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.29,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 165,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 166,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 167,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 177,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 181,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 189,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 190,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 191,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 192,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 186,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 206,
+        "CapType": 3,
+        "CapPos": {
+          "x": 74,
+          "y": 570
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.9,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 207,
+        "CapType": 1,
+        "CapPos": {
+          "x": -6,
+          "y": 556
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.16,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 208,
+        "CapType": 2,
+        "CapPos": {
+          "x": 10,
+          "y": 672
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.2,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 209,
+        "CapType": 3,
+        "CapPos": {
+          "x": -4,
+          "y": 681
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.9,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 210,
+        "CapType": 3,
+        "CapPos": {
+          "x": 4,
+          "y": 769
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 211,
+        "CapType": 3,
+        "CapPos": {
+          "x": 0,
+          "y": 770
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.15,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 212,
+        "CapType": 3,
+        "CapPos": {
+          "x": -11,
+          "y": 798
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.3,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 213,
+        "CapType": 3,
+        "CapPos": {
+          "x": -15,
+          "y": 751
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.84,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 214,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 154,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 155,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 158,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 160,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 161,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 162,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 163,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 168,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 169,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 170,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 172,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 173,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 174,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 175,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 176,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 182,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 183,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 184,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 187,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 200,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 202,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 223,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 201,
+        "CapType": 0,
+        "CapPos": {
+          "x": 252,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 179,
+        "CapType": 0,
+        "CapPos": {
+          "x": 194,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 180,
+        "CapType": 0,
+        "CapPos": {
+          "x": 183,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 185,
+        "CapType": 0,
+        "CapPos": {
+          "x": 20,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 188,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 193,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 5,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 6,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 194,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": 20,
+              "y": 450
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.68,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": -5,
+              "y": 583
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.69,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": -27,
+              "y": 486
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.69,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 195,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": 30,
+              "y": 447
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.54,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": -91,
+              "y": 408
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.54,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": -15,
+              "y": 418
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.54,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 196,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 40,
+              "y": 602
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.61,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -49,
+              "y": 598
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.61,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 197,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 87,
+              "y": 800
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.58,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -92,
+              "y": 800
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.58,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 198,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": -2,
+              "y": 397
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.67,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": 1,
+              "y": 382
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.67,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": -20,
+              "y": 407
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.67,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 199,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": -84,
+              "y": 391
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": -29,
+              "y": 538
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": 1,
+              "y": 655
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 0,
+            "CapPos": {
+              "x": 28,
+              "y": 545
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 0,
+            "CapPos": {
+              "x": 83,
+              "y": 391
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 204,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -37,
+              "y": 359
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.57,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 19,
+              "y": 625
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.74,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 224,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 9,
+              "y": 379
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.76,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -9,
+              "y": 698
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.76,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -17,
+              "y": 508
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.76,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": -19,
+              "y": 338
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.76,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 226,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": 4,
+              "y": 258
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.45,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 310
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.45,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": -1,
+              "y": 258
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.45,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 227,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": -10,
+              "y": 363
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.59,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": -4,
+              "y": 370
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.59,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 357
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.59,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 228,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 229,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 0
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": false,
+            "CapScale": 0,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 230,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": 4,
+              "y": 647
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.8,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": -29,
+              "y": 163
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.52,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": 5,
+              "y": 142
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.52,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 0,
+            "CapPos": {
+              "x": -12,
+              "y": 230
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.52,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 0,
+            "CapPos": {
+              "x": 17,
+              "y": 217
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.52,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 240,
+        "CapType": 0,
+        "CapPos": {
+          "x": -68,
+          "y": 678
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.05,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 241,
+        "CapType": 0,
+        "CapPos": {
+          "x": 7,
+          "y": 600
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.39,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 242,
+        "CapType": 2,
+        "CapPos": {
+          "x": 13,
+          "y": 635
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.04,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 243,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 602
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.34,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 244,
+        "CapType": 3,
+        "CapPos": {
+          "x": -8,
+          "y": 641
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 245,
+        "CapType": 3,
+        "CapPos": {
+          "x": -2,
+          "y": 602
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.11,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 246,
+        "CapType": 3,
+        "CapPos": {
+          "x": 30,
+          "y": 632
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.17,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 247,
+        "CapType": 4,
+        "CapPos": {
+          "x": 9,
+          "y": 633
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.09,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 248,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 672
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 249,
+        "CapType": 1,
+        "CapPos": {
+          "x": 15,
+          "y": 585
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.22,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 250,
+        "CapType": 3,
+        "CapPos": {
+          "x": 63,
+          "y": 547
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.95,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 251,
+        "CapType": 0,
+        "CapPos": {
+          "x": 2,
+          "y": 584
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.29,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 252,
+        "CapType": 3,
+        "CapPos": {
+          "x": -8,
+          "y": 652
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.06,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 253,
+        "CapType": 1,
+        "CapPos": {
+          "x": 3,
+          "y": 604
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.93,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 254,
+        "CapType": 1,
+        "CapPos": {
+          "x": 7,
+          "y": 650
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 255,
+        "CapType": 4,
+        "CapPos": {
+          "x": -5,
+          "y": 593
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.49,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 256,
+        "CapType": 0,
+        "CapPos": {
+          "x": -61,
+          "y": 600
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.27,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 257,
+        "CapType": 0,
+        "CapPos": {
+          "x": -9,
+          "y": 606
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.15,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 258,
+        "CapType": 0,
+        "CapPos": {
+          "x": -2,
+          "y": 588
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.17,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 238,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": -15,
+              "y": 208
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.63999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": 5,
+              "y": 380
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.91000003,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": 20,
+              "y": 209
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.66000003,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 239,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": -28,
+              "y": 186
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.69,
+            "CapAngle": 22
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": 4,
+              "y": 190
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.69,
+            "CapAngle": -5
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": 33,
+              "y": 172
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.66000003,
+            "CapAngle": -30
+          }
+        ]
+      },
+      {
+        "BigBottleId": 259,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -2,
+              "y": 401
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46000001,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 1,
+              "y": 334
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.38,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 0,
+              "y": 457
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.51999998,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 260,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -1,
+              "y": 156
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.50999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -2,
+              "y": 234
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.5,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 4,
+              "y": 153
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.51999998,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 261,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -1,
+              "y": 134
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.31999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 2,
+              "y": 351
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.62,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -2,
+              "y": 142
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.40000001,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": -1,
+              "y": 139
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.31999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": -5,
+              "y": 129
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.33000001,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 263,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -29,
+              "y": 186
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.44,
+            "CapAngle": 18
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -21,
+              "y": 187
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.43000001,
+            "CapAngle": 10
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 25,
+              "y": 185
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41999999,
+            "CapAngle": -18
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": 26,
+              "y": 187
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41999999,
+            "CapAngle": -15
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": -2,
+              "y": 312
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46000001,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 264,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -102,
+              "y": 281
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.40000001,
+            "CapAngle": 16
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -41,
+              "y": 220
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.38999999,
+            "CapAngle": 5
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 50,
+              "y": 446
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46000001,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 265,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -69,
+              "y": 169
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.37,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -2,
+              "y": 486
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.44999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 68,
+              "y": 174
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.37,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": 32,
+              "y": 210
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": -28,
+              "y": 208
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.38999999,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 266,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 64,
+              "y": 198
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.50999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 5,
+              "y": 597
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.51999998,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -8,
+              "y": 265
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.51999998,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 267,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -50,
+              "y": 404
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.44999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -4,
+              "y": 377
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.43000001,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 47,
+              "y": 405
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.44999999,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 268,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 67,
+              "y": 262
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 71,
+              "y": 352
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 14,
+              "y": 247
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": 48,
+              "y": 560
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41999999,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 269,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -5,
+              "y": 403
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 2,
+              "y": 343
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.51999998,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 3,
+              "y": 405
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": 26,
+              "y": 371
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.34,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": -22,
+              "y": 372
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.34999999,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 270,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 5,
+              "y": 392
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.44,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -1,
+              "y": 447
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.44999999,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -9,
+              "y": 392
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.44,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 271,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -333,
+              "y": 765
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.63,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -22,
+              "y": 769
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.62,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 274,
+              "y": 754
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.62,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": -202,
+              "y": 388
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.6,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": 160,
+              "y": 389
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.61,
+            "CapAngle": -7
+          }
+        ]
+      },
+      {
+        "BigBottleId": 272,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -214,
+              "y": 731
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 1.22,
+            "CapAngle": 5
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 210,
+              "y": 821
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 1.28,
+            "CapAngle": -5
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -6,
+              "y": 972
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 1.29,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 273,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": 0,
+              "y": 609
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 1.1,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": 292,
+              "y": 613
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.99,
+            "CapAngle": -5
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": -322,
+              "y": 617
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 1.05,
+            "CapAngle": 10
+          }
+        ]
+      },
+      {
+        "BigBottleId": 274,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -425,
+              "y": 949
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.99,
+            "CapAngle": 15
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 443,
+              "y": 907
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.99,
+            "CapAngle": -27
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 1,
+              "y": 1040
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 1.0599999,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 275,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -329,
+              "y": 435
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.77,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -11,
+              "y": 890
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 1.16,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 200,
+              "y": 511
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.79,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 276,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 1,
+              "y": 947
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.72,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -109,
+              "y": 933
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.66,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -215,
+              "y": 901
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.57,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": 110,
+              "y": 930
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.65,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": 214,
+              "y": 899
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.58,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 277,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -294,
+              "y": 360
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.48,
+            "CapAngle": 55
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -170,
+              "y": 549
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.48,
+            "CapAngle": 26
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -355,
+              "y": 610
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.58,
+            "CapAngle": 35
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": -211,
+              "y": 868
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.6,
+            "CapAngle": 12
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": 2,
+              "y": 723
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.6,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 5,
+            "CapType": 1,
+            "CapPos": {
+              "x": 244,
+              "y": 861
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.49,
+            "CapAngle": -20
+          },
+          {
+            "SubBottleId": 6,
+            "CapType": 1,
+            "CapPos": {
+              "x": 178,
+              "y": 564
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.48,
+            "CapAngle": -22
+          },
+          {
+            "SubBottleId": 7,
+            "CapType": 1,
+            "CapPos": {
+              "x": 382,
+              "y": 652
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.45,
+            "CapAngle": -32
+          },
+          {
+            "SubBottleId": 8,
+            "CapType": 1,
+            "CapPos": {
+              "x": 303,
+              "y": 392
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46,
+            "CapAngle": -40
+          }
+        ]
+      },
+      {
+        "BigBottleId": 278,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 0,
+            "CapPos": {
+              "x": -264,
+              "y": 485
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.88,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 0,
+            "CapPos": {
+              "x": 42,
+              "y": 221
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.5,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 0,
+            "CapPos": {
+              "x": 196,
+              "y": 214
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.51,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 0,
+            "CapPos": {
+              "x": 349,
+              "y": 214
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.53,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 279,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -258,
+              "y": 753
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.56,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 166,
+              "y": 876
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.49,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -266,
+              "y": 367
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.56,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": 135,
+              "y": 372
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.6,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 280,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -305,
+              "y": 349
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.48,
+            "CapAngle": 55
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -171,
+              "y": 544
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.45,
+            "CapAngle": 25
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -366,
+              "y": 689
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.43,
+            "CapAngle": 33
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": -225,
+              "y": 854
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.45,
+            "CapAngle": 17
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": -7,
+              "y": 765
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.53,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 5,
+            "CapType": 1,
+            "CapPos": {
+              "x": 208,
+              "y": 866
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46,
+            "CapAngle": -18
+          },
+          {
+            "SubBottleId": 6,
+            "CapType": 1,
+            "CapPos": {
+              "x": 179,
+              "y": 578
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.47,
+            "CapAngle": -23
+          },
+          {
+            "SubBottleId": 7,
+            "CapType": 1,
+            "CapPos": {
+              "x": 374,
+              "y": 646
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.46,
+            "CapAngle": -32
+          },
+          {
+            "SubBottleId": 8,
+            "CapType": 1,
+            "CapPos": {
+              "x": 320,
+              "y": 362
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.48,
+            "CapAngle": -55
+          }
+        ]
+      },
+      {
+        "BigBottleId": 281,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 0,
+              "y": 134
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.4,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 2,
+              "y": 135
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.39,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -1,
+              "y": 131
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.4,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": 1,
+              "y": 136
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.39,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": -1,
+              "y": 133
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.39,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 5,
+            "CapType": 1,
+            "CapPos": {
+              "x": 0,
+              "y": 135
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.39,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 282,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 0,
+              "y": 168
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.38,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": -3,
+              "y": 200
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.39,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": -4,
+              "y": 185
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.39,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": 32,
+              "y": 334
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.42,
+            "CapAngle": -5
+          }
+        ]
+      },
+      {
+        "BigBottleId": 283,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 4,
+            "CapPos": {
+              "x": 10,
+              "y": 361
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 4,
+            "CapPos": {
+              "x": -1,
+              "y": 192
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.39,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 4,
+            "CapPos": {
+              "x": -12,
+              "y": 361
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.42,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 284,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 4,
+            "CapPos": {
+              "x": 12,
+              "y": 455
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.41,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 4,
+            "CapPos": {
+              "x": -2,
+              "y": 183
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.4,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 4,
+            "CapPos": {
+              "x": -11,
+              "y": 452
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.4,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 285,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": 0,
+              "y": 170
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.38,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 2,
+              "y": 118
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.35,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 0,
+              "y": 127
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.34,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 3,
+            "CapType": 1,
+            "CapPos": {
+              "x": -1,
+              "y": 121
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.32,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 4,
+            "CapType": 1,
+            "CapPos": {
+              "x": 0,
+              "y": 115
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.33,
+            "CapAngle": 0
+          }
+        ]
+      },
+      {
+        "BigBottleId": 286,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0,
+        "subCapInfos": [
+          {
+            "SubBottleId": 0,
+            "CapType": 1,
+            "CapPos": {
+              "x": -50,
+              "y": 187
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.5,
+            "CapAngle": 26
+          },
+          {
+            "SubBottleId": 1,
+            "CapType": 1,
+            "CapPos": {
+              "x": 1,
+              "y": 195
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.5,
+            "CapAngle": 0
+          },
+          {
+            "SubBottleId": 2,
+            "CapType": 1,
+            "CapPos": {
+              "x": 45,
+              "y": 179
+            },
+            "CapMaskPos": 0,
+            "NeedCapHitAnim": true,
+            "CapScale": 0.5,
+            "CapAngle": -24
+          }
+        ]
+      },
+      {
+        "BigBottleId": 287,
+        "CapType": 0,
+        "CapPos": {
+          "x": 16,
+          "y": 528
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 2.2,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 288,
+        "CapType": 0,
+        "CapPos": {
+          "x": 1,
+          "y": 599
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.16,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 289,
+        "CapType": 1,
+        "CapPos": {
+          "x": -12,
+          "y": 628
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.36,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 290,
+        "CapType": 0,
+        "CapPos": {
+          "x": 18,
+          "y": 581
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.51,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 291,
+        "CapType": 1,
+        "CapPos": {
+          "x": -104,
+          "y": 639
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.17,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 292,
+        "CapType": 1,
+        "CapPos": {
+          "x": 1,
+          "y": 739
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.46,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 293,
+        "CapType": 0,
+        "CapPos": {
+          "x": 3,
+          "y": 588
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.47,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 294,
+        "CapType": 0,
+        "CapPos": {
+          "x": 17,
+          "y": 609
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.19,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 295,
+        "CapType": 2,
+        "CapPos": {
+          "x": -23,
+          "y": 638
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.2,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 296,
+        "CapType": 0,
+        "CapPos": {
+          "x": 20,
+          "y": 624
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 297,
+        "CapType": 2,
+        "CapPos": {
+          "x": -2,
+          "y": 574
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.24,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 298,
+        "CapType": 0,
+        "CapPos": {
+          "x": -31,
+          "y": 551
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.61,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 299,
+        "CapType": 0,
+        "CapPos": {
+          "x": -1,
+          "y": 610
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.06,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 300,
+        "CapType": 0,
+        "CapPos": {
+          "x": 2,
+          "y": 605
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.17,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 301,
+        "CapType": 4,
+        "CapPos": {
+          "x": 24,
+          "y": 622
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.04,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 302,
+        "CapType": 0,
+        "CapPos": {
+          "x": -3,
+          "y": 599
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.23,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 303,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 304,
+        "CapType": 0,
+        "CapPos": {
+          "x": 5,
+          "y": 616
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.11,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 305,
+        "CapType": 0,
+        "CapPos": {
+          "x": 19,
+          "y": 603
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.26,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 306,
+        "CapType": 2,
+        "CapPos": {
+          "x": 47,
+          "y": 613
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.15,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 307,
+        "CapType": 1,
+        "CapPos": {
+          "x": 14,
+          "y": 657
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.85,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 308,
+        "CapType": 0,
+        "CapPos": {
+          "x": 14,
+          "y": 595
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.46,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 309,
+        "CapType": 1,
+        "CapPos": {
+          "x": -40,
+          "y": 656
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.92,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 310,
+        "CapType": 4,
+        "CapPos": {
+          "x": 7,
+          "y": 503
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.99,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 311,
+        "CapType": 1,
+        "CapPos": {
+          "x": 8,
+          "y": 638
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 0.88,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 312,
+        "CapType": 0,
+        "CapPos": {
+          "x": 2,
+          "y": 605
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.27,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 313,
+        "CapType": 2,
+        "CapPos": {
+          "x": -36,
+          "y": 621
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.21,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 314,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 315,
+        "CapType": 2,
+        "CapPos": {
+          "x": -3,
+          "y": 643
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.2,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 316,
+        "CapType": 4,
+        "CapPos": {
+          "x": -5,
+          "y": 494
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.15,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 317,
+        "CapType": 2,
+        "CapPos": {
+          "x": 13,
+          "y": 578
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.35,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 318,
+        "CapType": 0,
+        "CapPos": {
+          "x": -8,
+          "y": 602
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1.25,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 319,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 320,
+        "CapType": 6,
+        "CapPos": {
+          "x": 0,
+          "y": 505
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 321,
+        "CapType": 7,
+        "CapPos": {
+          "x": 3,
+          "y": 392
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 322,
+        "CapType": 8,
+        "CapPos": {
+          "x": 4,
+          "y": 471
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": true,
+        "CapScale": 1,
+        "CapAngle": 0
+      },
+      {
+        "BigBottleId": 171,
+        "CapType": 0,
+        "CapPos": {
+          "x": 0,
+          "y": 0
+        },
+        "CapMaskPos": 0,
+        "NeedCapHitAnim": false,
+        "CapScale": 0,
+        "CapAngle": 0
+      }
+    ]
+  }
+]

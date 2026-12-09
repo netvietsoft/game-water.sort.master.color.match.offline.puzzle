@@ -1,0 +1,24 @@
+{
+  "name": "@nextai/water-sort-master-backend",
+  "version": "2.0.0",
+  "description": "NextAI Water Sort Master Internal Backend API, CMS, DLC CDN & Relational/OLAP Server (TypeScript + Node.js)",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "node scripts/compile_ts.cjs",
+    "init-db": "node scripts/init_db_runner.cjs",
+    "start": "node dist/server.js",
+    "test": "node ../scripts/run_all_tests.cjs"
+  },
+  "keywords": [
+    "nextai",
+    "nextai.technology",
+    "nextai.global",
+    "nextai.solution",
+    "water-sort-master",
+    "backend",
+    "cms",
+    "olap"
+  ],
+  "author": "NextAI Global Engineering",
+  "license": "PROPRIETARY"
+}

@@ -1,0 +1,125 @@
+{
+  "ver": 3,
+  "sver": 3,
+  "headUrl": "/api/v1/cdn/bundles",
+  "bundleList": [
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_1_10001",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV1/mainlevel_e_1_10001",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "F7F5A9F23BFBA89F682A5857B3B7422F",
+      "Size": 1341
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_2_10001",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV1/mainlevel_e_2_10001",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "D395B40016A4DE4B61D945E104E9A2F2",
+      "Size": 1402
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_3_10001",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV1/mainlevel_e_3_10001",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "E24E42A14971A186E52F3897F0E31726",
+      "Size": 11015
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_3_10002",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV1/mainlevel_e_3_10002",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "6FF5FDF5BE6C5E2FB592E446493B10D3",
+      "Size": 10997
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_3_10003",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV1/mainlevel_e_3_10003",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "1A93B3CD3BC885A9F10503C0828B8B73",
+      "Size": 9280
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_4_10001",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV1/mainlevel_e_4_10001",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "8F453FE7A85D500491408B7315FF97DE",
+      "Size": 11922
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_4_10002",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV1/mainlevel_e_4_10002",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "40529164C0BC1C43FF20A83BD246E552",
+      "Size": 11942
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_4_10003",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV1/mainlevel_e_4_10003",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "EA29AACE03E0D8483154BD4D2E8807E3",
+      "Size": 11937
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_4_10004",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV1/mainlevel_e_4_10004",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "5EE534AC0CBEA3CE3AC5C76832C54326",
+      "Size": 6119
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_5_10001",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV2/mainlevel_e_5_10001",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 2,
+      "Crc": "77DE9724E009FA582640A3E77A0B3D9A",
+      "Size": 6811
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_5_10002",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV2/mainlevel_e_5_10002",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 2,
+      "Crc": "26B23F0EF9E3490FBE6349E3DD7E2408",
+      "Size": 6942
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_5_10003",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV2/mainlevel_e_5_10003",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 2,
+      "Crc": "F8C63E55576FAB2AE18AA310A1467431",
+      "Size": 7008
+    },
+    {
+      "Key": "listsandmainlevelele/mainlevel_e_5_10004",
+      "DownloadKey": "listsandmainlevelele/V1/AssetsSubV2/mainlevel_e_5_10004",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 2,
+      "Crc": "29FCC8B289E9A75A687FC95D7DBB5EFA",
+      "Size": 2733
+    }
+  ],
+  "provider": "NextAI Internal DLC CDN"
+}

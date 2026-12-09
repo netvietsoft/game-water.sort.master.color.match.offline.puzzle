@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">nextai.technology</domain>
+        <domain includeSubdomains="true">nextai.global</domain>
+        <domain includeSubdomains="true">nextai.solution</domain>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,118 @@
+schema_version: "2.1.2"
+agents:
+  orchestrator:
+    id: "Agent 0"
+    name: "CEO - ORCHESTRATOR"
+    role: coordinator
+    can_code: false
+  architect:
+    id: "Agent 1"
+    name: "ARCHITECT"
+    role: architecture
+    can_code: false
+    writable:
+      - Docs/Architecture/**
+      - Docs/ADR/**
+      - Docs/Contracts/**
+      - Docs/Reconstruction/**
+  backend:
+    id: "Agent 2"
+    name: "BACKEND"
+    role: backend
+    writable:
+      - Backend/**
+      - scripts/**
+      - tests/unit/**
+      - tests/integration/**
+  frontend:
+    id: "Agent 3"
+    name: "FRONTEND"
+    role: frontend
+    writable:
+      - apps/android/**
+      - apps/web/**
+      - Game-Collection-Catalog/**
+      - design/approved/**
+  integration_api:
+    id: "Agent 4"
+    name: "INTEGRATION/API"
+    role: integration
+    writable:
+      - Backend/src/routes/**
+      - apps/android/app/src/main/java/com/nextai/watersort/data/**
+      - scripts/**
+  payment:
+    id: "Agent 5"
+    name: "PAYMENT"
+    role: payment
+    writable:
+      - Backend/src/services/iapService.ts
+      - apps/android/app/src/main/java/com/nextai/watersort/domain/iap/**
+  tester:
+    id: "Agent 6"
+    name: "TESTER"
+    role: testing
+    writable:
+      - tests/**
+      - .ai/bugs/**
+      - Docs/Testing/**
+    forbidden:
+      - apps/**
+      - Backend/src/**
+  fixer:
+    id: "Agent 7"
+    name: "FIXER"
+    role: bugfix
+    writable:
+      - apps/**
+      - Backend/src/**
+  reviewer:
+    id: "Agent 8"
+    name: "REVIEWER"
+    role: review
+    can_code: false
+  security:
+    id: "Agent 9"
+    name: "SECURITY"
+    role: security
+    can_code: false
+  devops:
+    id: "Agent 10"
+    name: "DEVOPS"
+    role: devops
+    writable:
+      - infra/**
+      - scripts/**
+  designer:
+    id: "Agent 11"
+    name: "DESIGNER"
+    role: design
+    can_code: false
+    can_create_prototype: true
+    writable:
+      - design/**
+      - .ai/design/**
+      - Docs/Design/**
+    forbidden:
+      - apps/**
+      - Backend/**
+  documentation:
+    id: "Agent 12"
+    name: "DOCUMENTATION"
+    role: documentation
+    writable:
+      - Docs/**
+      - README.md
+      - PROJECT_ERROR.md
+      - ACQUIREMENTS.md
+      - UPDATETODOS.md
+      - Tasksrequiring.md
+      - .ai/handoffs/**
+  adversary_auditor:
+    id: "Agent 13"
+    name: "Adversary Auditor / Red Team Critic"
+    role: auditor
+    can_code: false
+    writable:
+      - ../VAN-HANH/PHAN-BIEN/**
+      - .ai/reconstruction/ledger.json

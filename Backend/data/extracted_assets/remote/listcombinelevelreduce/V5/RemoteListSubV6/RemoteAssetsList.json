@@ -1,0 +1,1080 @@
+[
+  {
+    "ver": 5,
+    "sver": 6,
+    "headUrl": "https://d2nol3irsgluli.cloudfront.net/NextAIWaterSortbundles",
+    "bundleList": [
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_0_2_138_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_0_2_138_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "56C99D2A659288904CC16EEEDCD58828",
+        "Size": 6289
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_0_97_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_0_97_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "09F5B41DB8F5ADCAF5968388B91C0932",
+        "Size": 5931
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_1_52_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_1_52_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "F5226C2D6A32DD91594DFFEB39187189",
+        "Size": 5676
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_107_108_132_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_107_108_132_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "E41ED87F9221E25136E4971871AE3F22",
+        "Size": 5606
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_107_146_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_107_146_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "66E8ADC61D06AB4A24A01CB9F46D7A34",
+        "Size": 7072
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_114_119_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_114_119_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "F8DA6D100127C8500027E30298829BDE",
+        "Size": 5669
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_12_72_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_12_72_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "F5F81050E32542EC22744329A90D1FBE",
+        "Size": 6210
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_123_125_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_123_125_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "C14F90BD1C941A13F2C7FBF0FD3713DF",
+        "Size": 6924
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_124_146_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_124_146_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "8A94D2518A9E4F6D49CA2FF1C5130281",
+        "Size": 7423
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_14_25_81_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_14_25_81_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "CABEA809C7D71F3D1DA1C424704C27B1",
+        "Size": 5196
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_15_36_43_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_15_36_43_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "DDDD274D1F5C4DB711BE83E7CE732108",
+        "Size": 6011
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_18_29_78_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_18_29_78_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "DDDF29DDC11D8001196A06ABABBABA13",
+        "Size": 5901
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_18_46_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_18_46_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "0DE5A0A3910DEAAE3624AB1C0EB64C34",
+        "Size": 6351
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_19_21_143_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_19_21_143_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "DA27A2FD1A5DFE3861663863E62BC4B6",
+        "Size": 6090
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_2_15_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_2_15_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "EF68B5162C4C90C5D31091BA52105BC9",
+        "Size": 6558
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_20_126_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_20_126_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "2DC5363438494CB82DC15A2731A9CC38",
+        "Size": 6373
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_26_49_81_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_26_49_81_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "D847083195A1770A0672349EC94407B5",
+        "Size": 5598
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_26_70_72_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_26_70_72_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "6EA444FB2D828652F88CB784EE8249C0",
+        "Size": 6491
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_3_48_72_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_3_48_72_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "33B78849734679DBDF36AFEAE6C3E5FF",
+        "Size": 6424
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_30_40_42_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_30_40_42_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "3B8D1C27E8BE128FF86E67CB539D9B4C",
+        "Size": 10805
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_32_92_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_32_92_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "EAB59F4F920C7D6E3B60D7D24D2E5E25",
+        "Size": 6500
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_34_36_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_34_36_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "4507B00EBBC3A2577EAA003CB3D9E7A5",
+        "Size": 5521
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_34_64_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_34_64_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "C2C5E75CD53C174F43F60F6C9058746E",
+        "Size": 5941
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_36_64_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_36_64_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "3DC2624AD5B99DAB1F34446BCBF917A7",
+        "Size": 6006
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_37_99_127_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_37_99_127_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "B3BE368B0E2D75277CE1EC790CFA3E7E",
+        "Size": 5988
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_4_72_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_4_72_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "0CC423EB245ECF3789AEB9220CF2DE0E",
+        "Size": 6426
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_40_93_96_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_40_93_96_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "138DC0FC39F33A3EE5351C7FAD3AA9FD",
+        "Size": 5317
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_42_58_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_42_58_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "B2D23230AC42869174832EFA91C6E44B",
+        "Size": 10273
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_43_88_95_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_43_88_95_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "11D749111414611BCA514FE52472E4C7",
+        "Size": 6488
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_45_80_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_45_80_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "1391738DDD2306D06C636193804A6D3B",
+        "Size": 5686
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_51_66_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_51_66_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "F510B30AB82569A5AF1BEED98F5E5DCD",
+        "Size": 6301
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_51_66_127_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_51_66_127_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "7ACC7D298E405B8D309A1838BCBB4866",
+        "Size": 6079
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_51_85_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_51_85_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "BF23CC9B02BFE04277A068746CBE83CC",
+        "Size": 6328
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_52_121_126_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_52_121_126_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "EB15CFA6B1EF4F7A4057E9F46F09AFAD",
+        "Size": 6834
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_6_13_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_6_13_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "29F53B2909821EBDECA84ABA9744C8C6",
+        "Size": 6553
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_6_13_142_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_6_13_142_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "6C2ADA975138D09E20365EBE7ED9E76B",
+        "Size": 6479
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_60_74_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_60_74_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "49045741125FC69DC6FE4C16A3C9B6E8",
+        "Size": 6979
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_62_126_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_62_126_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "3D60412B3FDC055C02E5F5BB13EFE7CD",
+        "Size": 7003
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_67_71_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_67_71_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "0492EB8658CB850767C97BFEB85E0B06",
+        "Size": 6256
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_68_115_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_68_115_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "4FD2FF2B6589DF07987BA6615869F666",
+        "Size": 6734
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_68_117_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_68_117_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "E4BB46F15F59304E18F5644231F575E0",
+        "Size": 6511
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_68_85_118_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_68_85_118_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "73706FE99399565250CEAB8F85ABA370",
+        "Size": 6889
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_7_66_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_7_66_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "78F5FC9D51C6E580D0EA418F04FF7F5E",
+        "Size": 6279
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_74_87_88_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_74_87_88_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "FF5C350404C36D14B0D05C8DBE72B161",
+        "Size": 6394
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_75_84_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_75_84_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "4075A57A9F336626B2A3441D821E9B21",
+        "Size": 6391
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_77_100_101_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_77_100_101_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "6916FDC03F3E30FA6A2BFE43DB1861D6",
+        "Size": 5742
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_77_123_144_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_77_123_144_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "E7EFCEA816E258D7D6AFFE4CB87BBF38",
+        "Size": 5903
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_79_107_112_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_79_107_112_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "D17C14B683637CFEB5AA2634DAC9B42C",
+        "Size": 5124
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_79_117_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_79_117_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "4D5F58C08DA7D52CEE3EFD5CC470856F",
+        "Size": 7012
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_8_43_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_8_43_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "943FBC9353EA9275C7E049EAE883338B",
+        "Size": 5947
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_82_86_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_82_86_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "8826BC142E8664F98316229D4C26A663",
+        "Size": 6686
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_83_119_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_83_119_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "EAEAB8548D1A924516E5FDB747F35FD0",
+        "Size": 6924
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_83_95_108_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_83_95_108_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "860C124E8FD4511D043337602FA9659A",
+        "Size": 6654
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_86_115_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_86_115_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "AF712CA97BDB86C9B9A126C6E5A5C756",
+        "Size": 6520
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_87_89_145_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_87_89_145_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "C0FD7EBE09BF4C8DCF4ED72C1BC71A69",
+        "Size": 6496
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_91_113_116_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_91_113_116_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "C6FDE58F8608DF6D789E86D3A60F8084",
+        "Size": 5946
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_95_100_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_95_100_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "B82D48BA14857209963010C85A3EE43E",
+        "Size": 5894
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_95_110_111_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_95_110_111_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "1B9BA3DEBD62FAABFFDA06E212FED157",
+        "Size": 6855
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_96_101_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_96_101_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "6B253673119FF2F1B27B7066D1658677",
+        "Size": 6748
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_0_99_122_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_0_99_122_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "A8A32FD0E57765ED6ACE482149313517",
+        "Size": 6347
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_0_2_138_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV2/mainlevel_1_0_2_138_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 2,
+        "Crc": "20A14943E35692F9CDC7E861EC477C1A",
+        "Size": 5183
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_0_97_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_0_97_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "47002D80416BB3CEB68A38500FB6208F",
+        "Size": 3486
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_1_52_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_1_52_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "20B901096AD480B852514AE9BEE08F73",
+        "Size": 3354
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_107_108_132_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_107_108_132_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "3455A34960E1F9C0E212EC2F377FBC2B",
+        "Size": 4732
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_107_146_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_107_146_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "0635FE5A6980EC7A99D8E6485768EB47",
+        "Size": 4077
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_114_119_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_114_119_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "DCC183BDAD8F631D2B705D16D94A08BB",
+        "Size": 3391
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_12_72_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_12_72_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "A8AFABB0DA68812C5224A76C7E33252F",
+        "Size": 3603
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_123_125_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_123_125_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "D8ED3FC3E857E4B393BE928807C668F5",
+        "Size": 3999
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_124_146_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_124_146_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "2F7DD89A533C49C1D6DAFF16A282D188",
+        "Size": 4219
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_14_25_81_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_14_25_81_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "C6DA551C72D4FC70AE10E8041FF51CDA",
+        "Size": 4400
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_15_36_43_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_15_36_43_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "971C8D561FBF1A59DDDA48AF8D22346C",
+        "Size": 3956
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_18_29_78_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_18_29_78_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "51D5B440936501F309138EA7D4563F30",
+        "Size": 4906
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_18_46_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_18_46_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "52A89A08304AD139F8AA7DF72D9D2358",
+        "Size": 3677
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_19_21_143_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV2/mainlevel_1_19_21_143_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 2,
+        "Crc": "BB1F2BBE123AF1D29707BDAAF8A3C4A2",
+        "Size": 5134
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_2_15_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_2_15_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "D361449696BC5E85949EEA02798CD6FB",
+        "Size": 3814
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_20_126_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_20_126_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "9B5C0E1DB1C120B73A6188A389369AF4",
+        "Size": 3707
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_26_49_81_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV2/mainlevel_1_26_49_81_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 2,
+        "Crc": "816333C7DC70B6927231AA0EAC30C99F",
+        "Size": 4518
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_26_70_72_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_26_70_72_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "92931E97D512436EAD3A1DFF6DC3AD13",
+        "Size": 4232
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_3_48_72_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV2/mainlevel_1_3_48_72_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 2,
+        "Crc": "614C9B8934FBEE8F51306B043EE16060",
+        "Size": 8726
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_30_40_42_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV2/mainlevel_1_30_40_42_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 2,
+        "Crc": "5A648B772205C235FD67FE74FD678709",
+        "Size": 11303
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_32_92_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_32_92_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "EED2F93E5B7710AD387CB06A3C8B6A56",
+        "Size": 3773
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_34_36_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_34_36_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "B32B9E8915FE8C05E1C832E6208D9153",
+        "Size": 3292
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_34_64_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_34_64_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "6E804304B4368B4955C77EE09A7C513F",
+        "Size": 3466
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_36_64_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_36_64_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "29DAEFD34DA0854C50CF8D385988EF7A",
+        "Size": 3522
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_37_99_127_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_37_99_127_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "07B8FDE9BEF5DC429E35AB1366B92C92",
+        "Size": 5008
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_4_72_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_4_72_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "34CB84699E89B72855E09E3EA09705A5",
+        "Size": 3698
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_40_93_96_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV2/mainlevel_1_40_93_96_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 2,
+        "Crc": "AAAD8B6387A969A6D76AA1B8B9FDDC5C",
+        "Size": 4497
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_42_58_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_42_58_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "2D2055AA776C38BB0B32F3CA4D7FFBD9",
+        "Size": 5458
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_43_88_95_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV2/mainlevel_1_43_88_95_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 2,
+        "Crc": "E3FACA359D56623A039A9F88465A2612",
+        "Size": 4224
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_45_80_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_45_80_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "5D23B70DDB0140953B849EDB045D9BBA",
+        "Size": 3399
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_51_66_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_51_66_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "5937F8B59D28F6E564E73D4B2810C963",
+        "Size": 3664
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_51_66_127_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_51_66_127_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "9D14DDDCB750F79E509EE9ED148ED36F",
+        "Size": 5146
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_51_85_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_51_85_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "76DCFBBAD3D23B2A3DF580CAB6153B2F",
+        "Size": 3704
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_52_121_126_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_52_121_126_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "0483FD514D4C919C2137028402D77836",
+        "Size": 5706
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_6_13_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_6_13_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "323B5E4591C8D9AE917709E9C3580E38",
+        "Size": 3811
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_6_13_142_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_6_13_142_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "C523C4923C16B3B1D1E8E812A42B6E55",
+        "Size": 5357
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_60_74_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_60_74_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "7D9B5907E55F8A4CE26114A5B1349631",
+        "Size": 4005
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_67_71_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_67_71_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "58B416598FDBE9BAFEE5A363D6B6888A",
+        "Size": 3638
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_68_115_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_68_115_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "A9DC8D9F87A0C82BAE64CCFC5E300954",
+        "Size": 3861
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_68_117_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_68_117_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "8670B3F88558F24DF7A739BD08DCDCD3",
+        "Size": 3791
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_68_85_118_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_68_85_118_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "A1130CE635F21910EAA429AB544CA276",
+        "Size": 5832
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_7_66_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_7_66_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "5D72CCE2ACC45770DB18D5EDA5FDE241",
+        "Size": 3638
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_74_87_88_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_74_87_88_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "9E6297C0DEAE701D9E0211D75D3A2F20",
+        "Size": 4171
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_75_84_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_75_84_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "936C62BDD265FD571DEC69EC5C4E4BEB",
+        "Size": 3724
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_77_100_101_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_77_100_101_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "E11C137F19DBA95EDDB22291B0539CD7",
+        "Size": 4757
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_77_123_144_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_77_123_144_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "014F6D39788C60523B8F50D038C88B31",
+        "Size": 3833
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_79_107_112_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_79_107_112_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "8CE01A63C453E0EB87A8940715A2A4C1",
+        "Size": 3425
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_79_117_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_79_117_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "77C80CFE1F7DF09686C4195C1557F98F",
+        "Size": 4043
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_8_43_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_8_43_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "ECFD73012498958F847AADB34757805A",
+        "Size": 3497
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_82_86_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_82_86_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "E28CDA92D5E198478326385E9C78C01C",
+        "Size": 3867
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_83_119_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_83_119_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "2A3448EAB13CE7B7A995D80D5D9F2262",
+        "Size": 4008
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_83_95_108_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_83_95_108_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "A781BD8B223D4CD31BDF8CA4E224EE9B",
+        "Size": 5613
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_86_115_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_86_115_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "37A4275638CE0FC02423B29DC475AC1D",
+        "Size": 3746
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_87_89_145_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_87_89_145_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "3B96D77EA1466502F7096A43826D442B",
+        "Size": 4203
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_91_113_116_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_91_113_116_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "594BEEE9F7C236A78973A7669013DAC3",
+        "Size": 4934
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_95_100_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_95_100_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "DBAF0178431F5F95BB6489C190C36BDD",
+        "Size": 3484
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_95_110_111_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_95_110_111_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "A32B8534C0376891E0623541CC2F47BB",
+        "Size": 4369
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_96_101_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV2/mainlevel_1_96_101_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 2,
+        "Crc": "8C2DE005057E7DF1CE1940C92CA0BFA9",
+        "Size": 3860
+      },
+      {
+        "Key": "listcombinelevelreduce/mainlevel_1_99_122_10001",
+        "DownloadKey": "listcombinelevelreduce/V1/AssetsSubV1/mainlevel_1_99_122_10001",
+        "Local": 0,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "3B9F0F011FBF32CF1A40256668D759E7",
+        "Size": 3647
+      }
+    ]
+  }
+]

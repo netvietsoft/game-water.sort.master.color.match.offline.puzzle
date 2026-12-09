@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#FF090D16</color>
+    <color name="bg_secondary">#FF161F33</color>
+    <color name="glass_panel">#C71E293B</color>
+    <color name="glass_border">#3D94A3B8</color>
+    <color name="brand_primary">#FFA855F7</color>
+    <color name="brand_secondary">#FFEC4899</color>
+    <color name="gold_coin">#FFFBBF24</color>
+    <color name="emerald_success">#FF10B981</color>
+    <color name="sky_hint">#FF38BDF8</color>
+    <color name="danger_alert">#FFEF4444</color>
+
+    <!-- 13 Standard Liquid Palette (Primary + Meniscus Light) -->
+    <color name="liquid_1_crimson_ruby">#FFDA2F3D</color>
+    <color name="liquid_1_light">#FFDD4451</color>
+    <color name="liquid_2_amber_gold">#FFFEAC1B</color>
+    <color name="liquid_2_light">#FFFFC050</color>
+    <color name="liquid_3_azure_sky">#FF129AD5</color>
+    <color name="liquid_3_light">#FF32BBF5</color>
+    <color name="liquid_4_lime_emerald">#FF7AA100</color>
+    <color name="liquid_4_light">#FF99C218</color>
+    <color name="liquid_5_amethyst_violet">#FFA120EE</color>
+    <color name="liquid_5_light">#FFBE4CFF</color>
+    <color name="liquid_6_cobalt_royal">#FF2A59E1</color>
+    <color name="liquid_6_light">#FF4370F5</color>
+    <color name="liquid_7_sakura_pink">#FFFF78DE</color>
+    <color name="liquid_7_light">#FFFFA0E8</color>
+    <color name="liquid_8_tangerine_flame">#FFEC6914</color>
+    <color name="liquid_8_light">#FFFE8435</color>
+    <color name="liquid_9_deep_forest">#FF00683B</color>
+    <color name="liquid_9_light">#FF007B57</color>
+    <color name="liquid_10_peach_nectar">#FFFABC9B</color>
+    <color name="liquid_10_light">#FFFFCFB4</color>
+    <color name="liquid_11_lavender_mist">#FFC48DEE</color>
+    <color name="liquid_11_light">#FFD8A6FF</color>
+    <color name="liquid_12_plum_magenta">#FF7D1B72</color>
+    <color name="liquid_12_light">#FFA31E99</color>
+    <color name="liquid_13_cocoa_bronze">#FFAB6048</color>
+    <color name="liquid_13_light">#FFC97A60</color>
+</resources>

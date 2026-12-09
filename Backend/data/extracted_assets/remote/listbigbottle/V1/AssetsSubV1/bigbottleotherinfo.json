@@ -1,0 +1,94 @@
+[
+  {
+    "bigBottleOtherInfoList": [
+      {
+        "BigBottleId": 39,
+        "HasSpecialEffect": true,
+        "SpecialEffectType": 0,
+        "StartPlayHeight": 474,
+        "SpecialEffectPos": {
+          "x": 194,
+          "y": 480
+        },
+        "HasBottleFront": false
+      },
+      {
+        "BigBottleId": 40,
+        "HasSpecialEffect": true,
+        "SpecialEffectType": 0,
+        "StartPlayHeight": 212,
+        "SpecialEffectPos": {
+          "x": -60,
+          "y": 200
+        },
+        "HasBottleFront": true
+      },
+      {
+        "BigBottleId": 41,
+        "HasSpecialEffect": true,
+        "SpecialEffectType": 1,
+        "StartPlayHeight": 466,
+        "SpecialEffectPos": {
+          "x": 169,
+          "y": 467
+        },
+        "HasBottleFront": false
+      },
+      {
+        "BigBottleId": 42,
+        "HasSpecialEffect": true,
+        "SpecialEffectType": 0,
+        "StartPlayHeight": 344,
+        "SpecialEffectPos": {
+          "x": -189,
+          "y": 456
+        },
+        "HasBottleFront": false
+      },
+      {
+        "BigBottleId": 43,
+        "HasSpecialEffect": true,
+        "SpecialEffectType": 1,
+        "StartPlayHeight": 616,
+        "SpecialEffectPos": {
+          "x": -207,
+          "y": 657
+        },
+        "HasBottleFront": false
+      },
+      {
+        "BigBottleId": 44,
+        "HasSpecialEffect": true,
+        "SpecialEffectType": 0,
+        "StartPlayHeight": 152,
+        "SpecialEffectPos": {
+          "x": 66,
+          "y": 158
+        },
+        "HasBottleFront": false
+      },
+      {
+        "BigBottleId": 50,
+        "HasSpecialEffect": true,
+        "SpecialEffectType": 0,
+        "StartPlayHeight": 294,
+        "SpecialEffectPos": {
+          "x": -253,
+          "y": 439
+        },
+        "HasBottleFront": false
+      },
+      {
+        "BigBottleId": 53,
+        "HasSpecialEffect": true,
+        "SpecialEffectType": 2,
+        "StartPlayHeight": 210,
+        "SpecialEffectPos": {
+          "x": -290,
+          "y": 303
+        },
+        "HasBottleFront": false
+      }
+    ]
+  }
+]

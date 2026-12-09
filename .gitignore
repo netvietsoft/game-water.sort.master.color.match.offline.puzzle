@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+.env
+*.tmp
+worktrees/
+.ai/apk_build_work/
+.ai/temp_astc/
+

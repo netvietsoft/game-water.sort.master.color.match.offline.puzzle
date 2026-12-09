@@ -1,0 +1,668 @@
+[
+  [
+    {
+      "name": "GoldBoxPop",
+      "path": "coreplay/prefabs/goldbox",
+      "isLocal": true
+    },
+    {
+      "name": "GamePanel",
+      "path": "coreplay/prefabs/windows",
+      "isLocal": true
+    },
+    {
+      "name": "WinPop",
+      "path": "coreplay/prefabs/windows",
+      "isLocal": true
+    },
+    {
+      "name": "GuidePop",
+      "path": "guide/prefabs",
+      "isLocal": true
+    },
+    {
+      "name": "SnakeGuidePop",
+      "path": "guide/prefabs",
+      "isLocal": true
+    },
+    {
+      "name": "HomePage",
+      "path": "home/prefabs",
+      "isLocal": true
+    },
+    {
+      "name": "NotificationPop",
+      "path": "notification/prefabs",
+      "isLocal": true
+    },
+    {
+      "name": "RateEvaluatePop",
+      "path": "rate/prefabs",
+      "isLocal": true
+    },
+    {
+      "name": "RateThanksPop",
+      "path": "rate/prefabs",
+      "isLocal": true
+    },
+    {
+      "name": "FeedbackPop",
+      "path": "setting/prefabs/pop",
+      "isLocal": true
+    },
+    {
+      "name": "LanguagePop",
+      "path": "setting/prefabs/pop",
+      "isLocal": true
+    },
+    {
+      "name": "SettingPop",
+      "path": "setting/prefabs/pop",
+      "isLocal": true
+    },
+    {
+      "name": "UserRightsPop",
+      "path": "setting/prefabs/pop",
+      "isLocal": true
+    },
+    {
+      "name": "BuyPropPop",
+      "path": "shop/prefabs/window",
+      "isLocal": true
+    },
+    {
+      "name": "FreeCoinPop",
+      "path": "shop/prefabs/window",
+      "isLocal": true
+    },
+    {
+      "name": "RemoveADPop",
+      "path": "shop/prefabs/window",
+      "isLocal": true
+    },
+    {
+      "name": "ShopPop",
+      "path": "shop/prefabs/window",
+      "isLocal": true
+    },
+    {
+      "name": "SnakeFailPop",
+      "path": "water/prefab/snakepop",
+      "isLocal": true
+    },
+    {
+      "name": "SnakePausePop",
+      "path": "water/prefab/snakepop",
+      "isLocal": true
+    },
+    {
+      "name": "StreakUI",
+      "path": "streak/prefab/mainui",
+      "isLocal": true
+    },
+    {
+      "name": "GoalSelectUI",
+      "path": "streak/prefab/goalui",
+      "isLocal": true
+    },
+    {
+      "name": "GoalCompleteUI",
+      "path": "streak/prefab/goalui",
+      "isLocal": true
+    }
+  ],
+  [
+    {
+      "id": "au_bg_home",
+      "path": "common/sound",
+      "name": "au_bg_home.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "ui_click",
+      "path": "common/sound",
+      "name": "ui_click.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_music",
+      "path": "common/sound",
+      "name": "au_coreplay_music.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "prop_add",
+      "path": "nuts/sound",
+      "name": "prop_add.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "game_win",
+      "path": "nuts/sound",
+      "name": "game_win.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "giftbox_open",
+      "path": "nuts/sound",
+      "name": "giftbox_open.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "fly_coin",
+      "path": "nuts/sound",
+      "name": "fly_coin.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "fly_prop",
+      "path": "shop/sound",
+      "name": "fly_prop.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "items_appear",
+      "path": "shop/sound",
+      "name": "items_appear.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_bottle_down",
+      "path": "common/sound",
+      "name": "au_coreplay_bottle_down.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_bottle_up",
+      "path": "common/sound",
+      "name": "au_coreplay_bottle_up.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_cap",
+      "path": "common/sound",
+      "name": "au_coreplay_cap.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_cap_eff_1",
+      "path": "common/sound",
+      "name": "au_coreplay_cap_eff_1.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_cap_eff_2",
+      "path": "common/sound",
+      "name": "au_coreplay_cap_eff_2.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_collect_handbag",
+      "path": "common/sound",
+      "name": "au_coreplay_collect_handbag.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_curtain_finish",
+      "path": "common/sound",
+      "name": "au_coreplay_curtain_finish.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_curtain_moveout",
+      "path": "common/sound",
+      "name": "au_coreplay_curtain_moveout.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_pour_less_1",
+      "path": "common/sound",
+      "name": "au_coreplay_pour_less_1.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_pour_less_2",
+      "path": "common/sound",
+      "name": "au_coreplay_pour_less_2.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_pour_mid_1",
+      "path": "common/sound",
+      "name": "au_coreplay_pour_mid_1.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_pour_mid_2",
+      "path": "common/sound",
+      "name": "au_coreplay_pour_mid_2.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_pour_more_1",
+      "path": "common/sound",
+      "name": "au_coreplay_pour_more_1.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_pour_more_2",
+      "path": "common/sound",
+      "name": "au_coreplay_pour_more_2.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_win",
+      "path": "common/sound",
+      "name": "au_coreplay_win.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_bottle_down",
+      "path": "common/sound",
+      "name": "new_au_coreplay_bottle_down.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_bottle_up",
+      "path": "common/sound",
+      "name": "new_au_coreplay_bottle_up.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_cap",
+      "path": "common/sound",
+      "name": "new_au_coreplay_cap.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_cap_eff_1",
+      "path": "common/sound",
+      "name": "new_au_coreplay_cap_eff_1.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_cap_eff_2",
+      "path": "common/sound",
+      "name": "new_au_coreplay_cap_eff_2.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_paopao",
+      "path": "common/sound",
+      "name": "new_au_coreplay_paopao.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_less_1",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_less_1.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_less_2",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_less_2.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_less_3",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_less_3.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_mid_1",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_mid_1.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_mid_2",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_mid_2.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_mid_3",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_mid_3.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_more_1",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_more_1.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_more_2",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_more_2.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_more_3",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_more_3.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "shuff",
+      "path": "common/sound",
+      "name": "shuff.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_less_1_110",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_less_1_110.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_less_2_110",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_less_2_110.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_less_3_110",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_less_3_110.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_mid_1_110",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_mid_1_110.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_mid_2_110",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_mid_2_110.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_mid_3_110",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_mid_3_110.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_more_1_110",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_more_1_110.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_more_2_110",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_more_2_110.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_pour_more_3_110",
+      "path": "common/sound",
+      "name": "new_au_coreplay_pour_more_3_110.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "save_fish",
+      "path": "common/sound",
+      "name": "save_fish.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_big_finish",
+      "path": "common/sound",
+      "name": "sfx_anim_game_big_finish.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_tagFall",
+      "path": "common/sound",
+      "name": "sfx_anim_game_tagFall.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "male_low_amazing",
+      "path": "common/incentivesound",
+      "name": "male_low_amazing.wav",
+      "isLocal": true
+    },
+    {
+      "id": "male_low_excelent",
+      "path": "common/incentivesound",
+      "name": "male_low_excelent.wav",
+      "isLocal": true
+    },
+    {
+      "id": "male_low_great",
+      "path": "common/incentivesound",
+      "name": "male_low_great.wav",
+      "isLocal": true
+    },
+    {
+      "id": "male_low_unbelievable",
+      "path": "common/incentivesound",
+      "name": "male_low_unbelievable.wav",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_confetti_large",
+      "path": "common/incentivesound",
+      "name": "sfx_anim_game_confetti_large.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_confetti_medium",
+      "path": "common/incentivesound",
+      "name": "sfx_anim_game_confetti_medium.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_confetti_small",
+      "path": "common/incentivesound",
+      "name": "sfx_anim_game_confetti_small.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_ui_toast_game_challenge",
+      "path": "common/incentivesound",
+      "name": "sfx_ui_toast_game_challenge.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_ui_toast_game_complete",
+      "path": "common/incentivesound",
+      "name": "sfx_ui_toast_game_complete.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_ui_toast_game_incredible",
+      "path": "common/incentivesound",
+      "name": "sfx_ui_toast_game_incredible.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_ui_toast_like",
+      "path": "common/incentivesound",
+      "name": "sfx_ui_toast_like.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_tagFall_b",
+      "path": "common/sound",
+      "name": "sfx_anim_game_tagFall_b.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_tagFall_c",
+      "path": "common/sound",
+      "name": "sfx_anim_game_tagFall_c.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_pour_sand_0",
+      "path": "common/sound",
+      "name": "au_coreplay_pour_sand_0.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_pour_sand_1",
+      "path": "common/sound",
+      "name": "au_coreplay_pour_sand_1.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "au_coreplay_pour_sand_2",
+      "path": "common/sound",
+      "name": "au_coreplay_pour_sand_2.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "new_au_coreplay_sand_bottle_up",
+      "path": "common/sound",
+      "name": "new_au_coreplay_sand_bottle_up.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "shuff_sand",
+      "path": "common/sound",
+      "name": "shuff_sand.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_amin_game_bottleLocked",
+      "path": "common/sound",
+      "name": "sfx_amin_game_bottleLocked.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_streak_goal",
+      "path": "streak/sound",
+      "name": "sfx_anim_streak_goal.wav",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_streak_chest_show",
+      "path": "streak/sound",
+      "name": "sfx_anim_streak_chest_show.wav",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_streak_chest_wiggle",
+      "path": "streak/sound",
+      "name": "sfx_anim_streak_chest_wiggle.wav",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_streak_finish",
+      "path": "streak/sound",
+      "name": "sfx_anim_streak_finish.wav",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_streak_fire",
+      "path": "streak/sound",
+      "name": "sfx_anim_streak_fire.wav",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_common_progressBar",
+      "path": "streak/sound",
+      "name": "sfx_anim_common_progressBar.wav",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_common_prop_show",
+      "path": "streak/sound",
+      "name": "sfx_anim_common_prop_show.wav",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_notice_coin_show",
+      "path": "streak/sound",
+      "name": "sfx_notice_coin_show.wav",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_less_iceCube_01",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_less_iceCube_01.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_less_iceCube_02",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_less_iceCube_02.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_less_iceCube_03",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_less_iceCube_03.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_mid_iceCube_01",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_mid_iceCube_01.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_mid_iceCube_02",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_mid_iceCube_02.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_mid_iceCube_03",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_mid_iceCube_03.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_more_iceCube_01",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_more_iceCube_01.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_more_iceCube_02",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_more_iceCube_02.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_more_iceCube_03",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_more_iceCube_03.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_start_fruit",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_start_fruit.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_less_fizz",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_less_fizz.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_mid_fizz",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_mid_fizz.ogg",
+      "isLocal": true
+    },
+    {
+      "id": "sfx_anim_game_pour_more_fizz",
+      "path": "common/sound/fruitbottle",
+      "name": "sfx_anim_game_pour_more_fizz.ogg",
+      "isLocal": true
+    }
+  ]
+]

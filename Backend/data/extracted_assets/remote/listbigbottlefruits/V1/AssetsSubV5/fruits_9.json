@@ -1,0 +1,1606 @@
+[
+  {
+    "fruits": [
+      {
+        "spriteName": "cocojelly01.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.20000000298023224,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -43,
+            "y": 5.252528190612793
+          },
+          {
+            "x": -24.75757598876953,
+            "y": -33.621212005615234
+          },
+          {
+            "x": 17.808080673217773,
+            "y": -38.39898681640625
+          },
+          {
+            "x": 42.7828254699707,
+            "y": -3.217170238494873
+          },
+          {
+            "x": 25.62626075744629,
+            "y": 36.52525329589844
+          },
+          {
+            "x": -15.853534698486328,
+            "y": 39.34848403930664
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "cocojelly02.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.20000000298023224,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -18.308080673217773,
+            "y": -2.727273464202881
+          },
+          {
+            "x": 8.34848403930664,
+            "y": -32.02020263671875
+          },
+          {
+            "x": 17.282827377319336,
+            "y": -34.94949722290039
+          },
+          {
+            "x": 28.121212005615234,
+            "y": -3.898991107940674
+          },
+          {
+            "x": 24.75252342224121,
+            "y": 26.27272605895996
+          },
+          {
+            "x": -24.459596633911133,
+            "y": 34.621212005615234
+          },
+          {
+            "x": -28.414140701293945,
+            "y": 29.78787612915039
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "cocojelly03.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.20000000298023224,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -38.989898681640625,
+            "y": -8.792927742004395
+          },
+          {
+            "x": -36.161617279052734,
+            "y": -17.27777671813965
+          },
+          {
+            "x": -6.868686676025391,
+            "y": -40.30807876586914
+          },
+          {
+            "x": 30.505050659179688,
+            "y": -24.95454216003418
+          },
+          {
+            "x": 38.787879943847656,
+            "y": 15.247472763061523
+          },
+          {
+            "x": 6.060605049133301,
+            "y": 38.88383865356445
+          },
+          {
+            "x": -31.515151977539062,
+            "y": 27.77272605895996
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "cocojelly04.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.20000000298023224,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -32.3636360168457,
+            "y": -28.59090805053711
+          },
+          {
+            "x": 0.7272734642028809,
+            "y": -32.95454406738281
+          },
+          {
+            "x": 34.727272033691406,
+            "y": -25.863636016845703
+          },
+          {
+            "x": 29.272727966308594,
+            "y": 9.954544067382812
+          },
+          {
+            "x": 6.363637447357178,
+            "y": 30.681819915771484
+          },
+          {
+            "x": -23.454545974731445,
+            "y": 27.045455932617188
+          },
+          {
+            "x": -34.54545593261719,
+            "y": 2.681818723678589
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "cocojelly05.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.20000000298023224,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -8.272727012634277,
+            "y": -40.727272033691406
+          },
+          {
+            "x": 30.757577896118164,
+            "y": -26.727272033691406
+          },
+          {
+            "x": 40.51515197753906,
+            "y": 15.0606050491333
+          },
+          {
+            "x": 6.999998092651367,
+            "y": 40.727272033691406
+          },
+          {
+            "x": -32.24242401123047,
+            "y": 29.272729873657227
+          },
+          {
+            "x": -41.15151596069336,
+            "y": -10.393939018249512
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "coffjelly01.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 0.800000011920929,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -47.338382720947266,
+            "y": -0.861113429069519
+          },
+          {
+            "x": -34.59343338012695,
+            "y": -32.853538513183594
+          },
+          {
+            "x": 14.565658569335938,
+            "y": -50.280303955078125
+          },
+          {
+            "x": 50.199493408203125,
+            "y": -3.982323169708252
+          },
+          {
+            "x": 38.23484802246094,
+            "y": 32.95201873779297
+          },
+          {
+            "x": 1.8207073211669922,
+            "y": 51.15909194946289
+          },
+          {
+            "x": -49.15909194946289,
+            "y": 23.5883846282959
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "coffjelly02.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 0.800000011920929,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": 2.340906858444214,
+            "y": -51.040409088134766
+          },
+          {
+            "x": 40.05555725097656,
+            "y": -29.191923141479492
+          },
+          {
+            "x": 48.898990631103516,
+            "y": 34.79292678833008
+          },
+          {
+            "x": -5.202019214630127,
+            "y": 51.69949722290039
+          },
+          {
+            "x": -37.45454406738281,
+            "y": 38.95454406738281
+          },
+          {
+            "x": -50.4595947265625,
+            "y": -10.98484992980957
+          },
+          {
+            "x": -44.477272033691406,
+            "y": -24.51010513305664
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "coffjelly03.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 0.800000011920929,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -28.636363983154297,
+            "y": -39
+          },
+          {
+            "x": -22.09596061706543,
+            "y": -47.13131332397461
+          },
+          {
+            "x": 13.434344291687012,
+            "y": -41.47474670410156
+          },
+          {
+            "x": 34.11616134643555,
+            "y": 15.444441795349121
+          },
+          {
+            "x": 22.97979736328125,
+            "y": 46.378787994384766
+          },
+          {
+            "x": 15.025252342224121,
+            "y": 46.55555725097656
+          },
+          {
+            "x": -17.85353660583496,
+            "y": 33.47474670410156
+          },
+          {
+            "x": -33.58585739135742,
+            "y": 3.2474722862243652
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "coffjelly04.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 1.100000023841858,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -26.44444465637207,
+            "y": -32.5
+          },
+          {
+            "x": -9.333333969116211,
+            "y": -36.777774810791016
+          },
+          {
+            "x": 29.16666603088379,
+            "y": 3.666667938232422
+          },
+          {
+            "x": 36.94444274902344,
+            "y": 19.805557250976562
+          },
+          {
+            "x": 33.25,
+            "y": 28.94444465637207
+          },
+          {
+            "x": -11.86111068725586,
+            "y": 40.02777862548828
+          },
+          {
+            "x": -31.11111068725586,
+            "y": 34
+          },
+          {
+            "x": -36.16666793823242,
+            "y": 13.000001907348633
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "coffjelly05.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 1,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -18.383838653564453,
+            "y": -43.49494934082031
+          },
+          {
+            "x": 2.1010122299194336,
+            "y": -47.43434524536133
+          },
+          {
+            "x": 45.69696807861328,
+            "y": -37.45454788208008
+          },
+          {
+            "x": 49.89898681640625,
+            "y": 21.898990631103516
+          },
+          {
+            "x": 16.80807876586914,
+            "y": 48.686866760253906
+          },
+          {
+            "x": -26,
+            "y": 41.858585357666016
+          },
+          {
+            "x": -50.68687057495117,
+            "y": -7.25252628326416
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 1.2999999523162842,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl04.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl06.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 1,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl06.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 1.2999999523162842,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl07.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl07.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 1,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.5,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl08.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 1.2999999523162842,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl08.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 1,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl08-1.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 1.2999999523162842,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl10.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "pearl10.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.9700000286102295,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "ice01.png",
+        "spawnOrder": 3,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 0.30000001192092896,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -28.848485946655273,
+            "y": -34.95454406738281
+          },
+          {
+            "x": 11.878789901733398,
+            "y": -44.16666793823242
+          },
+          {
+            "x": 46.78787612915039,
+            "y": -4.651514530181885
+          },
+          {
+            "x": 27.151514053344727,
+            "y": 33.166664123535156
+          },
+          {
+            "x": -15.515152931213379,
+            "y": 44.56060791015625
+          },
+          {
+            "x": -46.30303192138672,
+            "y": 4.318183422088623
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "ice02.png",
+        "spawnOrder": 3,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 0.30000001192092896,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -16.141414642333984,
+            "y": -36.297977447509766
+          },
+          {
+            "x": 25.39899253845215,
+            "y": -29.888885498046875
+          },
+          {
+            "x": 46.05050277709961,
+            "y": 8.803030014038086
+          },
+          {
+            "x": 39.641414642333984,
+            "y": 22.09596061706543
+          },
+          {
+            "x": 14.717172622680664,
+            "y": 34.20201873779297
+          },
+          {
+            "x": -10.444443702697754,
+            "y": 36.33838653564453
+          },
+          {
+            "x": -24.449495315551758,
+            "y": 33.489898681640625
+          },
+          {
+            "x": -46.287879943847656,
+            "y": -4.015148639678955
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "spriteName": "ice03.png",
+        "spawnOrder": 3,
+        "colliderType": 2,
+        "colliderLayer": 1,
+        "colliderScale": 1,
+        "density": 0.30000001192092896,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -24.229799270629883,
+            "y": -40.70454025268555
+          },
+          {
+            "x": 21.351011276245117,
+            "y": -40.46464157104492
+          },
+          {
+            "x": 46.540401458740234,
+            "y": -4.479796886444092
+          },
+          {
+            "x": 24.469696044921875,
+            "y": 40.621212005615234
+          },
+          {
+            "x": -18.232322692871094,
+            "y": 39.42171859741211
+          },
+          {
+            "x": -46.06060791015625,
+            "y": 5.116163730621338
+          }
+        ],
+        "hasSpawnPosition": false,
+        "spawnPosition": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    ],
+    "popOutAmplitude": 40
+  },
+  {
+    "fruits": [
+      {
+        "spriteName": "cocojelly01.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 5,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -37.570709228515625,
+            "y": 5.6868696212768555
+          },
+          {
+            "x": -21.28282928466797,
+            "y": -25.151514053344727
+          },
+          {
+            "x": 13.46464729309082,
+            "y": -35.14141082763672
+          },
+          {
+            "x": 36.70201873779297,
+            "y": -3.4343433380126953
+          },
+          {
+            "x": 18.4595947265625,
+            "y": 28.707069396972656
+          },
+          {
+            "x": -13.46464729309082,
+            "y": 34.787879943847656
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 3.3496856689453125,
+          "y": -182.46102905273438
+        }
+      },
+      {
+        "spriteName": "cocojelly02.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 5,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -15.232322692871094,
+            "y": -0.9696980714797974
+          },
+          {
+            "x": 10.106060981750488,
+            "y": -30.40909194946289
+          },
+          {
+            "x": 17.72222328186035,
+            "y": -27.333335876464844
+          },
+          {
+            "x": 22.11616325378418,
+            "y": -1.555555820465088
+          },
+          {
+            "x": 21.38383674621582,
+            "y": 23.489896774291992
+          },
+          {
+            "x": -20.94444465637207,
+            "y": 30.373737335205078
+          },
+          {
+            "x": -22.994949340820312,
+            "y": 26.712121963500977
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 14.910697937011719,
+          "y": -96.20487976074219
+        }
+      },
+      {
+        "spriteName": "cocojelly03.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 5,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -34.141414642333984,
+            "y": -11.621212005615234
+          },
+          {
+            "x": -6.262626647949219,
+            "y": -33.43939208984375
+          },
+          {
+            "x": 25.85858917236328,
+            "y": -23.540401458740234
+          },
+          {
+            "x": 34.14141082763672,
+            "y": 11.005053520202637
+          },
+          {
+            "x": 6.060605049133301,
+            "y": 34.23737716674805
+          },
+          {
+            "x": -27.070707321166992,
+            "y": 22.31818389892578
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 56.20335388183594,
+          "y": -152.2049102783203
+        }
+      },
+      {
+        "spriteName": "cocojelly04.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 5,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -28.545454025268555,
+            "y": -26.045454025268555
+          },
+          {
+            "x": 3.6363630294799805,
+            "y": -29.31818199157715
+          },
+          {
+            "x": 26,
+            "y": -22.772727966308594
+          },
+          {
+            "x": 22.18181610107422,
+            "y": 10.13636302947998
+          },
+          {
+            "x": -23.454545974731445,
+            "y": 27.045455932617188
+          },
+          {
+            "x": -30.363636016845703,
+            "y": 2.1363649368286133
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -57.211273193359375,
+          "y": -89.29026794433594
+        }
+      },
+      {
+        "spriteName": "cocojelly05.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 2,
+        "pourNudge": 0.20000000298023224,
+        "mass": 50,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -7.000000953674316,
+            "y": -31.81818199157715
+          },
+          {
+            "x": 24.393938064575195,
+            "y": -24.606060028076172
+          },
+          {
+            "x": 32.66666793823242,
+            "y": 8.272729873657227
+          },
+          {
+            "x": 5.090909004211426,
+            "y": 32.87879180908203
+          },
+          {
+            "x": -27.15151596069336,
+            "y": 22.484848022460938
+          },
+          {
+            "x": -35.212120056152344,
+            "y": -7.848484039306641
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -58.24784851074219,
+          "y": -156.9243927001953
+        }
+      },
+      {
+        "spriteName": "pearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.800000011920929,
+        "density": 1.2999999523162842,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 76.22775268554688,
+          "y": -102.290283203125
+        }
+      },
+      {
+        "spriteName": "pearl08.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 0,
+        "colliderScale": 0.800000011920929,
+        "density": 1.2999999523162842,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -13.930770874023438,
+          "y": -127.27809143066406
+        }
+      },
+      {
+        "spriteName": "coffjelly01.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 0.800000011920929,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -34.33333206176758,
+            "y": -20.628787994384766
+          },
+          {
+            "x": 6.502527236938477,
+            "y": -41.1767692565918
+          },
+          {
+            "x": 43.17676544189453,
+            "y": -3.202021598815918
+          },
+          {
+            "x": 29.391414642333984,
+            "y": 27.229801177978516
+          },
+          {
+            "x": 3.3813118934631348,
+            "y": 44.65656280517578
+          },
+          {
+            "x": -42.65656661987305,
+            "y": 17.866161346435547
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -75.18689727783203,
+          "y": -9.021987915039062
+        }
+      },
+      {
+        "spriteName": "coffjelly02.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 0.800000011920929,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": 0.7803022861480713,
+            "y": -42.97727584838867
+          },
+          {
+            "x": 31.99242401123047,
+            "y": -29.452022552490234
+          },
+          {
+            "x": 42.396461486816406,
+            "y": 28.030305862426758
+          },
+          {
+            "x": -6.502524375915527,
+            "y": 44.67676544189453
+          },
+          {
+            "x": -31.47222137451172,
+            "y": 35.05302810668945
+          },
+          {
+            "x": -43.957069396972656,
+            "y": -14.106063842773438
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -26.674652099609375,
+          "y": 76.77067565917969
+        }
+      },
+      {
+        "spriteName": "coffjelly03.png",
+        "spawnOrder": 1,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 1,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -25.63131332397461,
+            "y": -31.752525329589844
+          },
+          {
+            "x": -18.914142608642578,
+            "y": -42.00505065917969
+          },
+          {
+            "x": 11.313130378723145,
+            "y": -36.52525329589844
+          },
+          {
+            "x": 28.459596633911133,
+            "y": 11.378785133361816
+          },
+          {
+            "x": 18.383840560913086,
+            "y": 40.898990631103516
+          },
+          {
+            "x": -12.373737335205078,
+            "y": 31.176769256591797
+          },
+          {
+            "x": -27.752525329589844,
+            "y": 3.601008415222168
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 64.10581970214844,
+          "y": -37.82685852050781
+        }
+      },
+      {
+        "spriteName": "coffjelly04.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 1,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -21,
+            "y": -24.138887405395508
+          },
+          {
+            "x": -11.86111068725586,
+            "y": -30.555553436279297
+          },
+          {
+            "x": 24.5,
+            "y": 5.22222375869751
+          },
+          {
+            "x": 26.833335876464844,
+            "y": 24.27777671813965
+          },
+          {
+            "x": -10.888888359069824,
+            "y": 35.36111068725586
+          },
+          {
+            "x": -31.5,
+            "y": 13.972225189208984
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -3.3820114135742188,
+          "y": -38.93659973144531
+        }
+      },
+      {
+        "spriteName": "coffjelly05.png",
+        "spawnOrder": 2,
+        "colliderType": 2,
+        "colliderLayer": 0,
+        "colliderScale": 1,
+        "density": 0.8999999761581421,
+        "pourNudge": 0.20000000298023224,
+        "mass": 40,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": 36.767677307128906,
+            "y": -34.0404052734375
+          },
+          {
+            "x": 43.5959587097168,
+            "y": 19.010103225708008
+          },
+          {
+            "x": 15.757573127746582,
+            "y": 39.23232650756836
+          },
+          {
+            "x": -22.323230743408203,
+            "y": 34.50505065917969
+          },
+          {
+            "x": -42.54545593261719,
+            "y": -10.929292678833008
+          },
+          {
+            "x": -9.717170715332031,
+            "y": -32.46464538574219
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 67.59364318847656,
+          "y": 40.734130859375
+        }
+      },
+      {
+        "spriteName": "pearl06.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.5,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 0.7155303955078125,
+          "y": -182.32687377929688
+        }
+      },
+      {
+        "spriteName": "pearl08-1.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.5,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 64.947265625,
+          "y": -177.63172912597656
+        }
+      },
+      {
+        "spriteName": "pearl01.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -83.5771255493164,
+          "y": -81.90003967285156
+        }
+      },
+      {
+        "spriteName": "pearl04.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 2.459442138671875,
+          "y": -127.27809143066406
+        }
+      },
+      {
+        "spriteName": "pearl06.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -52.333221435546875,
+          "y": -131.16830444335938
+        }
+      },
+      {
+        "spriteName": "pearl07.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 84.52043151855469,
+          "y": -24.619522094726562
+        }
+      },
+      {
+        "spriteName": "pearl07.png",
+        "spawnOrder": 2,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.5,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 61.22773742675781,
+          "y": -103.64390563964844
+        }
+      },
+      {
+        "spriteName": "pearl08.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -66.23565673828125,
+          "y": -181.00978088378906
+        }
+      },
+      {
+        "spriteName": "pearl10.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -23.833213806152344,
+          "y": -57.10734558105469
+        }
+      },
+      {
+        "spriteName": "pearl10.png",
+        "spawnOrder": 3,
+        "colliderType": 0,
+        "colliderLayer": 2,
+        "colliderScale": 0.800000011920929,
+        "density": 0.30000001192092896,
+        "pourNudge": 1,
+        "mass": 5,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 27.00823974609375,
+          "y": -41.485382080078125
+        }
+      },
+      {
+        "spriteName": "ice01.png",
+        "spawnOrder": 3,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.30000001192092896,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -21.57575798034668,
+            "y": -30.348485946655273
+          },
+          {
+            "x": 11.636363983154297,
+            "y": -37.378787994384766
+          },
+          {
+            "x": 29.81818199157715,
+            "y": -5.136364459991455
+          },
+          {
+            "x": 18.666664123535156,
+            "y": 24.68181610107422
+          },
+          {
+            "x": -12.606061935424805,
+            "y": 36.80303192138672
+          },
+          {
+            "x": -37.57575607299805,
+            "y": 3.5909111499786377
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 90.89852905273438,
+          "y": 44.06343078613281
+        }
+      },
+      {
+        "spriteName": "ice02.png",
+        "spawnOrder": 3,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.30000001192092896,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": 25.39899253845215,
+            "y": -29.888885498046875
+          },
+          {
+            "x": 39.641414642333984,
+            "y": 22.09596061706543
+          },
+          {
+            "x": -18.27777862548828,
+            "y": 27.55555534362793
+          },
+          {
+            "x": -35.60606002807617,
+            "y": -8.287877082824707
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": -77.45516204833984,
+          "y": 13.0755615234375
+        }
+      },
+      {
+        "spriteName": "ice03.png",
+        "spawnOrder": 3,
+        "colliderType": 2,
+        "colliderLayer": 2,
+        "colliderScale": 1,
+        "density": 0.30000001192092896,
+        "pourNudge": 0.20000000298023224,
+        "mass": 30,
+        "scale": 1,
+        "alpha": 1,
+        "colliderPoints": [
+          {
+            "x": -13.434343338012695,
+            "y": -33.507572174072266
+          },
+          {
+            "x": 18.232324600219727,
+            "y": -36.626258850097656
+          },
+          {
+            "x": 38.62373733520508,
+            "y": -9.037875175476074
+          },
+          {
+            "x": 6.237371444702148,
+            "y": 33.42424011230469
+          },
+          {
+            "x": -35.02525329589844,
+            "y": 7.515153884887695
+          }
+        ],
+        "hasSpawnPosition": true,
+        "spawnPosition": {
+          "x": 5.7033538818359375,
+          "y": 36.429290771484375
+        }
+      }
+    ],
+    "popOutAmplitude": 10
+  }
+]

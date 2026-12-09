@@ -1,0 +1,126 @@
+[
+  {
+    "rows": [
+      {
+        "day": 7,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 35
+          }
+        ]
+      },
+      {
+        "day": 14,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 90
+          }
+        ]
+      },
+      {
+        "day": 30,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 260
+          }
+        ]
+      },
+      {
+        "day": 40,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 400
+          }
+        ]
+      },
+      {
+        "day": 50,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 520
+          }
+        ]
+      },
+      {
+        "day": 60,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 640
+          }
+        ]
+      },
+      {
+        "day": 70,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 760
+          }
+        ]
+      },
+      {
+        "day": 90,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 1050
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "rows": [
+      {
+        "day": 1,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 30
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "rewards": [
+          {
+            "itemType": "GoldCoin",
+            "count": 50
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "rewards": [
+          {
+            "itemType": "Undo",
+            "count": 1
+          },
+          {
+            "itemType": "Hint",
+            "count": 1
+          },
+          {
+            "itemType": "RandomSort",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  }
+]

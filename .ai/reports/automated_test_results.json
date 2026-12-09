@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1.2",
+  "executed_at": "2026-10-27T11:31:16.489Z",
+  "total_tests": 20,
+  "passed_tests": 20,
+  "failed_tests": 0,
+  "results": [
+    {
+      "name": "UT-01: 12-Byte Salted UnityFS (.ab) Extraction",
+      "status": "PASS",
+      "details": "Processed=458, Salted12B=458, ExtractedJSONs=529"
+    },
+    {
+      "name": "UT-02: SQLite3 Relational & OLAP Schema",
+      "status": "PASS",
+      "details": "Endpoints=13, Modes=7, IAP_SKUs=6, OLAP_Cohorts=4"
+    },
+    {
+      "name": "IT-01: GET /api/v1/health",
+      "status": "PASS",
+      "details": "HTTP 200"
+    },
+    {
+      "name": "IT-02: GET /cms (Admin CMS HTML)",
+      "status": "PASS",
+      "details": "HTTP 200, len=16014"
+    },
+    {
+      "name": "IT-03: GET /play (Multi-Game HTML5 Web Portal)",
+      "status": "PASS",
+      "details": "HTTP 200, len=86627"
+    },
+    {
+      "name": "IT-04: Endpoint #1 (/api/v1/cdn/bundles/:key)",
+      "status": "PASS",
+      "details": "HTTP 200"
+    },
+    {
+      "name": "IT-05: Endpoint #2 (/api/v1/ab/expconfigv4)",
+      "status": "PASS",
+      "details": "HTTP 200"
+    },
+    {
+      "name": "IT-06: Endpoint #3 (/api/v1/ab/expconfigv4test)",
+      "status": "PASS",
+      "details": "HTTP 200"
+    },
+    {
+      "name": "IT-07: Endpoint #4 (/api/v1/ab/groupv4)",
+      "status": "PASS",
+      "details": "Cohort=nextai_ab_v4_sand_sculpture"
+    },
+    {
+      "name": "IT-08: Endpoint #5 (/api/v1/ab/groupv4test)",
+      "status": "PASS",
+      "details": "HTTP 200"
+    },
+    {
+      "name": "IT-09: Endpoint #6 (/api/v1/lwg/signup)",
+      "status": "PASS",
+      "details": "Player=PLY_NEXTAI_006"
+    },
+    {
+      "name": "IT-10: Endpoint #7 (/api/v1/lwg/appconfig)",
+      "status": "PASS",
+      "details": "Modes=7"
+    },
+    {
+      "name": "IT-11: Endpoint #8 (/api/v1/lwg/dots)",
+      "status": "PASS",
+      "details": "EventID=13"
+    },
+    {
+      "name": "IT-12: Endpoint #9 (/api/v1/lwg/ade Test Ad Ping)",
+      "status": "PASS",
+      "details": "TestUnit=ca-app-pub-3940256099942544/5224354917"
+    },
+    {
+      "name": "IT-13: Endpoint #10 (/api/v1/lwg/crash)",
+      "status": "PASS",
+      "details": "ReportID=6"
+    },
+    {
+      "name": "IT-14: Endpoint #11 (/api/v1/ddf/buckskin)",
+      "status": "PASS",
+      "details": "Verdict=TRUSTED_DEVICE"
+    },
+    {
+      "name": "IT-15: Endpoint #12 (/api/v1/upg/config)",
+      "status": "PASS",
+      "details": "Version=2.0.0"
+    },
+    {
+      "name": "IT-16: Endpoint #13 (/api/v1/iap/verify Idempotency Guard)",
+      "status": "PASS",
+      "details": "First=VERIFIED, Replay=IDEMPOTENT_REPLAY, Balance=4790"
+    },
+    {
+      "name": "PT-01: 3-Game Standalone Catalog & Web Portal",
+      "status": "PASS",
+      "details": "G1=true, G2=true, G3=true"
+    },
+    {
+      "name": "GP-01: Google Play Console 5-Point Compliance (API 36, Billing 9.1.0, AAB < 500MB, 16KB Page Size, Device/Network Security)",
+      "status": "PASS",
+      "details": "TargetSDK=36, Billing=9.1.0, AAB=5.43MB (<500MB), 16KBPageSize=true, Cleartext=false"
+    }
+  ]
+}

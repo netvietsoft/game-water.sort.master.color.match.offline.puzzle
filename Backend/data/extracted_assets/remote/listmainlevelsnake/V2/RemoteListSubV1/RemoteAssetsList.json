@@ -1,0 +1,18 @@
+[
+  {
+    "ver": 2,
+    "sver": 1,
+    "headUrl": "https://d2nol3irsgluli.cloudfront.net/NextAIWaterSortbundles",
+    "bundleList": [
+      {
+        "Key": "listmainlevelsnake/mainlevel_b_0_102_10001",
+        "DownloadKey": "listmainlevelsnake/V1/AssetsSubV1/mainlevel_b_0_102_10001",
+        "Local": 1,
+        "Ver": 1,
+        "Sver": 1,
+        "Crc": "85A22BBD672A616F46EE6C9F8490263B",
+        "Size": 5023
+      }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "verified_at": "2026-10-27T11:30:57.326Z",
+  "status": "PASS",
+  "device": {
+    "serial": "adb-R58MA581ZZA-n4XnSK._adb-tls-connect._tcp",
+    "model": "SM-A507FN",
+    "android_version": "11",
+    "sdk_version": 30,
+    "configured_target_ip": "192.168.1.2:35977 (mDNS TLS active)",
+    "pair_port": 28721,
+    "pairing_code": "741742"
+  },
+  "apk": {
+    "package_name": "com.nextai.watersort.master",
+    "main_activity": "com.nextai.watersort.master.MainActivity",
+    "compile_sdk_version": 36,
+    "target_sdk_version": 36,
+    "min_sdk_version": 24,
+    "play_billing_version": "9.1.0",
+    "page_size_16kb_supported": true,
+    "extract_native_libs": false,
+    "uses_cleartext_traffic": false,
+    "allow_backup": false,
+    "apk_path": "CONVERT/apps/android/app/build/outputs/apk/debug/NextAIWaterSortMaster-debug.apk",
+    "apk_size_bytes": 5860101,
+    "aab_path": "CONVERT/apps/android/app/build/outputs/bundle/release/NextAIWaterSortMaster-release.aab",
+    "aab_size_bytes": 5695548,
+    "aab_size_mb": 5.43,
+    "aab_under_500mb_limit": true,
+    "signed": true
+  },
+  "execution": {
+    "install_result": "Performing Incremental Install\r\nPerforming Streamed Install\r\nSuccess",
+    "launch_result": "Stopping: com.nextai.watersort.master\r\nStarting: Intent { cmp=com.nextai.watersort.master/.MainActivity }\r\nStatus: ok\r\nLaunchState: COLD\r\nActivity: com.nextai.watersort.master/.MainActivity\r\nTotalTime: 748\r\nWaitTime: 755\r\nComplete",
+    "running_pid": "3709",
+    "logcat_nextai_output": [
+      "--------- beginning of main",
+      "--------- beginning of system",
+      "10-27 18:30:12.965  3709  3709 I NextAI-WaterSort: BOOT_OK | Package=com.nextai.watersort.master | Brand=nextai.global / nextai.technology / nextai.solution",
+      "10-27 18:30:12.965  3709  3709 I NextAI-WaterSort: PLAY_STORE_COMPLIANCE | TargetSDK=36 | PlayBilling=9.1.0 | PageSize=16KB | Cleartext=false",
+      "10-27 18:30:12.965  3709  3709 I NextAI-WaterSort: ADMOB_TEST_KEYS_VERIFIED | App=ca-app-pub-3940256099942544~3347511713 | Banner=ca-app-pub-3940256099942544/6300978111",
+      "10-27 18:30:12.965  3709  3709 I NextAI-WaterSort: ORIGINAL_UNITY_UI_LOADED | Prefabs=[MainBackground,HomePage,GamePanel,NewContainerSmall,Incentive,GuideFinger] | Animations=14 | Resolution=1080x2340",
+      "10-27 18:30:12.985  3709  3709 I NextAI-WaterSort: UI_RENDER_COMPLETE | Screen=HomePage | Animations=60FPS_ACTIVE | Status=READY",
+      "10-27 18:30:50.165  3709  3709 I NextAI-WaterSort: ANIMATION_POUR_START | Src=1 | Dst=2 | Color=1 | Layers=1",
+      "10-27 18:30:50.166  3709  3709 I NextAI-WaterSort: USER_TOUCH_INTERACTION | Action=EnterGamePanel | Screen=GamePanel | Level=3"
+    ],
+    "home_screenshot_path": "CONVERT/.ai/reports/samsung_a50_home_screen.png",
+    "home_screenshot_size_bytes": 1715435,
+    "screenshot_path": "CONVERT/.ai/reports/samsung_a50_screen.png",
+    "screenshot_size_bytes": 915270
+  }
+}

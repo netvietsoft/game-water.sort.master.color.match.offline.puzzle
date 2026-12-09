@@ -1,0 +1,67 @@
+[
+  {
+    "ProductItemList": [
+      {
+        "ProductId": "nextai_water_remove_ads",
+        "ProductPrice": "US$3.99",
+        "ProductCentPrice": 399,
+        "GoodsItemList": []
+      },
+      {
+        "ProductId": "nextai_water_500_coin",
+        "ProductPrice": "US$0.99",
+        "ProductCentPrice": 99,
+        "GoodsItemList": [
+          {
+            "Key": 10001,
+            "Value": 500
+          }
+        ]
+      },
+      {
+        "ProductId": "nextai_water_1200_coin",
+        "ProductPrice": "US$1.99",
+        "ProductCentPrice": 199,
+        "GoodsItemList": [
+          {
+            "Key": 10001,
+            "Value": 1200
+          }
+        ]
+      },
+      {
+        "ProductId": "nextai_water_4000_coin",
+        "ProductPrice": "US$4.99",
+        "ProductCentPrice": 499,
+        "GoodsItemList": [
+          {
+            "Key": 10001,
+            "Value": 4000
+          }
+        ]
+      },
+      {
+        "ProductId": "nextai_water_6300_coin",
+        "ProductPrice": "US$6.99",
+        "ProductCentPrice": 699,
+        "GoodsItemList": [
+          {
+            "Key": 10001,
+            "Value": 6300
+          }
+        ]
+      },
+      {
+        "ProductId": "nextai_water_10000_coin",
+        "ProductPrice": "US$9.99",
+        "ProductCentPrice": 999,
+        "GoodsItemList": [
+          {
+            "Key": 10001,
+            "Value": 10000
+          }
+        ]
+      }
+    ]
+  }
+]

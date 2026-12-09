@@ -1,0 +1,472 @@
+openapi: 3.0.3
+info:
+  title: NextAI Water Sort Master Internal API & DLC CDN Gateway
+  version: 2.1.2
+  description: |
+    Complete OpenAPI 3.0 specification for NextAI Water Sort Master (`com.nextai.watersort.master`).
+    Replaces 100% of external third-party endpoints with self-hosted NextAI internal services
+    running on an available port in the `1000..10000` range (default `4580`).
+    All ad configurations strictly return Google AdMob Official Test Keys (`ca-app-pub-3940256099942544~3347511713`).
+  contact:
+    name: NextAI Architecture Team
+    url: https://nextai.technology
+    email: architecture@nextai.global
+
+servers:
+  - url: http://localhost:4580
+    description: NextAI Local Internal Server (Auto-selected port in 1000..10000, preferred 4580)
+  - url: https://api.nextai.technology
+    description: NextAI Enterprise Internal Gateway
+
+tags:
+  - name: System
+    description: Health & runtime diagnostics
+  - name: ABTest
+    description: A/B Experiment v4 configuration & cohort assignment
+  - name: CoreService
+    description: Player signup, dynamic app/ad config, gameplay telemetry & crash reporting
+  - name: AttributionAndUpgrade
+    description: Device integrity check & version upgrade manifest
+  - name: PaymentIAP
+    description: Idempotent server-side receipt verification for 6 NextAI IAP SKUs
+  - name: LocalCDN
+    description: 12-byte salt-stripped AssetBundle & extracted JSON delivery (`/api/v1/cdn/bundles/:key`)
+  - name: AdminCMS
+    description: Relational & OLAP analytics dashboard endpoints
+
+paths:
+  /api/v1/health:
+    get:
+      tags: [System]
+      summary: Server health check, active port & SQLite3 database status
+      operationId: getHealth
+      responses:
+        "200":
+          description: Healthy server response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/ab/expconfigv4:
+    post:
+      tags: [ABTest]
+      summary: Fetch production A/B experiment v4 configuration
+      operationId: postAbExpConfigV4
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ABRequest"
+      responses:
+        "200":
+          description: Experiment configuration payload
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/ab/expconfigv4test:
+    post:
+      tags: [ABTest]
+      summary: Fetch staging/QA A/B experiment v4 configuration
+      operationId: postAbExpConfigV4Test
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ABRequest"
+      responses:
+        "200":
+          description: Staging experiment configuration payload
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/ab/groupv4:
+    post:
+      tags: [ABTest]
+      summary: Assign or retrieve player A/B cohort group v4
+      operationId: postAbGroupV4
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ABRequest"
+      responses:
+        "200":
+          description: Cohort group assignment response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/ab/groupv4test:
+    post:
+      tags: [ABTest]
+      summary: Assign or retrieve QA staging cohort group v4
+      operationId: postAbGroupV4Test
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ABRequest"
+      responses:
+        "200":
+          description: Staging cohort group response
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/lwg/signup:
+    post:
+      tags: [CoreService]
+      summary: Register or synchronize NextAI player profile and session token
+      operationId: postPlayerSignup
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SignupRequest"
+      responses:
+        "200":
+          description: Player profile and session token
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/lwg/appconfig:
+    post:
+      tags: [CoreService]
+      summary: Fetch dynamic application rules and Google AdMob Official Test Keys
+      operationId: postAppConfig
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                playerId:
+                  type: string
+                appVersion:
+                  type: string
+      responses:
+        "200":
+          description: Dynamic app configuration with Google AdMob Test IDs
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/lwg/dots:
+    post:
+      tags: [CoreService]
+      summary: Record gameplay progression, level completion, BFS hints and mode funnel telemetry
+      operationId: postGameplayDots
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/TelemetryDotsRequest"
+      responses:
+        "200":
+          description: Telemetry recorded
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/lwg/ade:
+    post:
+      tags: [CoreService]
+      summary: Record test ad impression and reward attribution event
+      operationId: postAdEvent
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AdEventRequest"
+      responses:
+        "200":
+          description: Ad telemetry recorded
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/lwg/crash:
+    post:
+      tags: [CoreService]
+      summary: Upload client runtime exception report or player feedback
+      operationId: postCrashReport
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CrashReportRequest"
+      responses:
+        "200":
+          description: Crash/feedback report stored
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/ddf/buckskin:
+    post:
+      tags: [AttributionAndUpgrade]
+      summary: Internal device integrity & anti-fraud verification
+      operationId: postDeviceBuckskin
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                playerId:
+                  type: string
+                deviceModel:
+                  type: string
+                osVersion:
+                  type: string
+      responses:
+        "200":
+          description: Device verification status
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/upg/config:
+    get:
+      tags: [AttributionAndUpgrade]
+      summary: Check application version upgrade and DLC manifest status (GET)
+      operationId: getUpgradeConfig
+      responses:
+        "200":
+          description: Version upgrade metadata
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+    post:
+      tags: [AttributionAndUpgrade]
+      summary: Check application version upgrade and DLC manifest status (POST)
+      operationId: postUpgradeConfig
+      responses:
+        "200":
+          description: Version upgrade metadata
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+  /api/v1/iap/verify:
+    post:
+      tags: [PaymentIAP]
+      summary: Idempotent server-side receipt verification for 6 NextAI IAP SKUs
+      operationId: postIapVerify
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/IapVerifyRequest"
+      responses:
+        "200":
+          description: Verified receipt & updated player coin/VIP balance
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+        "400":
+          description: Missing required fields
+        "404":
+          description: Unknown SKU productId
+
+  /api/v1/cdn/bundles/{key}:
+    get:
+      tags: [LocalCDN]
+      summary: Download cleaned AssetBundle or extracted JSON configuration (`/api/v1/cdn/bundles/:key`)
+      operationId: getCdnBundleByKey
+      parameters:
+        - name: key
+          in: path
+          required: true
+          description: Asset bundle key or config identifier (e.g. `bigbottle_122`, `productconfig`, `streakdayreward`)
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Bundle metadata, extracted JSON or binary stream
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+            application/octet-stream:
+              schema:
+                type: string
+                format: binary
+
+  /api/v1/cms/overview:
+    get:
+      tags: [AdminCMS]
+      summary: Relational & OLAP analytics summary for NextAI Admin CMS Dashboard
+      operationId: getCmsOverview
+      responses:
+        "200":
+          description: Complete CMS overview including OLAP views, players, IAP catalog, and 7 game modes
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StandardEnvelope"
+
+components:
+  schemas:
+    StandardEnvelope:
+      type: object
+      required: [code, status, brand, namespace, timestamp, data]
+      properties:
+        code:
+          type: integer
+          example: 0
+        status:
+          type: string
+          example: success
+        brand:
+          type: string
+          example: NextAI
+        namespace:
+          type: string
+          example: com.nextai.watersort.master
+        timestamp:
+          type: string
+          format: date-time
+        data:
+          type: object
+          additionalProperties: true
+
+    ABRequest:
+      type: object
+      properties:
+        playerId:
+          type: string
+          example: PLY_NEXTAI_001
+        appVersion:
+          type: string
+          example: "2.0.0"
+        platform:
+          type: string
+          example: android
+
+    SignupRequest:
+      type: object
+      properties:
+        playerId:
+          type: string
+          example: PLY_NEXTAI_001
+        deviceModel:
+          type: string
+          example: Samsung SM-A505F
+        locale:
+          type: string
+          example: vi-VN
+
+    TelemetryDotsRequest:
+      type: object
+      required: [playerId, eventName]
+      properties:
+        playerId:
+          type: string
+          example: PLY_NEXTAI_001
+        eventName:
+          type: string
+          example: level_complete
+        modeCode:
+          type: string
+          example: MAIN_LEVEL_REDUCED
+        levelId:
+          type: integer
+          example: 15
+        stepsTaken:
+          type: integer
+          example: 14
+        optimalBfsSteps:
+          type: integer
+          example: 12
+        durationMs:
+          type: integer
+          example: 28400
+
+    AdEventRequest:
+      type: object
+      required: [playerId, adFormat, adUnitId]
+      properties:
+        playerId:
+          type: string
+          example: PLY_NEXTAI_001
+        adFormat:
+          type: string
+          enum: [BANNER, INTERSTITIAL, REWARDED, APP_OPEN]
+        adUnitId:
+          type: string
+          example: ca-app-pub-3940256099942544/5224354917
+        placement:
+          type: string
+          example: add_extra_tube
+        testMode:
+          type: boolean
+          example: true
+
+    CrashReportRequest:
+      type: object
+      required: [playerId, message]
+      properties:
+        playerId:
+          type: string
+        severity:
+          type: string
+          enum: [INFO, WARN, ERROR, FATAL]
+        message:
+          type: string
+        stackTrace:
+          type: string
+
+    IapVerifyRequest:
+      type: object
+      required: [playerId, productId, transactionId]
+      properties:
+        playerId:
+          type: string
+          example: PLY_NEXTAI_001
+        productId:
+          type: string
+          enum:
+            - nextai_water_remove_ads
+            - nextai_water_500_coin
+            - nextai_water_1200_coin
+            - nextai_water_4000_coin
+            - nextai_water_6300_coin
+            - nextai_water_10000_coin
+        transactionId:
+          type: string
+          example: TX_NEXTAI_20261027_0001
+        idempotencyKey:
+          type: string
+          example: IDEMP_NEXTAI_20261027_0001
+        receiptPayload:
+          type: string
+          example: '{"packageName":"com.nextai.watersort.master","purchaseState":0}'

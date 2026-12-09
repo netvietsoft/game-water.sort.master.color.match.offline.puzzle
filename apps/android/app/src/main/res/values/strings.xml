@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NextAI Water Sort Master</string>
+    <string name="brand_title">NextAI Technology Studio</string>
+    <string name="brand_domain">nextai.technology</string>
+    <string name="brand_global">nextai.global</string>
+    <string name="brand_solution">nextai.solution</string>
+    <string name="admob_test_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_test_banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_test_interstitial_id" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="admob_test_rewarded_id" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+    <string name="mode_main_campaign">Main Campaign + BigBottle</string>
+    <string name="mode_sand_filler">Sand Filler Physics</string>
+    <string name="mode_fruit_fizz">FruitBottle Fizz</string>
+    <string name="mode_snake_fish">Snake &amp; Fish Vessel</string>
+    <string name="mode_special_combine">Special Combine Container</string>
+    <string name="mode_vine_ice_lift">Vine, Ice &amp; LiftBag</string>
+    <string name="mode_streak_meta">Streak Goal 7-90 Days</string>
+    <string name="action_undo">Undo (200c)</string>
+    <string name="action_bfs_hint">BFS Hint (300c)</string>
+    <string name="action_add_tube">+1 Tube (600c)</string>
+    <string name="action_colorblind_toggle">Colorblind Symbols</string>
+</resources>

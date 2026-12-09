@@ -1,0 +1,56 @@
+{
+  "design_id": "DESIGN-0001",
+  "title": "NextAI Water Sort Master — Full-Stack Glassmorphism UI, 13-Color Liquid Palette, 2D Pixel-Scan BigBottle & Colorblind Accessibility System",
+  "version": "2.1.2",
+  "status": "APPROVED",
+  "impact_level": "HIGH",
+  "approved_at": "2026-10-27T04:10:00Z",
+  "approved_by": [
+    "Agent 11 - DESIGNER",
+    "Agent 1 - ARCHITECT",
+    "Agent 0 - CEO - ORCHESTRATOR"
+  ],
+  "brand_identity": {
+    "brand_name": "NextAI",
+    "app_display_name": "NextAI Water Sort Master",
+    "package_name": "com.nextai.watersort.master",
+    "domains": [
+      "nextai.technology",
+      "nextai.global",
+      "nextai.solution",
+      "next.ai"
+    ],
+    "legacy_brand_occurrences": 0
+  },
+  "design_tokens_summary": {
+    "theme_style": "Dark Cosmic Glassmorphism",
+    "bg_primary": "#090D16",
+    "bg_secondary": "#161F33",
+    "glass_panel": "rgba(30, 41, 59, 0.78)",
+    "accent_primary": "#A855F7",
+    "accent_secondary": "#EC4899",
+    "gold_coin": "#FBBF24",
+    "liquid_colors_count": 13,
+    "colorblind_symbols_enabled": true,
+    "meniscus_highlight_enabled": true
+  },
+  "covered_targets": [
+    "CONVERT/apps/android/",
+    "CONVERT/apps/web/",
+    "CONVERT/Game-Collection-Catalog/",
+    "CONVERT/Backend/public/cms/"
+  ],
+  "covered_modes": [
+    "MAIN_LEVEL_REDUCED",
+    "SAND_MAIN_LEVEL",
+    "FRUIT_BOTTLE_FIZZ",
+    "SNAKE_FISH_CONTAINER",
+    "SPECIAL_COMBINE_CONTAINER",
+    "VINE_ICE_LIFT_BAG",
+    "STREAK_GOAL_META"
+  ],
+  "artifacts": {
+    "design_system_doc": "Docs/Design/DESIGN_SYSTEM.md",
+    "approved_spec_doc": "design/approved/DESIGN-0001-spec.md"
+  }
+}

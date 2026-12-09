@@ -1,0 +1,24 @@
+# UPDATETODOS — BẢNG THEO DÕI NHIỆM VỤ CHUẨN V2.1.2
+
+- **Dự án**: `NextAI Water Sort Master V2.1.2` (`com.nextai.watersort.master`)
+- **Cập nhật lần cuối**: `2026-11-04T11:04:00+07:00`
+- **Trạng thái tổng thể**: `100% COMPLETED (ALL 14 TASKS, 20/20 AUTOMATED TESTS & GOOGLE PLAY API 36 COMPLIANCE VERIFIED)`
+
+---
+
+| Mã Task | Hạng mục công việc | Agent phụ trách | Trạng thái | Bằng chứng nghiệm thu |
+|---|---|---|---|---|
+| `TASK-000` | Khởi tạo Master Plan CEO, `always_on_watchdog.py` & lõi quản trị V2.1.2 | CEO-ORCHESTRATOR | `DONE` | [`MASTER_PLAN_CEO_ORCHESTRATOR.md`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/VAN-HANH/KE-HOACH-CEO/MASTER_PLAN_CEO_ORCHESTRATOR.md) |
+| `TASK-001` | Kiến trúc hệ thống, ADR-001..004, OpenAPI 3.1 & Khóa Design Gate `DESIGN-0001` | Agent 1 & Agent 11 | `DONE` | [`DESIGN-0001.json`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/.ai/design/approved/DESIGN-0001.json) |
+| `TASK-002` | Bóc tách 12-byte salt trên `458/458` tệp `.ab`, trích xuất `529` JSON, `249` PNG & `14` DLC Manifests | Agent 2 & Agent 4 | `DONE` | [`master_extracted_catalog.json`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/Backend/data/extracted_assets/master_extracted_catalog.json) |
+| `TASK-003` | Xây dựng Backend TypeScript/Node.js cổng `4580`/`4581`, CMS, SQLite3 OLTP/OLAP & IAP | Agent 2 & Agent 5 | `DONE` | [`server.ts`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/Backend/src/server.ts), [`nextai_water_sort.db`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/Backend/data/nextai_water_sort.db) |
+| `TASK-004` | Tái cấu trúc ứng dụng Android Kotlin + Jetpack Compose (`com.nextai.watersort.master`) | Agent 3 | `DONE` | [`WaterSortEngine.kt`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/apps/android/app/src/main/java/com/nextai/watersort/master/domain/engine/WaterSortEngine.kt) |
+| `TASK-005` | Đóng gói Bộ sưu tập 3 Game độc lập & Cổng Web Game Portal HTML5 | Agent 3 | `DONE` | [`index.html`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/apps/web/index.html) |
+| `TASK-006` | Kiểm thử tự động (`20/20 PASS`) & Kiểm thử thiết bị vật lý Samsung A50 (`SM-A507FN`, `PID 3709`) | Agent 6 & Agent 10 | `DONE` | [`samsung_a50_screen.png`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/.ai/reports/samsung_a50_screen.png) |
+| `TASK-007` | Kiểm toán Bảo mật/Thương hiệu (`0` vi phạm) & Sổ cái Đối kháng (`6/6 Gates VERIFIED`) | Agent 9 & Agent 13 | `DONE` | [`LEDGER_DOI_KHANG.json`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/VAN-HANH/PHAN-BIEN/SO-CAI-DOI-KHANG/LEDGER_DOI_KHANG.json) |
+| `TASK-008` | Giải mã ASTC 4x4 (`245` Textures + `323` Sprites) & Ghép Giao diện Gốc 1:1 theo Prefab Unity | Agent 3 & Agent 11 | `DONE` | [`extract_original_unity_ui_and_textures.cjs`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/scripts/extract_original_unity_ui_and_textures.cjs) |
+| `TASK-009` | Bổ sung đầy đủ 14 Animation 60fps chuẩn game gốc trên Web Portal & Android Native | Agent 3 & Agent 11 | `DONE` | [`samsung_a50_home_screen.png`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/.ai/reports/samsung_a50_home_screen.png) |
+| `TASK-010` | Chuẩn hóa Z-Layer, Nút bần 2 lớp, Mặt nạ nghiêng & Rót nước 2 miệng lọ kề nhau (`Mouth-to-Mouth`) | Agent 3 & Agent 7 | `DONE` | [`build_and_test_samsung_a50.cjs`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/scripts/build_and_test_samsung_a50.cjs) |
+| `TASK-011` | Rà soát & Fix toàn diện độ tương phản màu sắc (Text, Viền chữ 3D, Nền Pill, Button, Lọ rỗng & Nước) | Agent 3 & Agent 11 | `DONE` | [`index.html`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/apps/web/index.html) |
+| `TASK-012` | Chuẩn hóa 5 tiêu chí Google Play Console (`API 36`, `Play Billing 9.1.0`, `AAB 5.43MB < 500MB`, `16KB Page Size`, `Device & Network Abuse`) | Agent 3, 5, 9, 10 | `DONE` | [`NextAIWaterSortMaster-release.aab`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/apps/android/app/build/outputs/bundle/release/NextAIWaterSortMaster-release.aab) |
+| `TASK-013` | Đồng bộ hóa toàn diện Hồ sơ Task, Log, Memory (`PROJECT_ERROR.md`, `ACQUIREMENTS.md`), Project State | Agent 0 & Agent 12 | `DONE` | [`state.json`](file:///E:/Decompiler/GAME/water%20sort/water.sort.master.color.match.offline.puzzle/CONVERT/.ai/state.json) |

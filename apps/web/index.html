@@ -1,0 +1,2410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Water Sort Puzzle</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #040d21;
+      font-family: 'Arial Rounded MT Bold', 'Trebuchet MS', 'Segoe UI', Roboto, sans-serif;
+    }
+    #viewport-wrapper {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #040d21;
+    }
+    /* Exact Unity 1080x2340 Reference Canvas */
+    #unity-canvas {
+      position: relative;
+      width: 1080px;
+      height: 2340px;
+      transform-origin: center center;
+      overflow: hidden;
+      background: #051329;
+      box-shadow: 0 0 60px rgba(0, 0, 0, 0.85);
+    }
+
+    .screen-layer {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 2340px;
+      overflow: hidden;
+    }
+    .hidden {
+      display: none !important;
+    }
+
+    /* Full-screen VFX Particle Canvas (Stars, Confetti Ribbons, Splash, Bubbles, FlyCoins) */
+    #vfx-canvas {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 2340px;
+      pointer-events: none;
+      z-index: 45;
+    }
+
+    /* ======================================================================
+       SCREEN 1: ORIGINAL HOMEPAGE (MainBackground + HomePage Prefab)
+       ====================================================================== */
+    #home-screen {
+      z-index: 10;
+    }
+    .hm-bg-sky {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 1080px;
+      height: 1350px;
+      object-fit: fill;
+      pointer-events: none;
+    }
+    .hm-water2 {
+      position: absolute;
+      left: 0;
+      top: 1270px;
+      width: 1080px;
+      height: 184px;
+      object-fit: fill;
+      pointer-events: none;
+    }
+    .hm-water1 {
+      position: absolute;
+      left: 99px;
+      top: 1635px;
+      width: 986px;
+      height: 598px;
+      object-fit: fill;
+      pointer-events: none;
+    }
+    .hm-water1-b {
+      position: absolute;
+      left: 99px;
+      top: 1635px;
+      width: 986px;
+      height: 598px;
+      object-fit: fill;
+      pointer-events: none;
+      opacity: 0.35;
+      mix-blend-mode: screen;
+      animation: waterCoveWaveB 3.8s ease-in-out infinite;
+    }
+    @keyframes waterCoveWaveB {
+      0%, 100% { opacity: 0.18; filter: brightness(1); }
+      50% { opacity: 0.48; filter: brightness(1.15); }
+    }
+
+    .hm-land {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 1080px;
+      height: 948px;
+      object-fit: fill;
+      pointer-events: none;
+    }
+
+    /* 6 Beach Lantern Glows (MainLand -> light -> light1..light6) */
+    .hm-lantern-glow {
+      position: absolute;
+      pointer-events: none;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 236, 140, 0.85) 0%, rgba(255, 180, 45, 0.45) 42%, rgba(255, 140, 0, 0) 72%);
+      mix-blend-mode: screen;
+      animation: lanternPulse 2.8s ease-in-out infinite;
+    }
+    @keyframes lanternPulse {
+      0%, 100% { transform: scale(0.88); opacity: 0.65; }
+      50% { transform: scale(1.18); opacity: 1; }
+    }
+
+    .hm-boat {
+      position: absolute;
+      left: 915px;
+      bottom: 957px;
+      width: 125px;
+      height: 166px;
+      object-fit: contain;
+      pointer-events: none;
+      transform-origin: center bottom;
+      animation: boatFloat 3.6s ease-in-out infinite;
+    }
+    @keyframes boatFloat {
+      0%, 100% { transform: translateY(0px) rotate(-1.5deg); }
+      50% { transform: translateY(-12px) rotate(2.2deg); }
+    }
+    .hm-house {
+      position: absolute;
+      left: 104px;
+      bottom: 282px;
+      width: 906px;
+      height: 902px;
+      object-fit: contain;
+      pointer-events: none;
+      transform-origin: center bottom;
+      animation: houseBreath 5s ease-in-out infinite;
+    }
+    @keyframes houseBreath {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.008); }
+    }
+    .hm-leaf {
+      position: absolute;
+      right: -8px;
+      bottom: -8px;
+      width: 156px;
+      height: 346px;
+      object-fit: fill;
+      pointer-events: none;
+      transform-origin: right bottom;
+      animation: leafSway 4.4s ease-in-out infinite;
+    }
+    @keyframes leafSway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-4.5deg) scaleY(1.02); }
+    }
+
+    /* Shooting Meteor & Twinkling Sky Stars (MainBackground -> star, meteor) */
+    .hm-sky-star {
+      position: absolute;
+      width: 38px;
+      height: 38px;
+      pointer-events: none;
+      animation: starTwinkle 2.4s ease-in-out infinite;
+    }
+    @keyframes starTwinkle {
+      0%, 100% { transform: scale(0.45) rotate(0deg); opacity: 0.3; }
+      50% { transform: scale(1.15) rotate(45deg); opacity: 1; }
+    }
+    .hm-meteor {
+      position: absolute;
+      top: 120px;
+      left: 880px;
+      width: 180px;
+      height: 4px;
+      background: linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(120,210,255,0.6) 40%, rgba(255,255,255,0) 100%);
+      border-radius: 4px;
+      transform: rotate(-35deg);
+      pointer-events: none;
+      opacity: 0;
+      animation: meteorShoot 6.5s ease-in infinite;
+    }
+    @keyframes meteorShoot {
+      0%, 78% { transform: translate(0, 0) rotate(-35deg); opacity: 0; }
+      82% { opacity: 1; }
+      92%, 100% { transform: translate(-680px, 476px) rotate(-35deg); opacity: 0; }
+    }
+
+    /* HomePage -> Top (y inset 72px for mobile status bar) */
+    .hm-top-bar {
+      position: absolute;
+      top: 72px;
+      left: 0;
+      width: 1080px;
+      height: 120px;
+      z-index: 20;
+    }
+    .ui-img-btn {
+      cursor: pointer;
+      transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .ui-img-btn:active {
+      transform: scale(0.88) !important;
+    }
+    .hm-setting-btn {
+      position: absolute;
+      left: 29px;
+      top: 6px;
+      width: 106px;
+      height: 108px;
+    }
+
+    /* GoldCoinLab [pos:(-172,54) sz:(280x100)] */
+    .gold-coin-lab {
+      position: absolute;
+      right: 32px;
+      top: 10px;
+      width: 264px;
+      height: 97px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .gold-coin-lab.coin-pop {
+      transform: scale(1.16);
+    }
+    .gold-coin-bg {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, #077ae8 0%, #0352a8 100%);
+      border: 4px solid #63baff;
+      border-radius: 50px;
+      box-shadow: inset 0 3px 6px rgba(255, 255, 255, 0.35), 0 5px 12px rgba(0, 0, 0, 0.45);
+    }
+    .gold-coin-icon {
+      position: absolute;
+      left: -18px;
+      top: -8px;
+      width: 112px;
+      height: 112px;
+      object-fit: contain;
+      z-index: 2;
+    }
+    .gold-coin-add {
+      position: absolute;
+      left: 44px;
+      bottom: -8px;
+      width: 62px;
+      height: 64px;
+      object-fit: contain;
+      z-index: 3;
+    }
+    .gold-coin-count {
+      position: relative;
+      z-index: 2;
+      margin-left: 52px;
+      font-size: 44px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow:
+        0 4px 0 #021842,
+        0 -2px 0 #021842,
+        3px 0 0 #021842,
+        -3px 0 0 #021842,
+        2px 3px 0 #021842,
+        -2px 3px 0 #021842;
+      letter-spacing: 1px;
+    }
+
+    /* StreakEntranceSlot & RemoveAd */
+    .hm-streak-btn {
+      position: absolute;
+      left: 36px;
+      top: 330px;
+      width: 180px;
+      height: 200px;
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      animation: iconFloat 3.2s ease-in-out infinite;
+    }
+    .hm-streak-icon-wrap {
+      position: relative;
+      width: 165px;
+      height: 175px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hm-streak-icon-wrap img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .hm-streak-day-num {
+      position: relative;
+      z-index: 2;
+      transform: translate(-1px, -11px);
+      font-size: 64px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow:
+        0 4px 0 #5e1d00,
+        0 -2px 0 #5e1d00,
+        3px 0 0 #5e1d00,
+        -3px 0 0 #5e1d00,
+        2px 3px 0 #5e1d00,
+        -2px 3px 0 #5e1d00;
+    }
+    .hm-streak-text-bg {
+      position: relative;
+      margin-top: -32px;
+      width: 176px;
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 3;
+    }
+    .hm-streak-text-bg img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+    .hm-streak-text-bg span {
+      position: relative;
+      z-index: 2;
+      transform: translateY(-7px);
+      font-size: 30px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow:
+        0 3px 0 #02245c,
+        0 -1px 0 #02245c,
+        2px 0 0 #02245c,
+        -2px 0 0 #02245c;
+    }
+
+    .hm-remove-ad-btn {
+      position: absolute;
+      right: 42px;
+      top: 340px;
+      width: 168px;
+      height: 158px;
+      z-index: 20;
+      animation: iconFloat 3.2s ease-in-out 1.6s infinite;
+    }
+    .hm-remove-ad-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    @keyframes iconFloat {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-8px) scale(1.03); }
+    }
+
+    /* HomePage -> Play -> Btn [pos:(1,392) from bottom, sz:(634x231)] */
+    .hm-play-btn {
+      position: absolute;
+      left: 223px;
+      bottom: 276px;
+      width: 634px;
+      height: 231px;
+      z-index: 25;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      overflow: hidden;
+      border-radius: 110px;
+      animation: playBtnPulse 2.1s ease-in-out infinite;
+    }
+    @keyframes playBtnPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.045); }
+    }
+    .hm-play-btn-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+      z-index: 1;
+      filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.45));
+    }
+    .hm-play-btn-shine {
+      position: absolute;
+      top: -20%;
+      left: -40%;
+      width: 180px;
+      height: 140%;
+      background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.42) 50%, rgba(255,255,255,0) 100%);
+      transform: skewX(-25deg);
+      pointer-events: none;
+      z-index: 2;
+      animation: playShineSweep 3.2s ease-in-out infinite;
+    }
+    @keyframes playShineSweep {
+      0%, 55% { left: -45%; }
+      85%, 100% { left: 125%; }
+    }
+    .hm-play-btn-label {
+      position: relative;
+      z-index: 4;
+      transform: translateY(-10px);
+      font-size: 74px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow:
+        0 6px 0 #0a4200,
+        0 -3px 0 #0a4200,
+        4px 0 0 #0a4200,
+        -4px 0 0 #0a4200,
+        3px 4px 0 #0a4200,
+        -3px 4px 0 #0a4200,
+        0 8px 14px rgba(0, 0, 0, 0.45);
+      letter-spacing: 2px;
+    }
+
+    /* ======================================================================
+       SCREEN 2: ORIGINAL GAMEPANEL (WaterPlayPanle + GameIcon Prefab)
+       ====================================================================== */
+    #game-screen {
+      z-index: 15;
+    }
+    .gp-bg-1 {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 1080px;
+      height: 1260px;
+      object-fit: fill;
+      pointer-events: none;
+    }
+    .gp-bg-2 {
+      position: absolute;
+      top: 1258px;
+      left: 0;
+      width: 1080px;
+      height: 1260px;
+      object-fit: fill;
+      pointer-events: none;
+    }
+
+    /* GameIcon -> Top [anc:(0,1)-(1,1) sz:(0x120)] */
+    .gp-top-bar {
+      position: absolute;
+      top: 72px;
+      left: 0;
+      width: 1080px;
+      height: 120px;
+      z-index: 30;
+    }
+    .gp-setting-btn {
+      position: absolute;
+      left: 29px;
+      top: 6px;
+      width: 106px;
+      height: 108px;
+    }
+    .gp-restart-btn {
+      position: absolute;
+      right: 28px;
+      top: 6px;
+      width: 106px;
+      height: 108px;
+    }
+    .gp-level-text {
+      position: absolute;
+      left: 282px;
+      top: 15px;
+      width: 516px;
+      height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow:
+        0 5px 0 #020b1e,
+        0 -2px 0 #020b1e,
+        4px 0 0 #020b1e,
+        -4px 0 0 #020b1e,
+        3px 3px 0 #020b1e,
+        -3px 3px 0 #020b1e,
+        0 6px 14px rgba(0, 0, 0, 0.72);
+      letter-spacing: 2px;
+      cursor: pointer;
+    }
+
+    /* Setting Dropdown Menu (GamePanel -> SettingPanel -> Btns) */
+    .gp-setting-dropdown {
+      position: absolute;
+      left: 17px;
+      top: 68px;
+      width: 130px;
+      height: 610px;
+      background: rgba(15, 58, 128, 0.94);
+      border: 3px solid #4fa2ff;
+      border-radius: 65px;
+      z-index: 29;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 126px;
+      gap: 16px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+      transform-origin: top center;
+      animation: dropdownPop 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes dropdownPop {
+      0% { transform: scaleY(0.3); opacity: 0; }
+      100% { transform: scaleY(1); opacity: 1; }
+    }
+    .gp-setting-dropdown img {
+      width: 106px;
+      height: 108px;
+      cursor: pointer;
+    }
+
+    /* GameArea -> ContainerArea */
+    .gp-container-area {
+      position: absolute;
+      left: 20px;
+      right: 20px;
+      top: 260px;
+      bottom: 310px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 78px;
+      z-index: 20;
+    }
+    .bottle-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 44px;
+      width: 100%;
+    }
+
+    /* NewContainerSmall [sz:(220x532), sprite 168x438] */
+    .bottle-wrap {
+      position: relative;
+      width: 168px;
+      height: 438px;
+      cursor: pointer;
+      transition: transform 0.24s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transform-origin: center bottom;
+    }
+    .bottle-wrap.entering {
+      animation: bottleEnterPop 0.42s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+    }
+    @keyframes bottleEnterPop {
+      0% { transform: translateY(80px) scale(0.5); opacity: 0; }
+      75% { transform: translateY(-10px) scale(1.04); opacity: 1; }
+      100% { transform: translateY(0px) scale(1); opacity: 1; }
+    }
+    .bottle-wrap.selected {
+      transform: translateY(-64px);
+      z-index: 25;
+    }
+    .bottle-wrap.invalid-shake {
+      animation: bottleInvalidShake 0.36s ease;
+    }
+    @keyframes bottleInvalidShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-16px) rotate(-3deg); }
+      40% { transform: translateX(15px) rotate(3deg); }
+      60% { transform: translateX(-10px) rotate(-1.5deg); }
+      80% { transform: translateX(8px) rotate(1.5deg); }
+    }
+    .bottle-wrap.complete-bounce {
+      animation: bottleCompleteBounce 0.48s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes bottleCompleteBounce {
+      0% { transform: scale(1, 1); }
+      30% { transform: scale(1.12, 0.9) translateY(12px); }
+      65% { transform: scale(0.95, 1.08) translateY(-18px); }
+      100% { transform: scale(1, 1) translateY(0); }
+    }
+    .bottle-wrap.pouring-src {
+      z-index: 40;
+      transition: none !important;
+    }
+
+    /* Selection Outline (water_images_others__OutlineSmall.png 236x510) */
+    .bottle-select-glow {
+      position: absolute;
+      left: -34px;
+      top: -36px;
+      width: 236px;
+      height: 510px;
+      object-fit: fill;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.16s ease;
+      z-index: 1;
+    }
+    .bottle-wrap.selected .bottle-select-glow {
+      opacity: 1;
+      animation: selectGlowPulse 1.2s ease-in-out infinite;
+    }
+    @keyframes selectGlowPulse {
+      0%, 100% { filter: brightness(1) drop-shadow(0 0 8px rgba(0, 240, 255, 0.6)); }
+      50% { filter: brightness(1.25) drop-shadow(0 0 18px rgba(0, 240, 255, 0.95)); }
+    }
+
+    /* Base dark glass bottle silhouette (water_images_bottle__NewLevelBottle.png 168x438) */
+    .bottle-base-img {
+      position: absolute;
+      inset: 0;
+      width: 168px;
+      height: 438px;
+      object-fit: fill;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Luminous ice-blue glass rim & base behind liquid (water_images_bottle__NewLevelBottleGroupB.png 168x438) */
+    .bottle-glass-back {
+      position: absolute;
+      inset: 0;
+      width: 168px;
+      height: 438px;
+      object-fit: fill;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Liquid Mask Container clipped strictly to NewLevelBottleMask.png (or NewLevelBottlePourMask.png when pouring) */
+    .bottle-fillers-mask {
+      position: absolute;
+      inset: 0;
+      width: 168px;
+      height: 438px;
+      -webkit-mask-image: url('assets/original_textures/water_images_newlevelbottlesmall__NewLevelBottleMask.png');
+      -webkit-mask-size: 168px 438px;
+      -webkit-mask-repeat: no-repeat;
+      mask-image: url('assets/original_textures/water_images_newlevelbottlesmall__NewLevelBottleMask.png');
+      mask-size: 168px 438px;
+      mask-repeat: no-repeat;
+      z-index: 3;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .bottle-wrap.tilted-pour .bottle-fillers-mask {
+      -webkit-mask-image: url('assets/original_textures/water_images_newlevelbottlesmall__NewLevelBottlePourMask.png');
+      mask-image: url('assets/original_textures/water_images_newlevelbottlesmall__NewLevelBottlePourMask.png');
+    }
+
+    /* Individual Liquid Slot (4 slots inside the lower body of the 168x438 bottle) */
+    .liquid-layer {
+      position: absolute;
+      left: 10px;
+      width: 148px;
+      transition: height 0.18s linear, bottom 0.18s linear;
+    }
+    .liquid-layer-body {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    /* Curved bottom meniscus of each liquid layer */
+    .liquid-layer-bottom {
+      position: absolute;
+      left: 0;
+      bottom: -17px;
+      width: 148px;
+      height: 34px;
+      border-radius: 50%;
+    }
+    /* Elliptical top meniscus surface (water1..12 or color_light) */
+    .liquid-layer-surface {
+      position: absolute;
+      left: 0;
+      top: -16px;
+      width: 148px;
+      height: 32px;
+      border-radius: 50%;
+      z-index: 2;
+      animation: meniscusWave 2.4s ease-in-out infinite;
+    }
+    .bottle-wrap.selected .liquid-layer-surface {
+      animation: meniscusSlosh 0.65s ease-in-out infinite;
+    }
+    @keyframes meniscusWave {
+      0%, 100% { transform: scaleY(1) skewX(0deg); }
+      50% { transform: scaleY(1.08) skewX(2deg); }
+    }
+    @keyframes meniscusSlosh {
+      0%, 100% { transform: scaleY(1.18) rotate(-2.5deg); }
+      50% { transform: scaleY(0.92) rotate(2.5deg); }
+    }
+
+    .liquid-question-icon {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 40px;
+      height: 58px;
+      object-fit: contain;
+      z-index: 4;
+      filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.85));
+      animation: questionPulse 1.8s ease-in-out infinite;
+    }
+    @keyframes questionPulse {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-50%, -55%) scale(1.12); }
+    }
+
+    /* 2-Part Completed Bottle Cork Plug (NewLevelBottleCap2.png behind glass mouth) */
+    .bottle-cap-plug {
+      position: absolute;
+      left: 54.5px;
+      top: 6px;
+      width: 59px;
+      height: 50px;
+      object-fit: contain;
+      pointer-events: none;
+      z-index: 5;
+      opacity: 0;
+      transform: translateY(-75px) scale(0.6);
+      transition: all 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .bottle-wrap.completed .bottle-cap-plug {
+      opacity: 1;
+      transform: translateY(0px) scale(1);
+    }
+
+    /* Glossy 3D Glass Rim & Specular Highlight Overlay (NewLevelBottleMouth.png padded to 168x438) */
+    .bottle-mouth-front {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 168px;
+      height: 438px;
+      object-fit: fill;
+      pointer-events: none;
+      z-index: 6;
+    }
+
+    /* 2-Part Completed Bottle Cork Top (NewLevelBottleCap1.png in front of glass mouth) */
+    .bottle-cap-top {
+      position: absolute;
+      left: 47.5px;
+      top: -10px;
+      width: 73px;
+      height: 36px;
+      object-fit: contain;
+      pointer-events: none;
+      z-index: 7;
+      opacity: 0;
+      transform: translateY(-75px) scale(0.6);
+      transition: all 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .bottle-wrap.completed .bottle-cap-top {
+      opacity: 1;
+      transform: translateY(0px) scale(1);
+    }
+
+    /* Pouring Water Column Stream (water_images_others__WaterColumn.png) */
+    #pour-stream {
+      position: absolute;
+      width: 16px;
+      border-radius: 8px;
+      pointer-events: none;
+      z-index: 38;
+      opacity: 0;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.35);
+    }
+    #pour-stream::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.38) 0px,
+        rgba(255, 255, 255, 0.0) 28px,
+        rgba(255, 255, 255, 0.38) 56px
+      );
+      animation: streamFlowDown 0.22s linear infinite;
+    }
+    @keyframes streamFlowDown {
+      0% { transform: translateY(-56px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* ======================================================================
+       INCENTIVE PRAISE POPUP (Great!, Excellent!, Amazing!, Unbelievable!)
+       ====================================================================== */
+    #incentive-banner {
+      position: absolute;
+      left: 50%;
+      top: 920px;
+      transform: translate(-50%, -50%) scale(0);
+      width: 820px;
+      height: 260px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      z-index: 46;
+      opacity: 0;
+    }
+    #incentive-banner.show {
+      animation: incentivePopAnim 1.15s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+    @keyframes incentivePopAnim {
+      0% { transform: translate(-50%, -50%) scale(0.2); opacity: 0; }
+      28% { transform: translate(-50%, -50%) scale(1.12); opacity: 1; }
+      45% { transform: translate(-50%, -50%) scale(0.98); opacity: 1; }
+      78% { transform: translate(-50%, -58%) scale(1.02); opacity: 1; }
+      100% { transform: translate(-50%, -90%) scale(0.85); opacity: 0; }
+    }
+    .incentive-glow-img {
+      position: absolute;
+      width: 780px;
+      height: 240px;
+      object-fit: contain;
+      opacity: 0.9;
+    }
+    .incentive-text-img {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      max-height: 170px;
+      object-fit: contain;
+      filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45));
+    }
+
+    /* ======================================================================
+       TUTORIAL HAND GUIDE (local/guide/prefabs.ab -> Hand -> GuideFinger)
+       ====================================================================== */
+    #guide-hand {
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      pointer-events: none;
+      z-index: 44;
+      transition: left 0.35s ease, top 0.35s ease, opacity 0.25s ease;
+    }
+    .guide-ring-1, .guide-ring-2 {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 170px;
+      height: 170px;
+      object-fit: contain;
+      mix-blend-mode: screen;
+      animation: guideRingRipple 1.5s ease-out infinite;
+    }
+    .guide-ring-2 {
+      animation-delay: 0.55s;
+    }
+    @keyframes guideRingRipple {
+      0% { transform: scale(0.35); opacity: 0.95; }
+      100% { transform: scale(1.35); opacity: 0; }
+    }
+    .guide-finger-img {
+      position: absolute;
+      left: 36px;
+      top: 28px;
+      width: 220px;
+      height: 220px;
+      object-fit: contain;
+      transform-origin: 25% 15%;
+      animation: guideFingerTap 1.1s ease-in-out infinite;
+    }
+    @keyframes guideFingerTap {
+      0%, 100% { transform: translate(18px, 18px) rotate(8deg) scale(1.06); }
+      45% { transform: translate(-4px, -4px) rotate(-4deg) scale(0.92); }
+    }
+
+    /* GameIcon -> Bottom [anc:(0,0)-(1,0) sz:(0x192)]
+       4 Booster Buttons at X = -360, -120, +120, +360 from center (540) */
+    .gp-bottom-bar {
+      position: absolute;
+      left: 0;
+      bottom: 42px;
+      width: 1080px;
+      height: 220px;
+      z-index: 30;
+    }
+    .booster-btn {
+      position: absolute;
+      bottom: 18px;
+      width: 202px;
+      height: 208px;
+      cursor: pointer;
+      transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .booster-btn:active {
+      transform: scale(0.88);
+    }
+    .booster-btn-bg {
+      width: 202px;
+      height: 208px;
+      object-fit: contain;
+      display: block;
+    }
+    /* Badge [pos:(72,73) from center of 200x200 button, sz:(72x76)] */
+    .booster-badge {
+      position: absolute;
+      right: -6px;
+      top: -8px;
+      width: 72px;
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .booster-badge img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .booster-badge-count {
+      position: relative;
+      z-index: 2;
+      transform: translateY(-7px);
+      font-size: 38px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow:
+        0 3px 0 #5c0800,
+        0 -2px 0 #5c0800,
+        2px 0 0 #5c0800,
+        -2px 0 0 #5c0800;
+    }
+
+    /* ======================================================================
+       SCREEN 3: ORIGINAL WINPOP OVERLAY (local/coreplay/prefabs/windows.ab)
+       ====================================================================== */
+    #win-screen {
+      z-index: 50;
+      background: rgba(2, 10, 28, 0.84);
+      backdrop-filter: blur(4px);
+      animation: fadeInModal 0.28s ease;
+    }
+    @keyframes fadeInModal {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    .wp-welldone {
+      position: absolute;
+      left: 540px;
+      top: 680px;
+      width: 0;
+      height: 0;
+      animation: ribbonBannerPop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes ribbonBannerPop {
+      0% { transform: scale(0.3) translateY(-120px); opacity: 0; }
+      100% { transform: scale(1) translateY(0); opacity: 1; }
+    }
+    .wp-red-left {
+      position: absolute;
+      left: -442px;
+      top: 72px;
+      width: 296px;
+      height: 162px;
+      object-fit: contain;
+    }
+    .wp-red-right {
+      position: absolute;
+      left: 146px;
+      top: 72px;
+      width: 296px;
+      height: 162px;
+      object-fit: contain;
+      transform: scaleX(-1);
+    }
+    .wp-purple-left {
+      position: absolute;
+      left: -483px;
+      top: -92px;
+      width: 503px;
+      height: 247px;
+      object-fit: contain;
+    }
+    .wp-purple-right {
+      position: absolute;
+      left: -17px;
+      top: -92px;
+      width: 503px;
+      height: 247px;
+      object-fit: contain;
+      transform: scaleX(-1);
+    }
+    .wp-letters {
+      position: absolute;
+      left: -340px;
+      top: -64px;
+      width: 680px;
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      z-index: 3;
+    }
+    .wp-letters img {
+      height: 96px;
+      object-fit: contain;
+      animation: letterWaveBounce 1.6s ease-in-out infinite;
+    }
+    @keyframes letterWaveBounce {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      30% { transform: translateY(-18px) scale(1.08); }
+      60% { transform: translateY(0px) scale(1); }
+    }
+
+    /* RewardArea -> GoldProgress [pos:(0,14), sz:(760x70)] */
+    .wp-progress-wrap {
+      position: absolute;
+      left: 160px;
+      top: 1120px;
+      width: 760px;
+      height: 90px;
+      display: flex;
+      align-items: center;
+    }
+    .wp-progress-bg {
+      position: relative;
+      width: 660px;
+      height: 68px;
+      background: linear-gradient(180deg, #0b3478 0%, #061f4d 100%);
+      border: 4px solid #5cb4ff;
+      border-radius: 36px;
+      overflow: hidden;
+      padding: 6px;
+      box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.45);
+    }
+    .wp-progress-fill {
+      height: 100%;
+      width: 20%;
+      background: linear-gradient(180deg, #67f32d 0%, #29b408 100%);
+      border-radius: 28px;
+      transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .wp-progress-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 38px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow:
+        0 3px 0 #021436,
+        0 -2px 0 #021436,
+        2px 0 0 #021436,
+        -2px 0 0 #021436,
+        2px 2px 0 #021436,
+        -2px 2px 0 #021436;
+    }
+    .wp-goldbox-img {
+      position: absolute;
+      right: -12px;
+      top: -32px;
+      width: 168px;
+      height: 142px;
+      object-fit: contain;
+      z-index: 3;
+      animation: goldBoxJiggle 1.8s ease-in-out infinite;
+    }
+    @keyframes goldBoxJiggle {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      15% { transform: rotate(-8deg) scale(1.08); }
+      30% { transform: rotate(8deg) scale(1.08); }
+      45% { transform: rotate(-4deg) scale(1.04); }
+      60% { transform: rotate(0deg) scale(1); }
+    }
+
+    /* BtnArea -> PlayBtnCenter [pos:(-1,7) at y=-426, sz:(633x229)] */
+    .wp-play-btn {
+      position: absolute;
+      left: 223px;
+      top: 1480px;
+      width: 633px;
+      height: 229px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      overflow: hidden;
+      border-radius: 110px;
+      animation: playBtnPulse 2.1s ease-in-out infinite;
+    }
+
+    /* ======================================================================
+       ORIGINAL SETTINGPOP MODAL (local/setting/prefabs/pop.ab)
+       ====================================================================== */
+    #setting-modal {
+      z-index: 60;
+      background: rgba(2, 10, 28, 0.78);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sp-panel {
+      position: relative;
+      width: 900px;
+      height: 920px;
+      background: linear-gradient(180deg, #e4f2ff 0%, #bddbff 100%);
+      border: 6px solid #ffffff;
+      border-radius: 56px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 42px;
+      animation: modalScalePop 0.26s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes modalScalePop {
+      0% { transform: scale(0.6); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .sp-title {
+      font-size: 64px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow:
+        0 5px 0 #082c6c,
+        0 -2px 0 #082c6c,
+        4px 0 0 #082c6c,
+        -4px 0 0 #082c6c,
+        3px 3px 0 #082c6c,
+        -3px 3px 0 #082c6c;
+      margin-bottom: 64px;
+    }
+    .sp-close-btn {
+      position: absolute;
+      right: 28px;
+      top: 28px;
+      width: 104px;
+      height: 104px;
+      cursor: pointer;
+    }
+    .sp-toggles-row {
+      display: flex;
+      gap: 44px;
+      margin-bottom: 64px;
+    }
+    .sp-toggle-card {
+      position: relative;
+      width: 220px;
+      height: 220px;
+      border-radius: 40px;
+      background: url('assets/original_sprites/common_sprites_new__Btn_Orange.png') center/100% 100% no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .sp-toggle-card.off {
+      background: url('assets/original_sprites/common_sprites_new__Setting_Gray.png') center/100% 100% no-repeat;
+    }
+    .sp-toggle-card img.icon {
+      width: 130px;
+      height: 130px;
+      object-fit: contain;
+    }
+    .sp-toggle-card img.slash {
+      position: absolute;
+      width: 126px;
+      height: 130px;
+      object-fit: contain;
+    }
+    .sp-home-btn {
+      width: 520px;
+      height: 170px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .sp-home-btn img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+    .sp-home-btn span {
+      position: relative;
+      z-index: 2;
+      transform: translateY(-6px);
+      font-size: 56px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow:
+        0 5px 0 #0a4200,
+        0 -2px 0 #0a4200,
+        3px 0 0 #0a4200,
+        -3px 0 0 #0a4200;
+    }
+  </style>
+</head>
+<body>
+  <div id="viewport-wrapper">
+    <div id="unity-canvas">
+
+      <!-- Full-screen 60fps Particle & VFX Canvas -->
+      <canvas id="vfx-canvas" width="1080" height="2340"></canvas>
+
+      <!-- ==================================================================
+           SCREEN 1: ORIGINAL HOMEPAGE (MainBackground + HomePage Prefab)
+           ================================================================== -->
+      <div id="home-screen" class="screen-layer">
+        <!-- MainBackground Prefab Layers -->
+        <img class="hm-bg-sky" src="assets/original_textures/background_main_images__bg.png" alt="" />
+
+        <!-- Twinkling Sky Stars & Shooting Meteor (MainBackground -> star, meteor) -->
+        <img class="hm-sky-star" style="left: 140px; top: 220px; animation-delay: 0s;" src="assets/original_textures/effect_sprite__eff_star.png" alt="" />
+        <img class="hm-sky-star" style="left: 340px; top: 150px; animation-delay: 0.7s;" src="assets/original_textures/effect_sprite__eff_star.png" alt="" />
+        <img class="hm-sky-star" style="left: 560px; top: 260px; animation-delay: 1.3s;" src="assets/original_textures/effect_sprite__eff_star.png" alt="" />
+        <img class="hm-sky-star" style="left: 240px; top: 420px; animation-delay: 1.8s;" src="assets/original_textures/effect_sprite__eff_star.png" alt="" />
+        <img class="hm-sky-star" style="left: 880px; top: 190px; animation-delay: 0.4s;" src="assets/original_textures/effect_sprite__eff_star.png" alt="" />
+        <div class="hm-meteor"></div>
+
+        <img class="hm-water2" src="assets/original_textures/background_main_images__water2.png" alt="" />
+        <img class="hm-water1" src="assets/original_textures/background_main_images__water1.png" alt="" />
+        <img class="hm-water1-b" src="assets/original_textures/background_main_images__water1.png" alt="" />
+        <img class="hm-land" src="assets/original_textures/background_main_images__maskland.png" alt="" />
+
+        <!-- 6 Glowing Beach Lanterns (MainLand -> light -> light1..light6) -->
+        <div class="hm-lantern-glow" style="left: 38px; top: 1562px; width: 200px; height: 200px; animation-delay: 0s;"></div>
+        <div class="hm-lantern-glow" style="left: 928px; top: 1473px; width: 150px; height: 150px; animation-delay: 0.5s;"></div>
+        <div class="hm-lantern-glow" style="left: 968px; top: 1424px; width: 150px; height: 150px; animation-delay: 1.1s;"></div>
+        <div class="hm-lantern-glow" style="left: -8px; top: 1423px; width: 130px; height: 130px; animation-delay: 1.6s;"></div>
+        <div class="hm-lantern-glow" style="left: 104px; top: 1385px; width: 130px; height: 130px; animation-delay: 0.8s;"></div>
+        <div class="hm-lantern-glow" style="left: 128px; top: 2045px; width: 280px; height: 280px; animation-delay: 0.3s;"></div>
+
+        <img class="hm-boat" src="assets/original_textures/background_main_images__boat.png" alt="" />
+        <img class="hm-house" src="assets/original_textures/background_main_images__house.png" alt="" />
+        <img class="hm-leaf" src="assets/original_textures/background_main_images__leaf.png" alt="" />
+
+        <!-- Top Bar: SettingBtn + GoldCoinLab -->
+        <div class="hm-top-bar">
+          <img
+            id="hm-setting-btn"
+            class="hm-setting-btn ui-img-btn"
+            src="assets/original_sprites/common_sprites_new__SettingBtn.png"
+            alt="Settings"
+          />
+          <div class="gold-coin-lab ui-img-btn" id="hm-coin-lab">
+            <div class="gold-coin-bg"></div>
+            <img class="gold-coin-icon" src="assets/original_sprites/common_sprites_new__Icon_Gold.png" alt="Coin" />
+            <span class="gold-coin-count" id="hm-coin-count">250</span>
+            <img class="gold-coin-add" src="assets/original_sprites/common_sprites_new__Icon_Add.png" alt="+" />
+          </div>
+        </div>
+
+        <!-- StreakEntranceSlot & RemoveAd -->
+        <div class="hm-streak-btn ui-img-btn" id="hm-streak-btn">
+          <div class="hm-streak-icon-wrap">
+            <img src="assets/original_sprites/streak_sprite_sprite__Steak_Home_Icon.png" alt="Streak" />
+            <span class="hm-streak-day-num">1</span>
+          </div>
+          <div class="hm-streak-text-bg">
+            <img src="assets/original_sprites/streak_sprite_sprite__Steak_Home_TextBg.png" alt="" />
+            <span>Streak</span>
+          </div>
+        </div>
+        <div class="hm-remove-ad-btn ui-img-btn" id="hm-remove-ad-btn">
+          <img src="assets/original_sprites/common_sprites_new__adsicon.png" alt="No Ads" />
+        </div>
+
+        <!-- Play -> Btn [pos:(1,392) sz:(634x231)] -->
+        <div class="hm-play-btn ui-img-btn" id="hm-play-btn">
+          <img class="hm-play-btn-bg" src="assets/original_sprites/common_sprites_new__Play_Btn.png" alt="Play" />
+          <div class="hm-play-btn-shine"></div>
+          <span class="hm-play-btn-label" id="hm-play-label">Level 1</span>
+        </div>
+      </div>
+
+      <!-- ==================================================================
+           SCREEN 2: ORIGINAL GAMEPANEL (WaterPlayPanle + GameIcon Prefab)
+           ================================================================== -->
+      <div id="game-screen" class="screen-layer hidden">
+        <!-- BgParent: GameBg1 + GameBg2 -->
+        <img class="gp-bg-1" src="assets/original_textures/gamebg__game_bg_1.png" alt="" />
+        <img class="gp-bg-2" src="assets/original_textures/gamebg__game_bg_2.png" alt="" />
+
+        <!-- GameIcon -> Top: SettingBtn, LevelText, RestartBtn -->
+        <div class="gp-top-bar">
+          <img
+            id="gp-setting-btn"
+            class="gp-setting-btn ui-img-btn"
+            src="assets/original_sprites/common_sprites_new__SettingBtn.png"
+            alt="Settings"
+          />
+          <div id="gp-level-text" class="gp-level-text" title="Tap to switch level">Level 1</div>
+          <img
+            id="gp-restart-btn"
+            class="gp-restart-btn ui-img-btn"
+            src="assets/original_sprites/common_sprites_new__RestartBtn.png"
+            alt="Restart"
+          />
+        </div>
+
+        <!-- SettingPanel Dropdown (Music, Sound, Vibrate, Home) -->
+        <div id="gp-setting-dropdown" class="gp-setting-dropdown hidden">
+          <img id="dd-music-btn" class="ui-img-btn" src="assets/original_sprites/common_sprites_new__MusicBtn.png" alt="Music" />
+          <img id="dd-sound-btn" class="ui-img-btn" src="assets/original_sprites/common_sprites_new__SoundBtn.png" alt="Sound" />
+          <img id="dd-vibrate-btn" class="ui-img-btn" src="assets/original_sprites/common_sprites_new__VibrateBtn.png" alt="Vibrate" />
+          <img id="dd-home-btn" class="ui-img-btn" src="assets/original_sprites/common_sprites_new__HomeBtn.png" alt="Home" />
+        </div>
+
+        <!-- Pouring stream effect -->
+        <div id="pour-stream"></div>
+
+        <!-- Incentive Praise Banner (Great!, Excellent!, Amazing!, Unbelievable!) -->
+        <div id="incentive-banner">
+          <img id="incentive-glow" class="incentive-glow-img" src="assets/original_textures/incentive_bgimgs__Great_Glow.png" alt="" />
+          <img id="incentive-text" class="incentive-text-img" src="assets/original_sprites/incentive_words__Great_Text.png" alt="" />
+        </div>
+
+        <!-- Tutorial Hand Guide (Hand -> GuideFinger -> ring1, ring2, bigfinger) -->
+        <div id="guide-hand" class="hidden">
+          <img class="guide-ring-1" src="assets/original_textures/guide_sprites__fingerring.png" alt="" />
+          <img class="guide-ring-2" src="assets/original_textures/guide_sprites__fingerring.png" alt="" />
+          <img class="guide-finger-img" src="assets/original_textures/guide_sprites__guidefingeribig2.png" alt="" />
+        </div>
+
+        <!-- GameArea -> ContainerArea -->
+        <div id="gp-container-area" class="gp-container-area"></div>
+
+        <!-- GameIcon -> Bottom -> Content:
+             UndoBtn (-360), HintBtn (-120), RandomSortBtn (+120), AddContainerBtn (+360) -->
+        <div class="gp-bottom-bar">
+          <!-- 1. UndoBtn: center at 540 - 360 = 180 -> left = 180 - 101 = 79px -->
+          <div id="btn-undo" class="booster-btn" style="left: 79px;">
+            <img id="img-undo-bg" class="booster-btn-bg" src="assets/original_sprites/common_sprites_new__UndoDisable.png" alt="Undo" />
+            <div class="booster-badge">
+              <img id="img-undo-badge" src="assets/original_sprites/common_sprites_new__basegame_0004_number.png" alt="" />
+              <span id="txt-undo-count" class="booster-badge-count">5</span>
+            </div>
+          </div>
+
+          <!-- 2. HintBtn: center at 540 - 120 = 420 -> left = 420 - 101 = 319px -->
+          <div id="btn-hint" class="booster-btn" style="left: 319px;">
+            <img class="booster-btn-bg" src="assets/original_sprites/common_sprites_new__wfdp.png" alt="Hint" />
+            <div class="booster-badge">
+              <img id="img-hint-badge" src="assets/original_sprites/common_sprites_new__basegame_0004_number.png" alt="" />
+              <span id="txt-hint-count" class="booster-badge-count">3</span>
+            </div>
+          </div>
+
+          <!-- 3. RandomSortBtn: center at 540 + 120 = 660 -> left = 660 - 101 = 559px -->
+          <div id="btn-shuffle" class="booster-btn" style="left: 559px;">
+            <img class="booster-btn-bg" src="assets/original_sprites/common_sprites_new__RandomSortBtn.png" alt="Shuffle" />
+            <div class="booster-badge">
+              <img id="img-shuffle-badge" src="assets/original_sprites/common_sprites_new__basegame_0004_number.png" alt="" />
+              <span id="txt-shuffle-count" class="booster-badge-count">2</span>
+            </div>
+          </div>
+
+          <!-- 4. AddContainerBtn: center at 540 + 360 = 900 -> left = 900 - 101 = 799px -->
+          <div id="btn-add-tube" class="booster-btn" style="left: 799px;">
+            <img id="img-add-bg" class="booster-btn-bg" src="assets/original_sprites/common_sprites_new__AddContainerBtn.png" alt="Add Tube" />
+            <div class="booster-badge">
+              <img id="img-add-badge" src="assets/original_sprites/common_sprites_new__basegame_0006_add.png" alt="" />
+              <span id="txt-add-count" class="booster-badge-count"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================================================================
+           SCREEN 3: ORIGINAL WINPOP OVERLAY
+           ================================================================== -->
+      <div id="win-screen" class="screen-layer hidden">
+        <div class="hm-top-bar">
+          <div class="gold-coin-lab" id="wp-coin-lab">
+            <div class="gold-coin-bg"></div>
+            <img class="gold-coin-icon" src="assets/original_sprites/common_sprites_new__Icon_Gold.png" alt="Coin" />
+            <span class="gold-coin-count" id="wp-coin-count">250</span>
+            <img class="gold-coin-add" src="assets/original_sprites/common_sprites_new__Icon_Add.png" alt="+" />
+          </div>
+        </div>
+
+        <div class="wp-welldone">
+          <img class="wp-red-left" src="assets/original_textures/common_sprites_noatlas_common__DecorationRed.png" alt="" />
+          <img class="wp-red-right" src="assets/original_textures/common_sprites_noatlas_common__DecorationRed.png" alt="" />
+          <img class="wp-purple-left" src="assets/original_textures/common_sprites_noatlas_common__DecorationPurple.png" alt="" />
+          <img class="wp-purple-right" src="assets/original_textures/common_sprites_noatlas_common__DecorationPurple.png" alt="" />
+          <div class="wp-letters">
+            <img style="animation-delay: 0.00s;" src="assets/original_sprites/common_sprites_winpop__t1.png" alt="W" />
+            <img style="animation-delay: 0.08s;" src="assets/original_sprites/common_sprites_winpop__t2.png" alt="e" />
+            <img style="animation-delay: 0.16s;" src="assets/original_sprites/common_sprites_winpop__t3.png" alt="l" />
+            <img style="animation-delay: 0.24s;" src="assets/original_sprites/common_sprites_winpop__t3.png" alt="l" />
+            <span style="width: 18px;"></span>
+            <img style="animation-delay: 0.32s;" src="assets/original_sprites/common_sprites_winpop__t4.png" alt="D" />
+            <img style="animation-delay: 0.40s;" src="assets/original_sprites/common_sprites_winpop__t5.png" alt="o" />
+            <img style="animation-delay: 0.48s;" src="assets/original_sprites/common_sprites_winpop__t6.png" alt="n" />
+            <img style="animation-delay: 0.56s;" src="assets/original_sprites/common_sprites_winpop__t2.png" alt="e" />
+            <img style="animation-delay: 0.64s;" src="assets/original_sprites/common_sprites_winpop__t7.png" alt="!" />
+          </div>
+        </div>
+
+        <div class="wp-progress-wrap">
+          <div class="wp-progress-bg">
+            <div id="wp-progress-fill" class="wp-progress-fill"></div>
+            <div id="wp-progress-text" class="wp-progress-text">3 / 5</div>
+          </div>
+          <img class="wp-goldbox-img" src="assets/original_sprites/common_sprites_new__GoldBox.png" alt="Chest" />
+        </div>
+
+        <div id="wp-next-btn" class="wp-play-btn ui-img-btn">
+          <img class="hm-play-btn-bg" src="assets/original_sprites/common_sprites_new__Play_Btn.png" alt="Continue" />
+          <div class="hm-play-btn-shine"></div>
+          <span class="hm-play-btn-label">Continue</span>
+        </div>
+      </div>
+
+      <!-- ==================================================================
+           ORIGINAL SETTINGPOP MODAL
+           ================================================================== -->
+      <div id="setting-modal" class="screen-layer hidden">
+        <div class="sp-panel">
+          <div class="sp-title">Settings</div>
+          <img
+            id="sp-close-btn"
+            class="sp-close-btn ui-img-btn"
+            src="assets/original_sprites/common_sprites_new__Btn_Close.png"
+            alt="Close"
+          />
+          <div class="sp-toggles-row">
+            <div class="sp-toggle-card ui-img-btn" id="sp-music-toggle">
+              <img id="sp-music-icon" class="icon" src="assets/original_sprites/common_sprites_new__icon8.png" alt="Music" />
+              <img id="sp-music-slash" class="slash hidden" src="assets/original_sprites/common_sprites_new__SettingSlash.png" alt="" />
+            </div>
+            <div class="sp-toggle-card ui-img-btn" id="sp-sound-toggle">
+              <img id="sp-sound-icon" class="icon" src="assets/original_sprites/common_sprites_new__icon10.png" alt="Sound" />
+              <img id="sp-sound-slash" class="slash hidden" src="assets/original_sprites/common_sprites_new__SettingSlash.png" alt="" />
+            </div>
+            <div class="sp-toggle-card ui-img-btn" id="sp-vibrate-toggle">
+              <img id="sp-vibrate-icon" class="icon" src="assets/original_sprites/common_sprites_new__icon12.png" alt="Vibrate" />
+              <img id="sp-vibrate-slash" class="slash hidden" src="assets/original_sprites/common_sprites_new__SettingSlash.png" alt="" />
+            </div>
+          </div>
+          <div id="sp-home-btn" class="sp-home-btn ui-img-btn">
+            <img src="assets/original_sprites/common_sprites_new__Play_Btn.png" alt="Home" />
+            <span>Home</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    // ========================================================================
+    // 1. EXACT 13 LIQUID COLORS FROM local/water/config/colorconfig.ab
+    // ========================================================================
+    const COLOR_CONFIG = {
+      1:  { name: 'Blue',       color: '#246BFF', light: '#5CA8FF', surface: 'assets/original_sprites/water_images_bottle__water1.png' },
+      2:  { name: 'Red',        color: '#CF1B1B', light: '#EC5248', surface: 'assets/original_sprites/water_images_bottle__water2.png' },
+      3:  { name: 'Green',      color: '#22B43A', light: '#5AE06E', surface: 'assets/original_sprites/water_images_bottle__water3.png' },
+      4:  { name: 'Yellow',     color: '#F3C001', light: '#FAD836', surface: 'assets/original_sprites/water_images_bottle__water4.png' },
+      5:  { name: 'Purple',     color: '#7626B9', light: '#A855EE', surface: 'assets/original_sprites/water_images_bottle__water5.png' },
+      6:  { name: 'Pink',       color: '#EB4B98', light: '#F68AC1', surface: 'assets/original_sprites/water_images_bottle__water6.png' },
+      7:  { name: 'Orange',     color: '#E9610B', light: '#F68D2E', surface: 'assets/original_sprites/water_images_bottle__water7.png' },
+      8:  { name: 'Cyan',       color: '#16A8C4', light: '#5ADAF4', surface: 'assets/original_sprites/water_images_bottle__water8.png' },
+      9:  { name: 'Lime',       color: '#7ACC14', light: '#AEEB44', surface: 'assets/original_sprites/water_images_bottle__water9.png' },
+      10: { name: 'Teal',       color: '#128B8E', light: '#3CC8CC', surface: 'assets/original_sprites/water_images_bottle__water10.png' },
+      11: { name: 'Brown',      color: '#7E411E', light: '#AD6539', surface: 'assets/original_sprites/water_images_bottle__water11.png' },
+      12: { name: 'Magenta',    color: '#A51860', light: '#D1458C', surface: 'assets/original_sprites/water_images_bottle__water12.png' },
+      99: { name: 'Mystery',    color: '#4E5D85', light: '#7082B0', surface: null }
+    };
+
+    const INCENTIVE_BANNERS = [
+      { glow: 'assets/original_textures/incentive_bgimgs__Great_Glow.png', text: 'assets/original_sprites/incentive_words__Great_Text.png' },
+      { glow: 'assets/original_textures/incentive_bgimgs__Excellent_Glow.png', text: 'assets/original_sprites/incentive_words__Excellent_Text.png' },
+      { glow: 'assets/original_textures/incentive_bgimgs__Amazing_Glow.png', text: 'assets/original_sprites/incentive_words__Amazing_Text.png' },
+      { glow: 'assets/original_sprites/incentive_words__Unbelievable_Glow.png', text: 'assets/original_sprites/incentive_words__Unbelievable_Text.png' }
+    ];
+
+    // ========================================================================
+    // 2. CANONICAL ORIGINAL GAME LEVELS (local/water/config/level.ab)
+    // ========================================================================
+    const ORIGINAL_LEVELS = [
+      {
+        level: 1,
+        tubes: [
+          [{ c: 1, h: false }, { c: 1, h: false }],
+          [{ c: 1, h: false }, { c: 1, h: false }]
+        ]
+      },
+      {
+        level: 2,
+        tubes: [
+          [{ c: 1, h: false }, { c: 2, h: false }, { c: 1, h: false }, { c: 2, h: false }],
+          [{ c: 2, h: false }, { c: 1, h: false }, { c: 2, h: false }, { c: 1, h: false }],
+          []
+        ]
+      },
+      {
+        level: 3,
+        tubes: [
+          [{ c: 4, h: false }, { c: 1, h: false }, { c: 2, h: false }, { c: 3, h: false }],
+          [{ c: 2, h: false }, { c: 4, h: false }, { c: 3, h: false }, { c: 1, h: false }],
+          [{ c: 3, h: false }, { c: 2, h: false }, { c: 1, h: false }, { c: 4, h: false }],
+          [{ c: 1, h: false }, { c: 3, h: false }, { c: 4, h: false }, { c: 2, h: false }],
+          [],
+          []
+        ]
+      },
+      {
+        level: 4,
+        tubes: [
+          [{ c: 5, h: true },  { c: 1, h: true },  { c: 2, h: false }, { c: 4, h: false }],
+          [{ c: 2, h: true },  { c: 6, h: true },  { c: 5, h: false }, { c: 1, h: false }],
+          [{ c: 4, h: true },  { c: 3, h: true },  { c: 6, h: false }, { c: 2, h: false }],
+          [{ c: 1, h: true },  { c: 4, h: true },  { c: 3, h: false }, { c: 5, h: false }],
+          [{ c: 6, h: true },  { c: 2, h: true },  { c: 4, h: false }, { c: 3, h: false }],
+          [{ c: 3, h: true },  { c: 5, h: true },  { c: 1, h: false }, { c: 6, h: false }],
+          [],
+          []
+        ]
+      }
+    ];
+
+    // ========================================================================
+    // 3. 60FPS VFX PARTICLE ENGINE (Stars, Confetti Ribbons, Bubbles, FlyCoins)
+    // ========================================================================
+    const vfxCanvas = document.getElementById('vfx-canvas');
+    const vfxCtx = vfxCanvas.getContext('2d');
+    const vfxParticles = [];
+    const flyingCoins = [];
+
+    const starSprite = new Image();
+    starSprite.src = 'assets/original_textures/effect_sprite__eff_star.png';
+    const bubbleSprite = new Image();
+    bubbleSprite.src = 'assets/original_textures/effect_textures__Eff_Bubble01_Tex.png';
+    const coinFrames = [];
+    for (let i = 1; i <= 18; i++) {
+      const img = new Image();
+      img.src = `assets/original_sprites/streak_deps_coreplay_effct_res_coinsequence__Coin_${String(i).padStart(2, '0')}.png`;
+      coinFrames.push(img);
+    }
+
+    const CONFETTI_COLORS = ['#FF3B5C', '#00E5FF', '#FFD700', '#38F94E', '#B84DFF', '#FF851B'];
+
+    function spawnBottleCompleteVfx(cx, cy) {
+      // 1. 4-Trail Spiral Stars rising up the bottle + Star Fountain burst
+      for (let i = 0; i < 28; i++) {
+        const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.8;
+        const speed = 6 + Math.random() * 14;
+        vfxParticles.push({
+          type: 'star',
+          x: cx + (Math.random() - 0.5) * 120,
+          y: cy + Math.random() * 160,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 6,
+          gravity: 0.32,
+          size: 28 + Math.random() * 34,
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.18,
+          alpha: 1,
+          decay: 0.016 + Math.random() * 0.012
+        });
+      }
+      // 2. Confetti Ribbons
+      for (let i = 0; i < 32; i++) {
+        const angle = -Math.PI / 2 + (Math.random() - 0.5) * 2.1;
+        const speed = 8 + Math.random() * 16;
+        vfxParticles.push({
+          type: 'confetti',
+          x: cx + (Math.random() - 0.5) * 90,
+          y: cy,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 5,
+          gravity: 0.35,
+          w: 16 + Math.random() * 16,
+          h: 26 + Math.random() * 20,
+          color: CONFETTI_COLORS[i % CONFETTI_COLORS.length],
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.22,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 1,
+          decay: 0.012 + Math.random() * 0.008
+        });
+      }
+    }
+
+    function spawnPourSplashAndBubbles(cx, cy, colorHex) {
+      for (let i = 0; i < 4; i++) {
+        vfxParticles.push({
+          type: 'bubble',
+          x: cx + (Math.random() - 0.5) * 95,
+          y: cy + 20 + Math.random() * 55,
+          vx: (Math.random() - 0.5) * 1.2,
+          vy: -2.2 - Math.random() * 2.5,
+          gravity: -0.05,
+          size: 14 + Math.random() * 18,
+          alpha: 0.9,
+          decay: 0.028
+        });
+      }
+      for (let i = 0; i < 3; i++) {
+        vfxParticles.push({
+          type: 'droplet',
+          x: cx + (Math.random() - 0.5) * 28,
+          y: cy,
+          vx: (Math.random() - 0.5) * 6,
+          vy: -3 - Math.random() * 4,
+          gravity: 0.45,
+          size: 7 + Math.random() * 6,
+          color: colorHex,
+          alpha: 1,
+          decay: 0.045
+        });
+      }
+    }
+
+    function spawnWinCelebrationVfx() {
+      // Full-screen Confetti Shower (FullScreenComplete -> caidaipian)
+      for (let i = 0; i < 75; i++) {
+        vfxParticles.push({
+          type: 'confetti',
+          x: Math.random() * 1080,
+          y: -40 - Math.random() * 600,
+          vx: (Math.random() - 0.5) * 4,
+          vy: 4 + Math.random() * 6,
+          gravity: 0.08,
+          w: 18 + Math.random() * 18,
+          h: 32 + Math.random() * 22,
+          color: CONFETTI_COLORS[i % CONFETTI_COLORS.length],
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.16,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 1,
+          decay: 0.0045
+        });
+      }
+
+      // FlyManyCoinFreedom (9 spinning 18-frame coins flying to GoldCoinLab at (810, 125))
+      for (let c = 0; c < 9; c++) {
+        flyingCoins.push({
+          startX: 540 + (Math.random() - 0.5) * 240,
+          startY: 1150 + (Math.random() - 0.5) * 120,
+          ctrlX: 260 + Math.random() * 560,
+          ctrlY: 650 + (Math.random() - 0.5) * 240,
+          endX: 810,
+          endY: 125,
+          t: -c * 0.07,
+          speed: 0.022,
+          frameIdx: c * 2
+        });
+      }
+    }
+
+    function updateAndDrawVfx() {
+      vfxCtx.clearRect(0, 0, 1080, 2340);
+
+      for (let i = vfxParticles.length - 1; i >= 0; i--) {
+        const p = vfxParticles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += p.gravity;
+        p.alpha -= p.decay;
+        if (p.alpha <= 0) {
+          vfxParticles.splice(i, 1);
+          continue;
+        }
+        vfxCtx.save();
+        vfxCtx.globalAlpha = Math.max(0, p.alpha);
+        if (p.type === 'star') {
+          p.rot += p.vrot;
+          vfxCtx.translate(p.x, p.y);
+          vfxCtx.rotate(p.rot);
+          if (starSprite.complete) {
+            vfxCtx.drawImage(starSprite, -p.size / 2, -p.size / 2, p.size, p.size);
+          }
+        } else if (p.type === 'confetti') {
+          p.rot += p.vrot;
+          p.phase += 0.15;
+          vfxCtx.translate(p.x, p.y);
+          vfxCtx.rotate(p.rot);
+          vfxCtx.scale(Math.cos(p.phase), 1);
+          vfxCtx.fillStyle = p.color;
+          vfxCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        } else if (p.type === 'bubble') {
+          if (bubbleSprite.complete) {
+            vfxCtx.drawImage(bubbleSprite, p.x - p.size / 2, p.y - p.size / 2, p.size, p.size);
+          }
+        } else if (p.type === 'droplet') {
+          vfxCtx.fillStyle = p.color;
+          vfxCtx.beginPath();
+          vfxCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          vfxCtx.fill();
+        }
+        vfxCtx.restore();
+      }
+
+      // Update & draw FlyCoins
+      for (let i = flyingCoins.length - 1; i >= 0; i--) {
+        const fc = flyingCoins[i];
+        fc.t += fc.speed;
+        fc.frameIdx = (fc.frameIdx + 0.45) % 18;
+        if (fc.t < 0) continue;
+        if (fc.t >= 1) {
+          flyingCoins.splice(i, 1);
+          coins += 5;
+          document.getElementById('hm-coin-count').textContent = String(coins);
+          document.getElementById('wp-coin-count').textContent = String(coins);
+          const lab = document.getElementById('wp-coin-lab');
+          lab.classList.add('coin-pop');
+          setTimeout(() => lab.classList.remove('coin-pop'), 140);
+          spawnBottleCompleteVfx(810, 125);
+          continue;
+        }
+        const u = 1 - fc.t;
+        const x = u * u * fc.startX + 2 * u * fc.t * fc.ctrlX + fc.t * fc.t * fc.endX;
+        const y = u * u * fc.startY + 2 * u * fc.t * fc.ctrlY + fc.t * fc.t * fc.endY;
+        const img = coinFrames[Math.floor(fc.frameIdx)];
+        if (img && img.complete) {
+          vfxCtx.drawImage(img, x - 52, y - 52, 104, 104);
+        }
+      }
+
+      requestAnimationFrame(updateAndDrawVfx);
+    }
+    requestAnimationFrame(updateAndDrawVfx);
+
+    // ========================================================================
+    // 4. RESPONSIVE 1080x2340 CANVAS SCALER
+    // ========================================================================
+    function fitUnityCanvas() {
+      const canvas = document.getElementById('unity-canvas');
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      const scaleX = vw / 1080;
+      const scaleY = vh / 2340;
+      const aspect = vw / vh;
+      if (aspect < 0.56) {
+        canvas.style.transform = `scale(${scaleX}, ${scaleY})`;
+      } else {
+        const s = Math.min(scaleX, scaleY);
+        canvas.style.transform = `scale(${s})`;
+      }
+    }
+    window.addEventListener('resize', fitUnityCanvas);
+    fitUnityCanvas();
+
+    // ========================================================================
+    // 5. GAME STATE & ORIGINAL GAMEPLAY CONTROLLER
+    // ========================================================================
+    let currentLevelIdx = 2; // Default Level 3 (6 bottles)
+    let coins = 250;
+    let tubes = [];
+    let selectedTubeIdx = null;
+    let undoStack = [];
+    let boosters = { undo: 5, hint: 3, shuffle: 2, addTube: 1 };
+    let extraTubeAdded = false;
+    let isPouring = false;
+    let comboCounter = 0;
+    let settingsState = { music: true, sound: true, vibrate: true };
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.has('level')) {
+      const reqLv = parseInt(params.get('level'), 10);
+      const foundIdx = ORIGINAL_LEVELS.findIndex(l => l.level === reqLv);
+      if (foundIdx >= 0) currentLevelIdx = foundIdx;
+    }
+
+    function cloneTubes(src) {
+      return src.map(t => t.map(s => ({ c: s.c, h: !!s.h })));
+    }
+
+    function revealTopHidden(tubeList) {
+      for (const t of tubeList) {
+        if (t.length > 0) {
+          t[t.length - 1].h = false;
+        }
+      }
+    }
+
+    function loadLevel(idx, animateEntrance = true) {
+      currentLevelIdx = ((idx % ORIGINAL_LEVELS.length) + ORIGINAL_LEVELS.length) % ORIGINAL_LEVELS.length;
+      const cfg = ORIGINAL_LEVELS[currentLevelIdx];
+      tubes = cloneTubes(cfg.tubes);
+      revealTopHidden(tubes);
+      selectedTubeIdx = null;
+      undoStack = [];
+      extraTubeAdded = false;
+      comboCounter = 0;
+      document.getElementById('hm-play-label').textContent = `Level ${cfg.level}`;
+      document.getElementById('gp-level-text').textContent = `Level ${cfg.level}`;
+      document.getElementById('win-screen').classList.add('hidden');
+      document.getElementById('guide-hand').classList.add('hidden');
+      renderBoosterBar();
+      renderBottles(animateEntrance);
+    }
+
+    function isTubeCompleted(tube) {
+      if (tube.length !== 4) return false;
+      const c0 = tube[0].c;
+      return tube.every(s => !s.h && s.c === c0);
+    }
+
+    function checkWinCondition() {
+      return tubes.every(t => t.length === 0 || isTubeCompleted(t));
+    }
+
+    function canPour(srcIdx, dstIdx) {
+      if (srcIdx === dstIdx) return false;
+      const src = tubes[srcIdx];
+      const dst = tubes[dstIdx];
+      if (!src || !dst || src.length === 0 || dst.length >= 4) return false;
+      if (isTubeCompleted(src)) return false;
+      const topSrc = src[src.length - 1];
+      if (topSrc.h) return false;
+      if (dst.length === 0) return true;
+      const topDst = dst[dst.length - 1];
+      if (topDst.h) return false;
+      return topSrc.c === topDst.c;
+    }
+
+    function showIncentiveBanner() {
+      const item = INCENTIVE_BANNERS[comboCounter % INCENTIVE_BANNERS.length];
+      comboCounter++;
+      const bannerEl = document.getElementById('incentive-banner');
+      document.getElementById('incentive-glow').src = item.glow;
+      document.getElementById('incentive-text').src = item.text;
+      bannerEl.classList.remove('show');
+      void bannerEl.offsetWidth;
+      bannerEl.classList.add('show');
+    }
+
+    function renderBoosterBar() {
+      const undoBg = document.getElementById('img-undo-bg');
+      undoBg.src = (undoStack.length > 0 && boosters.undo > 0)
+        ? 'assets/original_sprites/common_sprites_new__UndoBtn.png'
+        : 'assets/original_sprites/common_sprites_new__UndoDisable.png';
+      document.getElementById('txt-undo-count').textContent = boosters.undo > 0 ? String(boosters.undo) : '';
+      document.getElementById('img-undo-badge').src = boosters.undo > 0
+        ? 'assets/original_sprites/common_sprites_new__basegame_0004_number.png'
+        : 'assets/original_sprites/common_sprites_new__basegame_0006_add.png';
+
+      document.getElementById('txt-hint-count').textContent = boosters.hint > 0 ? String(boosters.hint) : '';
+      document.getElementById('img-hint-badge').src = boosters.hint > 0
+        ? 'assets/original_sprites/common_sprites_new__basegame_0004_number.png'
+        : 'assets/original_sprites/common_sprites_new__basegame_0006_add.png';
+
+      document.getElementById('txt-shuffle-count').textContent = boosters.shuffle > 0 ? String(boosters.shuffle) : '';
+      document.getElementById('img-shuffle-badge').src = boosters.shuffle > 0
+        ? 'assets/original_sprites/common_sprites_new__basegame_0004_number.png'
+        : 'assets/original_sprites/common_sprites_new__basegame_0006_add.png';
+
+      const addBg = document.getElementById('img-add-bg');
+      addBg.src = !extraTubeAdded
+        ? 'assets/original_sprites/common_sprites_new__AddContainerBtn.png'
+        : 'assets/original_sprites/common_sprites_new__AddDisable.png';
+    }
+
+    // ========================================================================
+    // 6. RENDER REAL ORIGINAL BOTTLES (NewContainerSmall Prefab)
+    // ========================================================================
+    function renderBottles(animateEntrance = false) {
+      const area = document.getElementById('gp-container-area');
+      area.innerHTML = '';
+
+      const total = tubes.length;
+      let rows = [];
+      if (total <= 4) {
+        rows = [tubes.map((_, i) => i)];
+      } else {
+        const topCount = Math.ceil(total / 2);
+        rows = [
+          tubes.slice(0, topCount).map((_, i) => i),
+          tubes.slice(topCount).map((_, i) => i + topCount)
+        ];
+      }
+
+      const maxPerRow = Math.max(...rows.map(r => r.length));
+      const bottleScale = maxPerRow >= 5 ? 0.92 : 1.05;
+
+      rows.forEach(rowIndices => {
+        const rowEl = document.createElement('div');
+        rowEl.className = 'bottle-row';
+
+        rowIndices.forEach(tIdx => {
+          const tube = tubes[tIdx];
+          const completed = isTubeCompleted(tube);
+
+          const wrap = document.createElement('div');
+          wrap.className = 'bottle-wrap' +
+            (animateEntrance ? ' entering' : '') +
+            (selectedTubeIdx === tIdx ? ' selected' : '') +
+            (completed ? ' completed' : '');
+          if (animateEntrance) {
+            wrap.style.animationDelay = `${tIdx * 0.055}s`;
+          }
+          wrap.id = `bottle-${tIdx}`;
+          if (bottleScale !== 1) {
+            wrap.style.transform = selectedTubeIdx === tIdx
+              ? `translateY(-64px) scale(${bottleScale})`
+              : `scale(${bottleScale})`;
+          }
+
+          // 1. Selection Outline (OutlineSmall.png)
+          const glowImg = document.createElement('img');
+          glowImg.className = 'bottle-select-glow';
+          glowImg.src = 'assets/original_textures/water_images_others__OutlineSmall.png';
+          wrap.appendChild(glowImg);
+
+          // 2. Base Dark Glass Silhouette (NewLevelBottle.png) + Luminous Back Glass Rim (NewLevelBottleGroupB.png)
+          const baseImg = document.createElement('img');
+          baseImg.className = 'bottle-base-img';
+          baseImg.src = 'assets/original_sprites/water_images_bottle__NewLevelBottle.png';
+          wrap.appendChild(baseImg);
+
+          const backGlassImg = document.createElement('img');
+          backGlassImg.className = 'bottle-glass-back';
+          backGlassImg.src = 'assets/original_sprites/water_images_bottle__NewLevelBottleGroupB.png';
+          wrap.appendChild(backGlassImg);
+
+          // 3. Masked Liquid Fillers (4 slots inside NewLevelBottleMask.png)
+          const maskEl = document.createElement('div');
+          maskEl.className = 'bottle-fillers-mask';
+
+          const baseBottomPx = 18;
+          const slotHeightPx = 76;
+
+          tube.forEach((slot, sIdx) => {
+            const cInfo = slot.h ? COLOR_CONFIG[99] : (COLOR_CONFIG[slot.c] || COLOR_CONFIG[1]);
+            const layerEl = document.createElement('div');
+            layerEl.className = 'liquid-layer';
+            layerEl.style.bottom = sIdx === 0 ? '8px' : `${baseBottomPx + sIdx * slotHeightPx}px`;
+            layerEl.style.height = sIdx === 0 ? `${slotHeightPx + 12}px` : `${slotHeightPx + 2}px`;
+            layerEl.style.zIndex = String(10 + sIdx);
+
+            const bodyEl = document.createElement('div');
+            bodyEl.className = 'liquid-layer-body';
+            bodyEl.style.background = cInfo.color;
+            layerEl.appendChild(bodyEl);
+
+            const botEl = document.createElement('div');
+            botEl.className = 'liquid-layer-bottom';
+            botEl.style.background = cInfo.color;
+            layerEl.appendChild(botEl);
+
+            const surfEl = document.createElement('div');
+            surfEl.className = 'liquid-layer-surface';
+            surfEl.style.background = cInfo.light;
+            layerEl.appendChild(surfEl);
+
+            if (slot.h) {
+              const qImg = document.createElement('img');
+              qImg.className = 'liquid-question-icon';
+              qImg.src = 'assets/original_sprites/water_images_bottle__question.png';
+              layerEl.appendChild(qImg);
+            }
+
+            maskEl.appendChild(layerEl);
+          });
+
+          wrap.appendChild(maskEl);
+
+          // 4. 2-Part Cork Plug (behind glass mouth) + Glossy 3D Glass Rim (NewLevelBottleMouth.png 168x438) + Cork Top
+          const capPlug = document.createElement('img');
+          capPlug.className = 'bottle-cap-plug';
+          capPlug.src = 'assets/original_sprites/water_images_bottle__NewLevelBottleCap2.png';
+          wrap.appendChild(capPlug);
+
+          const mouthFront = document.createElement('img');
+          mouthFront.className = 'bottle-mouth-front';
+          mouthFront.src = 'assets/original_sprites/water_images_bottle__NewLevelBottleMouth.png';
+          wrap.appendChild(mouthFront);
+
+          const capTop = document.createElement('img');
+          capTop.className = 'bottle-cap-top';
+          capTop.src = 'assets/original_sprites/water_images_bottle__NewLevelBottleCap1.png';
+          wrap.appendChild(capTop);
+
+          wrap.addEventListener('click', () => onBottleClick(tIdx));
+          rowEl.appendChild(wrap);
+        });
+
+        area.appendChild(rowEl);
+      });
+    }
+
+    // ========================================================================
+    // 7. MULTI-PHASE CONTINUOUS POUR ANIMATION & COMPLETION EFFECTS
+    // ========================================================================
+    function getBottleCanvasCoords(tIdx) {
+      const el = document.getElementById(`bottle-${tIdx}`);
+      const cRect = document.getElementById('unity-canvas').getBoundingClientRect();
+      if (!el) return { cx: 540, cy: 900, top: 700, left: 456 };
+      const r = el.getBoundingClientRect();
+      const scale = cRect.width / 1080;
+      const left = (r.left - cRect.left) / scale;
+      const top = (r.top - cRect.top) / scale;
+      return { left, top, cx: left + (r.width / scale) / 2, cy: top + (r.height / scale) / 2 };
+    }
+
+    function onBottleClick(tIdx) {
+      if (isPouring) return;
+      document.getElementById('gp-setting-dropdown').classList.add('hidden');
+      document.getElementById('guide-hand').classList.add('hidden');
+
+      if (selectedTubeIdx === null) {
+        if (tubes[tIdx].length === 0 || isTubeCompleted(tubes[tIdx])) {
+          const el = document.getElementById(`bottle-${tIdx}`);
+          if (el) {
+            el.classList.remove('invalid-shake');
+            void el.offsetWidth;
+            el.classList.add('invalid-shake');
+          }
+          return;
+        }
+        selectedTubeIdx = tIdx;
+        renderBottles(false);
+        return;
+      }
+
+      if (selectedTubeIdx === tIdx) {
+        selectedTubeIdx = null;
+        renderBottles(false);
+        return;
+      }
+
+      if (canPour(selectedTubeIdx, tIdx)) {
+        executePour(selectedTubeIdx, tIdx);
+      } else {
+        // Shake target bottle on invalid pour
+        const targetEl = document.getElementById(`bottle-${tIdx}`);
+        if (targetEl) {
+          targetEl.classList.remove('invalid-shake');
+          void targetEl.offsetWidth;
+          targetEl.classList.add('invalid-shake');
+        }
+        selectedTubeIdx = null;
+        setTimeout(() => renderBottles(false), 320);
+      }
+    }
+
+    function executePour(srcIdx, dstIdx) {
+      isPouring = true;
+      const prevSnapshot = cloneTubes(tubes);
+      const src = tubes[srcIdx];
+      const dst = tubes[dstIdx];
+      const pourColor = src[src.length - 1].c;
+      const cInfo = COLOR_CONFIG[pourColor] || COLOR_CONFIG[1];
+
+      const srcEl = document.getElementById(`bottle-${srcIdx}`);
+      const dstCoords = getBottleCanvasCoords(dstIdx);
+      const srcCoords = getBottleCanvasCoords(srcIdx);
+      const streamEl = document.getElementById('pour-stream');
+
+      const dx = dstCoords.left - srcCoords.left;
+      const dir = dx >= 0 ? 1 : -1;
+      // Exact Mouth-to-Mouth ("2 miệng lọ kề nhau") geometry:
+      // Rotate source bottle around its pouring lip (120, 12) or (48, 12)
+      // and place that pouring lip directly at the target bottle's mouth rim!
+      const lipLocalX = dir > 0 ? 120 : 48;
+      const lipLocalY = 12;
+      const lipX = dstCoords.left + (dir > 0 ? 76 : 92);
+      const lipY = dstCoords.top + 2;
+      const targetOffsetX = lipX - (srcCoords.left + lipLocalX);
+      const targetOffsetY = lipY - (srcCoords.top + lipLocalY);
+
+      // Count how many units will pour
+      let unitsToPour = 0;
+      for (let k = src.length - 1; k >= 0; k--) {
+        if (src[k].h || src[k].c !== pourColor) break;
+        if (dst.length + unitsToPour >= 4) break;
+        unitsToPour++;
+      }
+
+      if (srcEl) {
+        srcEl.classList.add('pouring-src');
+        srcEl.style.transformOrigin = `${lipLocalX}px ${lipLocalY}px`;
+      }
+
+      let startTime = performance.now();
+      const flightDuration = 220;
+      const pourDuration = 280 + unitsToPour * 90;
+      const returnDuration = 220;
+
+      function stepPourAnim(now) {
+        const elapsed = now - startTime;
+
+        if (elapsed < flightDuration) {
+          // Phase 1: Parabolic flight & rotation toward target bottle's mouth
+          const p = elapsed / flightDuration;
+          const ease = 1 - Math.pow(1 - p, 3);
+          const arcLift = Math.sin(p * Math.PI) * -45;
+          const curX = targetOffsetX * ease;
+          const curY = targetOffsetY * ease + arcLift;
+          const curRot = dir * 74 * ease;
+          if (srcEl) {
+            srcEl.style.transform = `translate(${curX}px, ${curY}px) rotate(${curRot}deg)`;
+            if (p >= 0.55) {
+              srcEl.classList.add('tilted-pour');
+            }
+          }
+          requestAnimationFrame(stepPourAnim);
+        } else if (elapsed < flightDuration + pourDuration) {
+          // Phase 2: Mouth-to-Mouth Pouring (74° tilt, liquid fills neck to lip, stream enters target mouth)
+          const p = (elapsed - flightDuration) / pourDuration;
+          const curRot = dir * 74;
+          if (srcEl) {
+            srcEl.classList.add('tilted-pour');
+            srcEl.style.transform = `translate(${targetOffsetX}px, ${targetOffsetY}px) rotate(${curRot}deg)`;
+          }
+
+          streamEl.style.opacity = '1';
+          streamEl.style.left = `${lipX - 8}px`;
+          streamEl.style.top = `${lipY - 8}px`;
+          const fillTopY = dstCoords.top + 380 - (dst.length + unitsToPour * p) * 76;
+          streamEl.style.height = `${Math.max(60, fillTopY - (lipY - 8))}px`;
+          streamEl.style.background = `linear-gradient(180deg, ${cInfo.light}, ${cInfo.color})`;
+
+          // Extend top liquid layer inside tilted source bottle all the way up to the mouth lip (y=6)
+          if (srcEl) {
+            const srcLayers = srcEl.querySelectorAll('.liquid-layer');
+            const topLayer = srcLayers[srcLayers.length - 1];
+            if (topLayer) {
+              const layerBottom = parseFloat(topLayer.style.bottom || '18');
+              topLayer.style.height = `${Math.max(40, 432 - layerBottom)}px`;
+            }
+          }
+
+          if (Math.random() < 0.45) {
+            spawnPourSplashAndBubbles(lipX, fillTopY, cInfo.light);
+          }
+          requestAnimationFrame(stepPourAnim);
+        } else if (elapsed < flightDuration + pourDuration + returnDuration) {
+          // Commit data transfer at start of Phase 3
+          if (streamEl.style.opacity !== '0') {
+            streamEl.style.opacity = '0';
+            if (srcEl) {
+              srcEl.classList.remove('tilted-pour');
+            }
+            undoStack.push(prevSnapshot);
+            while (src.length > 0 && dst.length < 4) {
+              const top = src[src.length - 1];
+              if (top.h || top.c !== pourColor) break;
+              dst.push(src.pop());
+            }
+            revealTopHidden(tubes);
+          }
+
+          const p = (elapsed - flightDuration - pourDuration) / returnDuration;
+          const ease = 1 - Math.pow(1 - p, 2);
+          const curX = targetOffsetX * (1 - ease);
+          const curY = targetOffsetY * (1 - ease);
+          const curRot = dir * 74 * (1 - ease);
+          if (srcEl) {
+            srcEl.style.transform = `translate(${curX}px, ${curY}px) rotate(${curRot}deg)`;
+          }
+          requestAnimationFrame(stepPourAnim);
+        } else {
+          // Pour finished
+          if (srcEl) {
+            srcEl.classList.remove('tilted-pour');
+            srcEl.style.transformOrigin = '';
+          }
+          selectedTubeIdx = null;
+          isPouring = false;
+          renderBoosterBar();
+          renderBottles(false);
+
+          // Check if target bottle just completed!
+          if (isTubeCompleted(dst)) {
+            const completedEl = document.getElementById(`bottle-${dstIdx}`);
+            if (completedEl) {
+              completedEl.classList.add('complete-bounce');
+            }
+            spawnBottleCompleteVfx(dstCoords.cx, dstCoords.top + 80);
+            showIncentiveBanner();
+          }
+
+          if (checkWinCondition()) {
+            setTimeout(() => showWinScreen(), 520);
+          }
+        }
+      }
+
+      requestAnimationFrame(stepPourAnim);
+    }
+
+    function showWinScreen() {
+      const prog = ((currentLevelIdx + 1) % 5) || 5;
+      document.getElementById('wp-progress-fill').style.width = `${(prog / 5) * 100}%`;
+      document.getElementById('wp-progress-text').textContent = `${prog} / 5`;
+      document.getElementById('win-screen').classList.remove('hidden');
+      spawnWinCelebrationVfx();
+    }
+
+    // ========================================================================
+    // 8. ORIGINAL 4 BOOSTERS (Undo, Hint with Guide Hand, RandomSort, AddTube)
+    // ========================================================================
+    document.getElementById('btn-undo').addEventListener('click', () => {
+      if (isPouring || undoStack.length === 0 || boosters.undo <= 0) return;
+      boosters.undo--;
+      tubes = undoStack.pop();
+      selectedTubeIdx = null;
+      renderBoosterBar();
+      renderBottles(false);
+    });
+
+    function findOptimalSolutionBfs() {
+      for (let i = 0; i < tubes.length; i++) {
+        for (let j = 0; j < tubes.length; j++) {
+          if (canPour(i, j)) {
+            if (tubes[j].length === 0 && tubes[i].every(s => s.c === tubes[i][0].c && !s.h)) continue;
+            return { from: i, to: j };
+          }
+        }
+      }
+      return null;
+    }
+
+    document.getElementById('btn-hint').addEventListener('click', () => {
+      if (isPouring || boosters.hint <= 0) return;
+      const move = findOptimalSolutionBfs();
+      if (move) {
+        boosters.hint--;
+        renderBoosterBar();
+        // Show animated GuideFinger pointing to source bottle then pouring to target bottle
+        const srcCoords = getBottleCanvasCoords(move.from);
+        const dstCoords = getBottleCanvasCoords(move.to);
+        const handEl = document.getElementById('guide-hand');
+        handEl.style.left = `${srcCoords.cx - 85}px`;
+        handEl.style.top = `${srcCoords.cy - 85}px`;
+        handEl.classList.remove('hidden');
+
+        selectedTubeIdx = move.from;
+        renderBottles(false);
+
+        setTimeout(() => {
+          handEl.style.left = `${dstCoords.cx - 85}px`;
+          handEl.style.top = `${dstCoords.cy - 85}px`;
+        }, 380);
+
+        setTimeout(() => {
+          handEl.classList.add('hidden');
+          executePour(move.from, move.to);
+        }, 760);
+      }
+    });
+
+    document.getElementById('btn-shuffle').addEventListener('click', () => {
+      if (isPouring || boosters.shuffle <= 0) return;
+      boosters.shuffle--;
+      undoStack.push(cloneTubes(tubes));
+      for (let idx = 0; idx < tubes.length; idx++) {
+        const t = tubes[idx];
+        if (t.length > 1 && !isTubeCompleted(t)) {
+          const coords = getBottleCanvasCoords(idx);
+          spawnBottleCompleteVfx(coords.cx, coords.cy);
+          for (let i = t.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            const tmp = t[i];
+            t[i] = t[j];
+            t[j] = tmp;
+          }
+          t.forEach(s => { s.h = false; });
+        }
+      }
+      selectedTubeIdx = null;
+      renderBoosterBar();
+      renderBottles(true);
+    });
+
+    document.getElementById('btn-add-tube').addEventListener('click', () => {
+      if (isPouring || extraTubeAdded) return;
+      extraTubeAdded = true;
+      undoStack.push(cloneTubes(tubes));
+      tubes.push([]);
+      selectedTubeIdx = null;
+      renderBoosterBar();
+      renderBottles(true);
+      const newCoords = getBottleCanvasCoords(tubes.length - 1);
+      spawnBottleCompleteVfx(newCoords.cx, newCoords.cy);
+    });
+
+    // ========================================================================
+    // 9. NAVIGATION & UI BUTTON BINDINGS
+    // ========================================================================
+    function openGameScreen() {
+      document.getElementById('home-screen').classList.add('hidden');
+      document.getElementById('game-screen').classList.remove('hidden');
+      renderBottles(true);
+    }
+
+    function openHomeScreen() {
+      document.getElementById('setting-modal').classList.add('hidden');
+      document.getElementById('gp-setting-dropdown').classList.add('hidden');
+      document.getElementById('game-screen').classList.add('hidden');
+      document.getElementById('home-screen').classList.remove('hidden');
+    }
+
+    document.getElementById('hm-play-btn').addEventListener('click', openGameScreen);
+
+    document.getElementById('gp-restart-btn').addEventListener('click', () => {
+      loadLevel(currentLevelIdx, true);
+    });
+
+    document.getElementById('gp-level-text').addEventListener('click', () => {
+      loadLevel(currentLevelIdx + 1, true);
+    });
+
+    document.getElementById('wp-next-btn').addEventListener('click', () => {
+      loadLevel(currentLevelIdx + 1, true);
+    });
+
+    document.getElementById('gp-setting-btn').addEventListener('click', () => {
+      document.getElementById('gp-setting-dropdown').classList.toggle('hidden');
+    });
+
+    document.getElementById('dd-home-btn').addEventListener('click', openHomeScreen);
+
+    document.getElementById('hm-setting-btn').addEventListener('click', () => {
+      document.getElementById('setting-modal').classList.remove('hidden');
+    });
+
+    document.getElementById('sp-close-btn').addEventListener('click', () => {
+      document.getElementById('setting-modal').classList.add('hidden');
+    });
+
+    document.getElementById('sp-home-btn').addEventListener('click', openHomeScreen);
+
+    document.getElementById('sp-music-toggle').addEventListener('click', () => {
+      settingsState.music = !settingsState.music;
+      document.getElementById('sp-music-toggle').classList.toggle('off', !settingsState.music);
+      document.getElementById('sp-music-icon').src = settingsState.music
+        ? 'assets/original_sprites/common_sprites_new__icon8.png'
+        : 'assets/original_sprites/common_sprites_new__icon9.png';
+      document.getElementById('sp-music-slash').classList.toggle('hidden', settingsState.music);
+    });
+    document.getElementById('sp-sound-toggle').addEventListener('click', () => {
+      settingsState.sound = !settingsState.sound;
+      document.getElementById('sp-sound-toggle').classList.toggle('off', !settingsState.sound);
+      document.getElementById('sp-sound-icon').src = settingsState.sound
+        ? 'assets/original_sprites/common_sprites_new__icon10.png'
+        : 'assets/original_sprites/common_sprites_new__icon11.png';
+      document.getElementById('sp-sound-slash').classList.toggle('hidden', settingsState.sound);
+    });
+    document.getElementById('sp-vibrate-toggle').addEventListener('click', () => {
+      settingsState.vibrate = !settingsState.vibrate;
+      document.getElementById('sp-vibrate-toggle').classList.toggle('off', !settingsState.vibrate);
+      document.getElementById('sp-vibrate-icon').src = settingsState.vibrate
+        ? 'assets/original_sprites/common_sprites_new__icon12.png'
+        : 'assets/original_sprites/common_sprites_new__icon13.png';
+      document.getElementById('sp-vibrate-slash').classList.toggle('hidden', settingsState.vibrate);
+    });
+
+    // Initialize level & screen
+    loadLevel(currentLevelIdx, true);
+    if (params.get('screen') === 'home') {
+      openHomeScreen();
+    } else {
+      openGameScreen();
+    }
+  </script>
+</body>
+</html>

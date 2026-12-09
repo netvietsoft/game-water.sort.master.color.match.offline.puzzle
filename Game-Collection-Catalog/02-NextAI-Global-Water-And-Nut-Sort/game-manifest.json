@@ -1,0 +1,18 @@
+{
+  "schema_version": "2.1.2",
+  "title": "NextAI Global Water & Nut Sort",
+  "edition_id": "game2",
+  "package_name": "com.nextai.watersort.nutpuzzle",
+  "brand_domain": "nextai.global",
+  "default_mode": "SPECIAL_COMBINE_CONTAINER",
+  "ad_keys_mode": "GOOGLE_ADMOB_OFFICIAL_TEST_KEYS",
+  "admob_test_app_id": "ca-app-pub-3940256099942544~3347511713",
+  "signature_features": [
+    "Dual Theme Engine: Liquid Water Sort + Mechanical Nut Sort (colorconfignut)",
+    "Color Lock Neck & Lock Tag Obstacles (Khóa cổ bình theo màu)",
+    "A/B Experiment v4 Cohort Balancing",
+    "GoldBox Treasure Chest Progression",
+    "BFS Optimal Move Counter & Colorblind Accessibility Symbols"
+  ],
+  "entry_html": "index.html"
+}

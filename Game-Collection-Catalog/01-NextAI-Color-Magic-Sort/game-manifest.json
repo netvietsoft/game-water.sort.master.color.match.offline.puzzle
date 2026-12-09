@@ -1,0 +1,18 @@
+{
+  "schema_version": "2.1.2",
+  "title": "NextAI Color Magic Sort",
+  "edition_id": "game1",
+  "package_name": "com.nextai.watersort.colormagic",
+  "brand_domain": "nextai.solution",
+  "default_mode": "VINE_ICE_LIFT_BAG",
+  "ad_keys_mode": "GOOGLE_ADMOB_OFFICIAL_TEST_KEYS",
+  "admob_test_app_id": "ca-app-pub-3940256099942544~3347511713",
+  "signature_features": [
+    "Deliver Orders (Thu thập bình màu theo đơn đặt hàng)",
+    "Mystery \"?\" Liquid Layers (Tầng nước ẩn sương mù)",
+    "Curtain & Ice Obstacles (Chướng ngại vật Rèm che & Đóng băng)",
+    "Botanical Garden Meta (Nâng cấp khu vườn thực vật)",
+    "BFS Optimal Move Counter & Colorblind Accessibility Symbols"
+  ],
+  "entry_html": "index.html"
+}

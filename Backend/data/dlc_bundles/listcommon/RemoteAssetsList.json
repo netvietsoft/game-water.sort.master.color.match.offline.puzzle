@@ -1,0 +1,26 @@
+{
+  "ver": 1,
+  "sver": 1,
+  "headUrl": "/api/v1/cdn/bundles",
+  "bundleList": [
+    {
+      "Key": "listcommon/1config",
+      "DownloadKey": "listcommon/V1/AssetsSubV1/1config",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "836A8C24A469D4B01543A07D9D1A72AB",
+      "Size": 1239
+    },
+    {
+      "Key": "listcommon/config",
+      "DownloadKey": "listcommon/V1/AssetsSubV1/config",
+      "Local": 1,
+      "Ver": 1,
+      "Sver": 1,
+      "Crc": "ECE9E3BF80E926C13D33FDB9F15183E1",
+      "Size": 3311
+    }
+  ],
+  "provider": "NextAI Internal DLC CDN"
+}
